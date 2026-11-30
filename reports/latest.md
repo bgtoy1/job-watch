@@ -1,15 +1,16 @@
-# Job check 2026-11-30T16:26Z
+# Job check 2026-11-30T19:31Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 
 ## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-19 | Disney (Disney Careers site) | [Senior Manager, Finance Transformation AI Lead](https://join.disneycareers.com/global/en/job/10165336/senior-manager-finance-transformation-ai-lead) | Burbank, CA, USA | — |
+| 2026-09-25 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | — |
 
 ## Companies that failed (1)
 
@@ -25,6 +26,7 @@
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 | 2026-11-27 | ElevenLabs | [Company Operations Lead](https://jobs.ashbyhq.com/ElevenLabs/4aaebda4-53be-424c-8246-cde77ff853bb) | London; United States; New York; United Kingdom; Remote | — |
 | 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-11-27 | Zillow | [Corporate Development Senior Manager](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773) | Remote-USA | $158–252K |
@@ -129,7 +131,6 @@
 | 2026-10-01 | Crunchyroll | [Vice President, FP&A - GTM](https://boards.greenhouse.io/crunchyroll/jobs/8244816?gh_jid=8244816) | Los Angeles, California, United States | $236–295K |
 | 2026-10-01 | Fanatics Collectibles | [Director, Product Strategy and Operations](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414184009) | Dallas, TX, United States; Los Angeles, CA, United States; N | $220–275K |
 | 2026-09-25 | Engine | [Senior Director, Workforce Transformation](https://job-boards.greenhouse.io/engine/jobs/7990038003) | Remote - US | $225–270K |
-| 2026-09-25 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | — |
 | 2026-09-23 | Nirvana Insurance | [Head of Finance](https://jobs.ashbyhq.com/nirvana/8b4a0a29-4cc9-4fac-a78f-41d974fb82b8) | Remote | $200–280K |
 | 2026-09-23 | DoorDash | [Director, New Growth Bets - Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8209572) | New York City, NY; San Francisco, CA; San Jose, CA; Austin,  | $197–290K |
 | 2026-09-22 | Niantic | [Business Development Lead, Embodied AI](https://jobs.ashbyhq.com/niantic-spatial/1890d61d-d243-41fc-b858-33ebc15709a8) | San Francisco, CA; Remote | $176–230K |
