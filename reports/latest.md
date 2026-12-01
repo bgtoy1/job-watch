@@ -1,16 +1,14 @@
-# Job check 2026-12-01T02:24Z
+# Job check 2026-12-01T05:30Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (2)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-02 | Cloudflare | [Principal, GTM Business Operations Manager](https://boards.greenhouse.io/cloudflare/jobs/8328820?gh_jid=8328820) | Distributed; Hybrid | $174–240K |
-| 2026-10-08 | Motive | [Senior Manager, GTM Operations](https://job-boards.greenhouse.io/gomotive/jobs/8859354002) | United States - Remote | $206–258K |
 
 ## Companies that failed (1)
 
