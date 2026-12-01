@@ -1,10 +1,9 @@
-# Job check 2026-12-01T11:36Z
+# Job check 2026-12-01T14:33Z
 
-## New since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
 
 ## Closed since last run (0)
 
