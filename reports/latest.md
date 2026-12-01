@@ -1,14 +1,17 @@
-# Job check 2026-12-01T14:33Z
+# Job check 2026-12-01T17:10Z
 
-## New since last run (0)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-
-## Closed since last run (0)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | — |
+| 2026-11-19 | Atlassian | [Principal Program Manager, Sales Strategy](https://www.atlassian.com/company/careers/details/27422) | San Francisco - United States -   San Francisco, California  | $170–222K |
+
+## Closed since last run (1)
+
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-11-16 | Stripe | [Product Manager, Finance Operations](https://stripe.com/jobs/search?gh_jid=8393939) | US-Remote | — |
 
 ## Companies that failed (1)
 
@@ -20,11 +23,12 @@
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (136)
+## All open matches (137)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
+| 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | — |
 | 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 | 2026-11-30 | OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5) | San Francisco; New York City; Remote | $333–445K |
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
@@ -42,6 +46,7 @@
 | 2026-11-20 | Ethos | [Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8922155002) | Remote US | $162–287K |
 | 2026-11-20 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | $185–220K |
 | 2026-11-19 | DoorDash | [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chica | $170–250K |
+| 2026-11-19 | Atlassian | [Principal Program Manager, Sales Strategy](https://www.atlassian.com/company/careers/details/27422) | San Francisco - United States -   San Francisco, California  | $170–222K |
 | 2026-11-18 | Riot Games | [Director, Insights - Central Product Insights](https://www.riotgames.com/en/work-with-us/job/8394524?gh_jid=8394524) | Los Angeles, USA | — |
 | 2026-11-18 | Netflix | [Manager, Operations Optimization - Experiences](https://explore.jobs.netflix.net/careers/job/790319579328) | Los Angeles,California,United States of America | — |
 | 2026-11-18 | NBCUniversal | [Sr. Manager CityWalk Tech Services & Ops Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000162190879) | Universal City, CALIFORNIA, United States | — |
@@ -52,7 +57,6 @@
 | 2026-11-16 | Coinbase | [Chief of Staff, CTO](https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768) | Remote - USA | $212–250K |
 | 2026-11-16 | DoorDash | [Senior Manager, Audience Insights](https://job-boards.greenhouse.io/doordashusa/jobs/8392708) | Seattle, WA; Los Angeles, CA, Chicago, IL; Austin, TX; Denve | $160–235K |
 | 2026-11-16 | Pinterest | [Sales Strategy & Operations Lead](https://www.pinterestcareers.com/jobs/?gh_jid=8209050) | San Francisco, CA, US; Los Angeles, CA, US | $156–272K |
-| 2026-11-16 | Stripe | [Product Manager, Finance Operations](https://stripe.com/jobs/search?gh_jid=8393939) | US-Remote | — |
 | 2026-11-16 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-11-16 | Disney (Disney Careers site) | [Director, Production & Planning](https://join.disneycareers.com/global/en/job/10165136/director-production-planning) | Burbank, CA, USA | — |
 | 2026-11-13 | Perplexity | [Head of Pipeline Operations](https://jobs.ashbyhq.com/Perplexity/0ddf1b9a-9875-445c-a78f-f033d023a34a) | San Francisco; Austin; New York City; Remote | $225–275K |
