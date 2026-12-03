@@ -1,43 +1,83 @@
-# Job check 2026-12-01T20:29Z
+# Job check 2026-12-03T19:54Z
 
-## New since last run (3)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-01 | DoorDash | [Senior Manager, New Verticals - Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8434445) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
-| 2026-12-01 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | $150–326K |
-| 2026-11-30 | Netflix | [Senior Manager, Post Services  - UCAN Operations](https://explore.jobs.netflix.net/careers/job/790319717521) | Los Angeles,California,United States of America | — |
+| 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
+| 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
 
 ## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-09-15 | OpenAI | [Business Systems Transformation Lead, Procure-to-Pay](https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494) | San Francisco; Remote | $240–266K |
+| 2026-10-19 | ElevenLabs | [Enterprise Deployment - Chief of Staff](https://jobs.ashbyhq.com/ElevenLabs/a0389dc2-77d8-439b-960b-2acb8712991e) | United States; New York; San Francisco; Remote | — |
 
-## Companies that failed (2)
+## Companies that failed (39)
 
-- Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Adobe: skipped: run time budget used up before this company
+- Amazon: skipped: run time budget used up before this company
+- Apple: skipped: run time budget used up before this company
+- Atlassian: skipped: run time budget used up before this company
+- Cast & Crew: skipped: run time budget used up before this company
+- ChowNow: skipped: run time budget used up before this company
+- Electronic Arts: skipped: run time budget used up before this company
+- Entertainment Partners: skipped: run time budget used up before this company
+- Fox: skipped: run time budget used up before this company
+- GoDaddy: skipped: run time budget used up before this company
+- GoodRx: time budget used up (stopped reading to keep the run within its time limit)
+- Google / YouTube: skipped: run time budget used up before this company
+- IMAX: skipped: run time budget used up before this company
+- Luma AI: skipped: run time budget used up before this company
+- Microsoft: skipped: run time budget used up before this company
+- Moonvalley (Asteria): skipped: run time budget used up before this company
+- NBCUniversal: skipped: run time budget used up before this company
+- Netflix: skipped: run time budget used up before this company
+- Paramount Skydance: skipped: run time budget used up before this company
+- Promise Studios: skipped: run time budget used up before this company
+- Runway: skipped: run time budget used up before this company
+- Salesforce: skipped: run time budget used up before this company
+- ServiceNow: skipped: run time budget used up before this company
+- ServiceTitan: time budget used up (stopped reading to keep the run within its time limit)
+- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
+- Sony Corporation of America: skipped: run time budget used up before this company
+- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
+- Sphere Entertainment: skipped: run time budget used up before this company
+- True Anomaly: skipped: run time budget used up before this company
+- Uber: skipped: run time budget used up before this company
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Updater: skipped: run time budget used up before this company
+- Upfront Ventures portfolio jobs: skipped: run time budget used up before this company
+- VideoAmp: skipped: run time budget used up before this company
+- VideoAmp (executive board): skipped: run time budget used up before this company
+- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
+- Wrapbook: skipped: run time budget used up before this company
+- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
+- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
+
+Read cut short by the time budget (roles kept, none closed): Disney (Disney Careers site)
 
 ## Trial readers (3; roles not logged until confirmed)
 
-- Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 531159 bytes
+- Cosm: FAILED: skipped: run time budget used up before this company
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
-- a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
+- a16z portfolio jobs: FAILED: skipped: run time budget used up before this company
 
 ## All open matches (139)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | — |
 | 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
-| 2026-12-01 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-01 | DoorDash | [Senior Manager, New Verticals - Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8434445) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
+| 2026-12-01 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-01 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | $150–326K |
+| 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
 | 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 | 2026-11-30 | OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5) | San Francisco; New York City; Remote | $333–445K |
-| 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
 | 2026-11-30 | Netflix | [Senior Manager, Post Services  - UCAN Operations](https://explore.jobs.netflix.net/careers/job/790319717521) | Los Angeles,California,United States of America | — |
+| 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
 | 2026-11-27 | ElevenLabs | [Company Operations Lead](https://jobs.ashbyhq.com/ElevenLabs/4aaebda4-53be-424c-8246-cde77ff853bb) | London; United States; New York; United Kingdom; Remote | — |
 | 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-11-27 | Zillow | [Corporate Development Senior Manager](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773) | Remote-USA | $158–252K |
@@ -107,7 +147,6 @@
 | 2026-10-20 | GitLab | [Corporate Development Director](https://job-boards.greenhouse.io/gitlab/jobs/8872259002) | Remote, United States | $168–286K |
 | 2026-10-20 | Metropolis | [Director, Engineering Operations & Strategy](https://job-boards.greenhouse.io/metropolis/jobs/8036057003) | Los Angeles, California, United States | $220–260K |
 | 2026-10-20 | Netflix | [Senior Manager, Business & Technical Operations - Content & Business Products](https://explore.jobs.netflix.net/careers/job/790318627353) | Los Gatos,California,United States of America; Los Angeles,C | — |
-| 2026-10-19 | ElevenLabs | [Enterprise Deployment - Chief of Staff](https://jobs.ashbyhq.com/ElevenLabs/a0389dc2-77d8-439b-960b-2acb8712991e) | United States; New York; San Francisco; Remote | — |
 | 2026-10-19 | OpenAI | [Compensation Programs & Operations Lead](https://jobs.ashbyhq.com/openai/d1e4178d-8eb6-4727-9601-e230cb96eeee) | San Francisco; Remote | $270–320K |
 | 2026-10-19 | Netflix | [Manager, Finance & Strategy, Experiences](https://explore.jobs.netflix.net/careers/job/790319019747) | Los Angeles,California,United States of America | — |
 | 2026-10-18 | Upfront Ventures portfolio jobs | [Director of Finance Systems (Rula)](https://jobs.ashbyhq.com/rula/8f49abb1-6c5c-4fed-b2d3-a171dece403b) | United States; Remote; Remote | $189–245K |
@@ -118,7 +157,6 @@
 | 2026-10-14 | Scopely | [Senior Director, Business Development](https://job-boards.greenhouse.io/scopely/jobs/5451210008?gh_jid=5451210008) | US - Culver City, California, United States | $193–284K |
 | 2026-10-13 | Upfront Ventures portfolio jobs | [Vice President, Finance (ChowNow)](https://jobs.lever.co/chownow/7878033a-4368-45d2-8aec-dc87304231da) | Remote; Remote | $320–415K |
 | 2026-10-13 | GitLab | [Director, FP&A](https://job-boards.greenhouse.io/gitlab/jobs/8827981002) | Remote, United States | $168–286K |
-| 2026-10-13 | Motive | [Director, Product Strategy & Monetization](https://job-boards.greenhouse.io/gomotive/jobs/8880889002) | United States - Remote | $185–255K |
 | 2026-10-13 | ChowNow | [Vice President, Finance](https://jobs.lever.co/chownow/7878033a-4368-45d2-8aec-dc87304231da) | Remote | — |
 | 2026-10-13 | Live Nation | [LN Concerts, Sr. Director of Operations – VIP Nation](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Concerts--Sr-Director-of-Operations---VIP-Nation_JR-93737) | Beverly Hills, CA, USA | $216–270K |
 | 2026-10-12 | Perplexity | [Strategic Finance Lead - GTM](https://jobs.ashbyhq.com/Perplexity/f3c7ce0d-026e-4b5d-b22d-8b6041746c3d) | San Francisco; New York City; Remote | $190–240K |
