@@ -1,4 +1,4 @@
-# Job check 2026-12-03T19:54Z
+# Job check 2026-12-03T20:26Z
 
 ## New since last run (2)
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 2026-10-19 | ElevenLabs | [Enterprise Deployment - Chief of Staff](https://jobs.ashbyhq.com/ElevenLabs/a0389dc2-77d8-439b-960b-2acb8712991e) | United States; New York; San Francisco; Remote | — |
 
-## Companies that failed (39)
+## Companies that failed (41)
 
 - Adobe: skipped: run time budget used up before this company
 - Amazon: skipped: run time budget used up before this company
@@ -41,19 +41,21 @@
 - ServiceTitan: time budget used up (stopped reading to keep the run within its time limit)
 - Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
 - Sony Corporation of America: skipped: run time budget used up before this company
-- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
+- Sony Pictures: time budget used up (stopped reading to keep the run within its time limit)
 - Sphere Entertainment: skipped: run time budget used up before this company
 - True Anomaly: skipped: run time budget used up before this company
 - Uber: skipped: run time budget used up before this company
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
 - Updater: skipped: run time budget used up before this company
 - Upfront Ventures portfolio jobs: skipped: run time budget used up before this company
 - VideoAmp: skipped: run time budget used up before this company
 - VideoAmp (executive board): skipped: run time budget used up before this company
+- WME / Endeavor: time budget used up (stopped reading to keep the run within its time limit)
 - Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 - Wrapbook: skipped: run time budget used up before this company
 - Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
+- Zillow: time budget used up (stopped reading to keep the run within its time limit)
 
 Read cut short by the time budget (roles kept, none closed): Disney (Disney Careers site)
 
