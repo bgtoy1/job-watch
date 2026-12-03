@@ -18,15 +18,20 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # The checker stops itself after 32 minutes (run_budget_minutes in watchlist.json), so this
+    # limit is only a backstop. It was 40 minutes until 2026-12-03, and slow, rate-limited runs hit
+    # it from Dec 1, which killed the run before its results were saved.
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Check company job boards
+        timeout-minutes: 50
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PYTHONUNBUFFERED: "1"   # print each company's result as it finishes, so the log shows where a run is slow
         run: python fetch_jobs.py
       - name: Probe new career sites (only when probe_targets.json changed)
         continue-on-error: true
@@ -39,8 +44,25 @@ jobs:
           git add data reports
           if git diff --cached --quiet; then
             echo "No changes"
-          else
-            git commit -m "Job check $(date -u '+%Y-%m-%d %H:%M') UTC"
-            git pull --rebase origin main || true
-            git push
+            exit 0
           fi
+          git commit -m "Job check $(date -u '+%Y-%m-%d %H:%M') UTC"
+          # Someone may have pushed to main during the run (e.g. a watchlist upload). Rebase onto it,
+          # keeping this run's data files on conflicts, and retry the push a few times.
+          for i in 1 2 3; do
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              echo "Rebase failed (attempt $i)"
+              sleep 10
+              continue
+            fi
+            if git push origin HEAD:main; then
+              echo "Saved"
+              exit 0
+            fi
+            echo "Push failed (attempt $i)"
+            sleep 10
+          done
+          echo "Could not save results after 3 attempts"
+          exit 1
