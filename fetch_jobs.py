@@ -46,6 +46,31 @@ TODAY = NOW.date()
 
 RATE_LIMIT_EXTRA_RETRIES = 3   # extra tries after HTTP 429/503 (Netflix and Microsoft rate-limit bursts)
 
+# Time budgets (2026-12-03). Runs failed from Dec 1 when rate-limit waits pushed the run past the
+# workflow's time limit, which kills the step before any results are saved. Each company now gets a
+# time budget and the whole run gets one; requests stop once a budget is used up, so the run always
+# finishes and saves what it read. Companies cut short don't count toward closing roles.
+DEFAULT_COMPANY_BUDGET = 300   # seconds per company unless watchlist.json sets "budget_seconds"
+DEFAULT_RUN_BUDGET_MIN = 32    # minutes for all companies; the rest are skipped and reported
+_BUDGET = {"deadline": None, "hit": False}
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+def _check_budget(wait=0.0):
+    """Raise BudgetExceeded when the current company's time is used up (or would be after `wait`)."""
+    d = _BUDGET["deadline"]
+    if d is not None and time.time() + wait > d:
+        _BUDGET["hit"] = True
+        raise BudgetExceeded("time budget used up (stopped reading to keep the run within its time limit)")
+
+
+def _sleep(seconds):
+    _check_budget(seconds)
+    time.sleep(seconds)
+
 
 def _retry_wait(e, attempt):
     """Seconds to wait after a 429/503: the server's Retry-After when given (capped), else 15s, 30s, 45s..."""
@@ -73,6 +98,7 @@ def http(url, body=None, timeout=30, retries=2):
     limit = retries + RATE_LIMIT_EXTRA_RETRIES
     while attempt < retries:
         attempt += 1
+        _check_budget()
         try:
             req = urllib.request.Request(url, data=data, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -83,11 +109,11 @@ def http(url, body=None, timeout=30, retries=2):
                 break
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)  # keep going: rate limits clear after a pause
-                time.sleep(_retry_wait(e, attempt))
+                _sleep(_retry_wait(e, attempt))
                 continue
         except Exception as e:  # network, JSON
             last = f"{type(e).__name__}: {e}"
-        time.sleep(2 * (attempt + 1))
+        _sleep(2 * (attempt + 1))
     raise RuntimeError(f"{last} for {url}")
 
 
@@ -116,6 +142,7 @@ def http_raw(url, body=None, headers=None, timeout=30, retries=1, form=False):
     limit = retries + RATE_LIMIT_EXTRA_RETRIES
     while attempt < retries:
         attempt += 1
+        _check_budget()
         try:
             req = urllib.request.Request(url, data=data, headers=h)
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -126,11 +153,11 @@ def http_raw(url, body=None, headers=None, timeout=30, retries=1, form=False):
                 break
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)
-                time.sleep(_retry_wait(e, attempt))
+                _sleep(_retry_wait(e, attempt))
                 continue
         except Exception as e:
             last = f"{type(e).__name__}: {e}"
-        time.sleep(2 * (attempt + 1))
+        _sleep(2 * (attempt + 1))
     raise RuntimeError(f"{last} for {url}")
 
 
@@ -139,7 +166,7 @@ def http_text(url, body=None, headers=None, form=False):
 
 
 def pause(seconds=0.6):
-    time.sleep(seconds)
+    _sleep(seconds)
 
 
 SLOW_SITE_PAUSE = 3.0  # seconds between requests to sites that rate-limit (Netflix, Microsoft)
@@ -1608,11 +1635,27 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     state = load(os.path.join(DATA, "state.json"), {})
     first_run = not state
     status, matches, raw_keys = {}, {}, set()
+    prev_status = load(os.path.join(DATA, "company_status.json"), {}).get("companies", {})
+    run_started = time.time()
+    run_deadline = run_started + 60 * float(wl.get("run_budget_minutes", DEFAULT_RUN_BUDGET_MIN))
+    company_budget = float(wl.get("company_budget_seconds", DEFAULT_COMPANY_BUDGET))
+    # Companies that were slow last run (Microsoft, Netflix) go last, so a slow site can only
+    # crowd out other slow sites, never the quick boards.
+    companies = sorted(wl["companies"], key=lambda c: (prev_status.get(c["name"], {}).get("seconds") or 0) > 120)
 
-    for c in wl["companies"]:
+    for c in companies:
         if only and c["name"] not in only:
             continue
         started = time.time()  # per-company timing, saved in company_status.json ("seconds")
+        if started >= run_deadline:
+            status[c["name"]] = {"ok": False, "skipped": True, "seconds": 0.0,
+                                 "error": "skipped: run time budget used up before this company"}
+            if c.get("trial"):
+                status[c["name"]]["trial"] = True
+            print(f"{c['name']}: skipped (run time budget used up)", flush=True)
+            continue
+        _BUDGET["deadline"] = min(started + float(c.get("budget_seconds", company_budget)), run_deadline)
+        _BUDGET["hit"] = False
         tries = [c] + [dict(c, **alt) for alt in c.get("try", [])]
         jobs, used, errors = None, None, []
         for t in tries:
@@ -1621,6 +1664,9 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 continue
             try:
                 got = fetch(t, terms)
+            except BudgetExceeded as e:
+                errors.append(str(e)[:200])
+                break  # no time left for fallbacks either
             except Exception as e:
                 errors.append(str(e)[:200])
                 continue
@@ -1671,8 +1717,17 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
             status[c["name"]] = {"ok": False, "error": str(e)[:600]}
             if c.get("trial"):
                 status[c["name"]]["trial"] = True
+        if _BUDGET["hit"]:
+            # The reader may have kept what it read before the budget ran out: keep those roles,
+            # but don't let a cut-short read close any.
+            status[c["name"]]["budget_hit"] = True
+        _BUDGET["deadline"] = None
         status[c["name"]]["seconds"] = round(time.time() - started, 1)
-        pause()
+        st = status[c["name"]]
+        print(f"{c['name']}: {'ok' if st['ok'] else 'FAILED'} in {st['seconds']}s"
+              + (f", {st.get('jobs_seen')} postings, {st.get('matches')} matches" if st["ok"] else f" ({st['error'][:120]})")
+              + (" [time budget hit]" if st.get("budget_hit") else ""), flush=True)
+        time.sleep(0.6)
 
     ts = NOW.strftime("%Y-%m-%dT%H:%MZ")
     new, closed, events = [], [], []
@@ -1693,9 +1748,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     # readers (Paramount's RSS feed, Netflix, Apple…) sometimes return a partial list, which used to
     # close roles that were still open (a Paramount posting, 2026-11-17).
     close_after = int(wl.get("close_after_misses", CLOSE_AFTER_MISSES))
-    prev_status = load(os.path.join(DATA, "company_status.json"), {}).get("companies", {})
     ok_companies = {n for n, st in status.items() if st.get("ok") and not st.get("trial")
-                    and not partial_read(st, prev_status.get(n))}
+                    and not st.get("budget_hit") and not partial_read(st, prev_status.get(n))}
     watched = {c["name"] for c in wl["companies"]}
     for key, prev in state.items():
         if prev.get("status") != "open" or key in matches:
@@ -1730,7 +1784,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     if not first_run:
         notify(new)
     print(f"{ts}: {len(new)} new, {len(closed)} closed, {len(open_now)} open; "
-          f"{sum(1 for s in status.values() if not s['ok'])} companies failed")
+          f"{sum(1 for s in status.values() if not s['ok'])} companies failed; "
+          f"run took {round((time.time() - run_started) / 60, 1)} min", flush=True)
     return new, closed, status
 
 
@@ -1751,6 +1806,9 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
     failed = {n: s for n, s in status.items() if not s.get("ok") and not s.get("trial")}
     lines += [f"## Companies that failed ({len(failed)})", ""]
     lines += [f"- {n}: {s['error']}" for n, s in sorted(failed.items())] or ["- none"]
+    cut = sorted(n for n, s in status.items() if s.get("ok") and s.get("budget_hit"))
+    if cut:
+        lines += ["", "Read cut short by the time budget (roles kept, none closed): " + ", ".join(cut)]
     trial = {n: s for n, s in status.items() if s.get("trial")}
     if trial:
         lines += ["", f"## Trial readers ({len(trial)}; roles not logged until confirmed)", ""]

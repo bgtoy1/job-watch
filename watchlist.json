@@ -27,6 +27,8 @@
     "planning"
   ],
   "close_after_misses": 2,
+  "run_budget_minutes": 32,
+  "company_budget_seconds": 300,
   "companies": [
     {
       "name": "Crunchyroll",
@@ -672,7 +674,8 @@
       "name": "Netflix",
       "ats": "netflix",
       "sector": "Media",
-      "verified": true
+      "verified": true,
+      "budget_seconds": 480
     },
     {
       "name": "NBCUniversal",
@@ -708,7 +711,8 @@
         "finance",
         "planning"
       ],
-      "max_start": 100
+      "max_start": 100,
+      "budget_seconds": 720
     },
     {
       "name": "Apple",

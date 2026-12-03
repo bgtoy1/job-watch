@@ -17,6 +17,8 @@ Extra controls in `watchlist.json` (2026-11-17): `filters.level_optional_compani
 
 Rate limits: on HTTP 429 or 503 the checker waits (the server's Retry-After, or 15–60 seconds) and retries up to three more times; Netflix and Microsoft requests are spaced 3 seconds apart.
 
+Time budgets (2026-12-03): runs failed from Dec 1 when rate-limit waits (Microsoft, Netflix) pushed the checker past the workflow's 40-minute limit, which kills the run before anything is saved. Each company now has a time budget (`company_budget_seconds`, 300; Microsoft 720 and Netflix 480 via `budget_seconds`) and the whole run has one (`run_budget_minutes`, 32). When a budget runs out the reader stops, the run finishes and saves, and the company is reported as failed or "cut short"; companies cut short or skipped never close roles. Companies that were slow last run go last. The workflow limit is now 75 minutes as a backstop, the log prints one line per company with its time, and the save step rebases and retries the push. Test: `python3 test_budget.py`.
+
 Results after each run:
 
 - `reports/latest.md`: new and closed roles since the last run, companies that failed, all open matches
