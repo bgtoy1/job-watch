@@ -1,16 +1,17 @@
-# Job check 2026-12-04T17:19Z
+# Job check 2026-12-04T19:33Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (0)
+## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-09-18 | True Anomaly | [Lead, Development Planning, Production](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5217948007) | Long Beach, CA | $150–240K |
 
-## Companies that failed (20)
+## Companies that failed (19)
 
 - Adobe: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Cast & Crew: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
@@ -18,7 +19,6 @@
 - GoodRx: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - IMAX: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Live Nation: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Salesforce: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - ServiceTitan: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
@@ -39,7 +39,7 @@
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (136)
+## All open matches (135)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -152,7 +152,6 @@
 | 2026-09-23 | Nirvana Insurance | [Head of Finance](https://jobs.ashbyhq.com/nirvana/8b4a0a29-4cc9-4fac-a78f-41d974fb82b8) | Remote | $200–280K |
 | 2026-09-23 | DoorDash | [Director, New Growth Bets - Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8209572) | New York City, NY; San Francisco, CA; San Jose, CA; Austin,  | $197–290K |
 | 2026-09-22 | Niantic | [Business Development Lead, Embodied AI](https://jobs.ashbyhq.com/niantic-spatial/1890d61d-d243-41fc-b858-33ebc15709a8) | San Francisco, CA; Remote | $176–230K |
-| 2026-09-18 | True Anomaly | [Lead, Development Planning, Production](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5217948007) | Long Beach, CA | $150–240K |
 | 2026-09-17 | Netflix | [Product Manager, Ads (Billing and Finance)](https://explore.jobs.netflix.net/careers/job/790318527356) | Los Angeles,California,United States of America; Seattle,Was | — |
 | 2026-09-14 | DoorDash | [Senior Manager, New Verticals - Search Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8201605) | New York, NY;  San Francisco, CA; Seattle, WA; Los Angeles,  | $170–250K |
 | 2026-09-14 | Stripe | [Strategy & Operations, Infrastructure](https://stripe.com/jobs/search?gh_jid=8171095) | Remote US | — |
