@@ -1,4 +1,4 @@
-# Job check 2026-12-04T13:44Z
+# Job check 2026-12-04T16:26Z
 
 ## New since last run (0)
 
@@ -12,7 +12,7 @@
 
 ## Companies that failed (40)
 
-- Adobe: skipped: run time budget used up before this company
+- Adobe: time budget used up (stopped reading to keep the run within its time limit)
 - Amazon: skipped: run time budget used up before this company
 - Apple: skipped: run time budget used up before this company
 - Atlassian: skipped: run time budget used up before this company
@@ -22,36 +22,38 @@
 - Entertainment Partners: skipped: run time budget used up before this company
 - Fox: skipped: run time budget used up before this company
 - GoDaddy: skipped: run time budget used up before this company
-- GoodRx: skipped: run time budget used up before this company
+- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
 - Google / YouTube: skipped: run time budget used up before this company
-- IMAX: time budget used up (stopped reading to keep the run within its time limit)
-- Live Nation: skipped: run time budget used up before this company
+- IMAX: skipped: run time budget used up before this company
 - Luma AI: skipped: run time budget used up before this company
 - Microsoft: skipped: run time budget used up before this company
 - Moonvalley (Asteria): skipped: run time budget used up before this company
-- Netflix: time budget used up (stopped reading to keep the run within its time limit)
+- NBCUniversal: skipped: run time budget used up before this company
+- Netflix: skipped: run time budget used up before this company
 - Paramount Skydance: skipped: run time budget used up before this company
 - Promise Studios: skipped: run time budget used up before this company
 - Runway: skipped: run time budget used up before this company
-- Salesforce: skipped: run time budget used up before this company
-- ServiceTitan: skipped: run time budget used up before this company
-- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
+- ServiceNow: time budget used up (stopped reading to keep the run within its time limit)
+- ServiceTitan: time budget used up (stopped reading to keep the run within its time limit)
+- Snap: skipped: run time budget used up before this company
 - Sony Corporation of America: skipped: run time budget used up before this company
-- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
+- Sony Pictures: skipped: run time budget used up before this company
 - Sphere Entertainment: skipped: run time budget used up before this company
 - True Anomaly: skipped: run time budget used up before this company
 - Uber: skipped: run time budget used up before this company
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Universal Music Group: time budget used up (stopped reading to keep the run within its time limit)
+- Universal Music Group: skipped: run time budget used up before this company
 - Updater: skipped: run time budget used up before this company
 - Upfront Ventures portfolio jobs: skipped: run time budget used up before this company
 - VideoAmp: skipped: run time budget used up before this company
 - VideoAmp (executive board): skipped: run time budget used up before this company
-- WME / Endeavor: skipped: run time budget used up before this company
-- Warner Bros. Discovery: time budget used up (stopped reading to keep the run within its time limit)
+- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
+- Warner Bros. Discovery: skipped: run time budget used up before this company
 - Wrapbook: skipped: run time budget used up before this company
-- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
-- Zillow: skipped: run time budget used up before this company
+- Yahoo: skipped: run time budget used up before this company
+- Zillow: time budget used up (stopped reading to keep the run within its time limit)
+
+Read cut short by the time budget (roles kept, none closed): Salesforce
 
 ## Trial readers (3; roles not logged until confirmed)
 
