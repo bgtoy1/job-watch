@@ -111,4 +111,37 @@ wd_calls = [u for u in calls if "myworkdayjobs.com" in u]
 assert len(wd_calls) <= 6, wd_calls  # 3 tries per rate-limited site, none for skipped sites
 assert not closed
 fj.urllib.request.urlopen = real_urlopen
+
+# Run 8 (Workday rotation, 2026-12-04): with 5 Workday sites and workday_per_run 2, each run reads the 2
+# sites tried longest ago, with browser-like headers; the others are "not due", keep their roles, close none
+# and are not listed as failures. Over 3 runs every site gets a turn.
+WD_JOB = {"total": 1, "jobPostings": [{"title": "Director, Strategy & Operations", "externalPath": "/job/LA/Director_R1",
+                                       "locationsText": "Los Angeles, CA", "postedOn": "Posted Today", "bulletFields": ["R1"]}]}
+WD_DETAIL = {"jobPostingInfo": {"jobDescription": "Pay $200,000 - $260,000", "location": "Los Angeles, CA", "canApply": True}}
+seen_headers = []
+def wd_ok(req, timeout=None):
+    url = req.full_url
+    if "myworkdayjobs.com" in url:
+        seen_headers.append({k.lower(): v for k, v in req.header_items()})
+        return FakeResp(json.dumps(WD_DETAIL if "/job/" in url else WD_JOB).encode())
+    return fake_urlopen(req, timeout)
+fj.urllib.request.urlopen = wd_ok
+fj.time.sleep = lambda s: None
+wds = [{"name": f"R{i}", "ats": "workday", "host": f"r{i}.wd1.myworkdayjobs.com", "tenant": "t", "site": "s"} for i in range(5)]
+comps = wds + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}]
+read_by_run = []
+for _ in range(3):
+    new, closed, status = run(companies=comps, workday_per_run=2)
+    read_by_run.append(sorted(n for n, st in status.items() if n.startswith("R") and st.get("ok")))
+    assert not closed, closed
+    resting = [n for n, st in status.items() if st.get("rotation")]
+    assert len(resting) == 3 and all(status[n].get("skipped") for n in resting), status
+    report = open(os.path.join(fj.REPORTS, "latest.md")).read()
+    assert "not due this run" in report and "- " + resting[0] + ":" not in report.split("## Companies that failed")[1].split("##")[0], report
+assert read_by_run[0] == ["R0", "R1"] and read_by_run[1] == ["R2", "R3"] and "R4" in read_by_run[2], read_by_run
+assert seen_headers and all("Mozilla/5.0 (Windows" in h.get("user-agent", "") and h.get("origin", "").startswith("https://r") for h in seen_headers), seen_headers[:2]
+open_now = json.load(open(os.path.join(fj.DATA, "open.json")))
+assert {j["company"] for j in open_now} >= {"R0", "R1", "R2", "R3", "R4"}, open_now  # rotated sites keep their roles
+fj.time.sleep = real_sleep
+fj.urllib.request.urlopen = real_urlopen
 print("ALL BUDGET TESTS PASSED")

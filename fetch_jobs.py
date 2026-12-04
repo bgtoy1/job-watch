@@ -61,6 +61,15 @@ _BUDGET = {"deadline": None, "hit": False}
 WORKDAY_429_LIMIT = 2
 WORKDAY_MAX_WAIT = 5  # seconds
 
+# Workday rotation (2026-12-04). From Dec 1 Workday answers most requests from GitHub's servers with HTTP 429,
+# while a few still get through. Instead of asking all 17 Workday sites every run, each run checks only the
+# WORKDAY_PER_RUN sites that were tried longest ago (watchlist.json "workday_per_run" overrides), waits
+# WORKDAY_PAUSE seconds between requests and sends browser-like headers. Each site is still checked about
+# once a day. Sites not due this run are reported as such, keep their open roles and never close any.
+WORKDAY_PER_RUN = 3
+WORKDAY_PAUSE = 5.0  # seconds between Workday requests
+ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY-MM-DDTHH:MMZ"}
+
 
 def _fast_fail(url):
     return "myworkdayjobs.com" in (url or "")
@@ -99,10 +108,10 @@ def _body(r):
     return raw
 
 
-def http(url, body=None, timeout=30, retries=2):
-    """GET (or POST JSON when body is given) and return parsed JSON."""
+def http(url, body=None, timeout=30, retries=2, headers=None):
+    """GET (or POST JSON when body is given) and return parsed JSON. `headers` adds to or replaces the defaults."""
     data = json.dumps(body).encode() if body is not None else None
-    headers = {"User-Agent": UA, "Accept": "application/json"}
+    headers = dict({"User-Agent": UA, "Accept": "application/json"}, **(headers or {}))
     if data is not None:
         headers["Content-Type"] = "application/json"
     last, attempt = None, -1
@@ -366,19 +375,26 @@ def fetch_ashby(c, terms):
     return out
 
 
+def workday_http(url, host, site, body=None):
+    """A Workday request with browser-like headers (BROWSER_UA is defined below; read at call time)."""
+    return http(url, body, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9",
+                                    "Origin": f"https://{host}", "Referer": f"https://{host}/en-US/{site}"})
+
+
 def fetch_workday(c, terms):
     base = f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}"
     seen = {}
     for term in terms:
         offset = 0
         while offset < 100:
-            d = http(base + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            d = workday_http(base + "/jobs", c["host"], c["site"],
+                             {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
             posts = d.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath", "")
                 if path and path not in seen:
                     seen[path] = p
-            pause()
+            pause(WORKDAY_PAUSE)
             if len(posts) < 20:
                 break
             offset += 20
@@ -389,13 +405,15 @@ def fetch_workday(c, terms):
         out.append(job(c, "workday", rid, p.get("title"), p.get("locationsText", ""), url,
                        workday_posted(p.get("postedOn")), None, ""))
         out[-1]["_detail"] = base + path
+        out[-1]["_wd"] = (c["host"], c["site"])
     return out
 
 
 def workday_detail(j):
     """Fill pay, locations and start date for a Workday match (one extra call)."""
     try:
-        d = http(j["_detail"]).get("jobPostingInfo", {})
+        host, site = j.get("_wd") or (urllib.parse.urlsplit(j["_detail"]).netloc, "")
+        d = workday_http(j["_detail"], host, site).get("jobPostingInfo", {})
     except Exception:
         return
     text = strip_html(d.get("jobDescription", ""))
@@ -410,7 +428,7 @@ def workday_detail(j):
         j["posted"] = iso_date(d["startDate"])
     if d.get("canApply") is False:
         j["_closed"] = True
-    pause()
+    pause(WORKDAY_PAUSE)
 
 
 def fetch_smartrecruiters(c, terms):
@@ -1659,6 +1677,14 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         c.get("ats") == "workday",
         bool(c.get("budget_seconds")) or (prev_status.get(c["name"], {}).get("seconds") or 0) > 120))
     workday_429 = 0
+    # Workday rotation: only the WORKDAY_PER_RUN Workday sites tried longest ago are read this run.
+    rotation = load(os.path.join(DATA, ROTATION_FILE), {})
+    per_run = int(wl.get("workday_per_run", WORKDAY_PER_RUN))
+    wd_all = [c for c in companies if c.get("ats") == "workday" and (not only or c["name"] in only)]
+    wd_due = {c["name"] for c in sorted(wd_all, key=lambda c: rotation.get(c["name"], ""))[:per_run]} if not only \
+        else {c["name"] for c in wd_all}
+    companies = [c for c in companies if c.get("ats") != "workday"] + \
+        sorted((c for c in companies if c.get("ats") == "workday"), key=lambda c: rotation.get(c["name"], ""))
 
     for c in companies:
         if only and c["name"] not in only:
@@ -1671,6 +1697,13 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 status[c["name"]]["trial"] = True
             print(f"{c['name']}: skipped (run time budget used up)", flush=True)
             continue
+        if c.get("ats") == "workday" and c["name"] not in wd_due:
+            status[c["name"]] = {"ok": False, "skipped": True, "rotation": True, "seconds": 0.0,
+                                 "error": "not due this run (Workday rotation; last tried "
+                                          + (rotation.get(c["name"]) or "never") + ")"}
+            if c.get("trial"):
+                status[c["name"]]["trial"] = True
+            continue
         if c.get("ats") == "workday" and workday_429 >= WORKDAY_429_LIMIT:
             status[c["name"]] = {"ok": False, "skipped": True, "seconds": 0.0,
                                  "error": f"skipped: Workday is rate-limiting this run (HTTP 429 on {workday_429} Workday sites)"}
@@ -1678,6 +1711,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 status[c["name"]]["trial"] = True
             print(f"{c['name']}: skipped (Workday rate-limiting this run)", flush=True)
             continue
+        if c.get("ats") == "workday":
+            rotation[c["name"]] = NOW.strftime("%Y-%m-%dT%H:%MZ")
         _BUDGET["deadline"] = min(started + float(c.get("budget_seconds", company_budget)), run_deadline)
         _BUDGET["hit"] = False
         tries = [c] + [dict(c, **alt) for alt in c.get("try", [])]
@@ -1802,6 +1837,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     save(os.path.join(DATA, "state.json"), state)
     save(os.path.join(DATA, "open.json"), open_now)
     save(os.path.join(DATA, "company_status.json"), {"run": ts, "companies": status})
+    if not only:
+        save(os.path.join(DATA, ROTATION_FILE), rotation)
     if events:
         with open(os.path.join(DATA, "events.jsonl"), "a") as f:
             for e in events:
@@ -1829,9 +1866,12 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
         lines += ["First run: every match is listed as new and no alert was sent.", ""]
     lines += [f"## New since last run ({len(new)})", "", head] + [row(j) for j in sorted(new, key=lambda j: j.get('posted') or '', reverse=True)] + [""]
     lines += [f"## Closed since last run ({len(closed)})", "", head] + [row(j) for j in closed] + [""]
-    failed = {n: s for n, s in status.items() if not s.get("ok") and not s.get("trial")}
+    failed = {n: s for n, s in status.items() if not s.get("ok") and not s.get("trial") and not s.get("rotation")}
     lines += [f"## Companies that failed ({len(failed)})", ""]
     lines += [f"- {n}: {s['error']}" for n, s in sorted(failed.items())] or ["- none"]
+    resting = sorted(n for n, s in status.items() if s.get("rotation"))
+    if resting:
+        lines += ["", "Workday sites not due this run (checked in turn, about once a day): " + ", ".join(resting)]
     cut = sorted(n for n, s in status.items() if s.get("ok") and s.get("budget_hit"))
     if cut:
         lines += ["", "Read cut short by the time budget (roles kept, none closed): " + ", ".join(cut)]
