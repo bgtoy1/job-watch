@@ -2,72 +2,70 @@
  "companies": {
   "2K (Take-Two)": {
    "board": "greenhouse:2k",
-   "jobs_seen": 80,
+   "jobs_seen": 82,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "AEG": {
    "board": "greenhouse:aegworldwide",
-   "jobs_seen": 139,
+   "jobs_seen": 126,
    "matches": 1,
    "ok": true,
    "seconds": 0.2
   },
   "AXS": {
    "board": "greenhouse:axs",
-   "jobs_seen": 18,
+   "jobs_seen": 17,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Adobe": {
-   "board": "workday:adobe/external_experienced",
-   "jobs_seen": 200,
-   "matches": 0,
-   "ok": true,
-   "seconds": 230.5
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Affirm": {
    "board": "greenhouse:affirm",
-   "jobs_seen": 219,
+   "jobs_seen": 217,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Airbnb": {
    "board": "greenhouse:airbnb",
    "jobs_seen": 190,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Amazon": {
-   "board": "amazon:",
-   "jobs_seen": 938,
-   "matches": 1,
-   "ok": true,
-   "seconds": 25.7
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Anthropic": {
    "board": "greenhouse:anthropic",
-   "jobs_seen": 647,
+   "jobs_seen": 648,
    "matches": 0,
    "ok": true,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   "AppLovin": {
    "board": "greenhouse:applovin",
    "jobs_seen": 40,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Apple": {
-   "budget_hit": true,
-   "error": "time budget used up (stopped reading to keep the run within its time limit)",
+   "error": "skipped: run time budget used up before this company",
    "ok": false,
-   "seconds": 1.3
+   "seconds": 0.0,
+   "skipped": true
   },
   "Atlassian": {
    "error": "skipped: run time budget used up before this company",
@@ -77,10 +75,10 @@
   },
   "Block": {
    "board": "greenhouse:block",
-   "jobs_seen": 183,
+   "jobs_seen": 180,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Cast & Crew": {
    "error": "skipped: run time budget used up before this company",
@@ -93,14 +91,14 @@
    "jobs_seen": 105,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Chime": {
    "board": "greenhouse:chime",
-   "jobs_seen": 76,
+   "jobs_seen": 75,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "ChowNow": {
    "error": "skipped: run time budget used up before this company",
@@ -110,17 +108,17 @@
   },
   "Cloudflare": {
    "board": "greenhouse:cloudflare",
-   "jobs_seen": 542,
+   "jobs_seen": 539,
    "matches": 0,
    "ok": true,
    "seconds": 0.5
   },
   "Coinbase": {
    "board": "greenhouse:coinbase",
-   "jobs_seen": 262,
-   "matches": 3,
+   "jobs_seen": 261,
+   "matches": 2,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Cosm": {
    "error": "skipped: run time budget used up before this company",
@@ -145,42 +143,43 @@
   },
   "Crunchyroll": {
    "board": "greenhouse:crunchyroll",
-   "jobs_seen": 86,
+   "jobs_seen": 82,
    "matches": 4,
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   "Databricks": {
    "board": "greenhouse:databricks",
    "jobs_seen": 857,
    "matches": 1,
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "Discord": {
    "board": "greenhouse:discord",
    "jobs_seen": 32,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Disney (Disney Careers site)": {
    "board": "phenom:join.disneycareers.com",
-   "jobs_seen": 398,
+   "budget_hit": true,
+   "jobs_seen": 384,
    "matches": 3,
    "ok": true,
-   "seconds": 14.4
+   "seconds": 11.2
   },
   "DoorDash": {
    "board": "greenhouse:doordashusa",
    "jobs_seen": 399,
    "matches": 10,
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   "Dropbox": {
    "board": "greenhouse:dropbox",
-   "jobs_seen": 70,
+   "jobs_seen": 73,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
@@ -190,7 +189,7 @@
    "jobs_seen": 58,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Electronic Arts": {
    "error": "skipped: run time budget used up before this company",
@@ -200,7 +199,7 @@
   },
   "ElevenLabs": {
    "board": "ashby:elevenlabs",
-   "jobs_seen": 98,
+   "jobs_seen": 96,
    "matches": 3,
    "ok": true,
    "seconds": 0.1
@@ -210,7 +209,7 @@
    "jobs_seen": 65,
    "matches": 4,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Entertainment Partners": {
    "error": "skipped: run time budget used up before this company",
@@ -220,31 +219,31 @@
   },
   "Epic Games": {
    "board": "greenhouse:epicgames",
-   "jobs_seen": 127,
+   "jobs_seen": 122,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
   },
   "Ethos": {
    "board": "greenhouse:ethoslife",
-   "jobs_seen": 71,
+   "jobs_seen": 72,
    "matches": 1,
    "ok": true,
    "seconds": 0.2
   },
   "Fanatics Collectibles": {
    "board": "greenhouse:fanaticscollectibles",
-   "jobs_seen": 219,
+   "jobs_seen": 218,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Figma": {
    "board": "greenhouse:figma",
-   "jobs_seen": 136,
+   "jobs_seen": 135,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Fox": {
    "error": "skipped: run time budget used up before this company",
@@ -254,10 +253,10 @@
   },
   "GitLab": {
    "board": "greenhouse:gitlab",
-   "jobs_seen": 239,
+   "jobs_seen": 237,
    "matches": 1,
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   "GoDaddy": {
    "error": "skipped: run time budget used up before this company",
@@ -266,11 +265,10 @@
    "skipped": true
   },
   "GoodRx": {
-   "board": "workday:goodrx/careers",
-   "jobs_seen": 0,
-   "matches": 0,
-   "ok": true,
-   "seconds": 97.4
+   "budget_hit": true,
+   "error": "time budget used up (stopped reading to keep the run within its time limit)",
+   "ok": false,
+   "seconds": 15.1
   },
   "Google / YouTube": {
    "error": "skipped: run time budget used up before this company",
@@ -280,66 +278,65 @@
   },
   "Grafana Labs": {
    "board": "greenhouse:grafanalabs",
-   "jobs_seen": 144,
+   "jobs_seen": 143,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Gusto": {
    "board": "greenhouse:gusto",
    "jobs_seen": 82,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Hasbro": {
    "board": "greenhouse:hasbro",
    "jobs_seen": 92,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Headway": {
    "board": "ashby:headway",
    "jobs_seen": 81,
    "matches": 2,
    "ok": true,
-   "seconds": 1.4
+   "seconds": 0.1
   },
   "Hims & Hers": {
    "board": "ashby:hims-and-hers",
-   "jobs_seen": 147,
+   "jobs_seen": 148,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "IMAX": {
-   "board": "workday:imax/IMAX-Careers",
-   "jobs_seen": 11,
-   "matches": 1,
-   "ok": true,
-   "seconds": 6.4
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Instacart": {
    "board": "greenhouse:instacart",
    "jobs_seen": 101,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Jam City": {
    "board": "lever:jamcity",
    "jobs_seen": 13,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "LA28": {
    "board": "greenhouse:la28careers",
    "jobs_seen": 52,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Legendary Entertainment": {
    "board": "paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a",
@@ -353,10 +350,12 @@
    "trial": true
   },
   "Live Nation": {
-   "error": "skipped: run time budget used up before this company",
-   "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "board": "workday:livenation/LNExternalSite",
+   "budget_hit": true,
+   "jobs_seen": 301,
+   "matches": 2,
+   "ok": true,
+   "seconds": 294.1
   },
   "Luma AI": {
    "error": "skipped: run time budget used up before this company",
@@ -366,37 +365,37 @@
   },
   "Lyft": {
    "board": "greenhouse:lyft",
-   "jobs_seen": 140,
+   "jobs_seen": 143,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Match Group": {
    "board": "lever:matchgroup",
    "jobs_seen": 73,
    "matches": 0,
    "ok": true,
-   "seconds": 8.8
+   "seconds": 0.9
   },
   "Mesh": {
    "board": "greenhouse:mesh",
    "jobs_seen": 25,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Metropolis": {
    "board": "greenhouse:metropolis",
    "jobs_seen": 85,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Microsoft": {
-   "budget_hit": true,
-   "error": "time budget used up (stopped reading to keep the run within its time limit)",
+   "error": "skipped: run time budget used up before this company",
    "ok": false,
-   "seconds": 502.1
+   "seconds": 0.0,
+   "skipped": true
   },
   "Moonvalley (Asteria)": {
    "error": "skipped: run time budget used up before this company",
@@ -409,14 +408,13 @@
    "jobs_seen": 190,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "NBCUniversal": {
-   "board": "smartrecruiters:NBCUniversal3",
-   "jobs_seen": 276,
-   "matches": 5,
-   "ok": true,
-   "seconds": 5.6
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Nametag": {
    "board": "greenhouse:nametag",
@@ -426,11 +424,10 @@
    "seconds": 0.1
   },
   "Netflix": {
-   "board": "netflix:",
-   "jobs_seen": 358,
-   "matches": 12,
-   "ok": true,
-   "seconds": 349.3
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Niantic": {
    "board": "ashby:niantic-spatial",
@@ -444,25 +441,25 @@
    "jobs_seen": 7,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "Notion": {
    "board": "ashby:notion",
-   "jobs_seen": 178,
+   "jobs_seen": 177,
    "matches": 4,
    "ok": true,
    "seconds": 0.1
   },
   "Okta": {
    "board": "greenhouse:okta",
-   "jobs_seen": 366,
+   "jobs_seen": 367,
    "matches": 0,
    "ok": true,
    "seconds": 0.3
   },
   "OpenAI": {
    "board": "ashby:openai",
-   "jobs_seen": 882,
+   "jobs_seen": 885,
    "matches": 13,
    "ok": true,
    "seconds": 0.2
@@ -472,7 +469,7 @@
    "jobs_seen": 93,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Paramount Skydance": {
    "error": "skipped: run time budget used up before this company",
@@ -482,14 +479,14 @@
   },
   "Perplexity": {
    "board": "ashby:perplexity",
-   "jobs_seen": 144,
+   "jobs_seen": 143,
    "matches": 3,
    "ok": true,
    "seconds": 0.1
   },
   "Pinterest": {
    "board": "greenhouse:pinterest",
-   "jobs_seen": 151,
+   "jobs_seen": 150,
    "matches": 2,
    "ok": true,
    "seconds": 0.2
@@ -516,31 +513,31 @@
   },
   "Reddit": {
    "board": "greenhouse:reddit",
-   "jobs_seen": 162,
+   "jobs_seen": 163,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Riot Games": {
    "board": "greenhouse:riotgames",
-   "jobs_seen": 196,
+   "jobs_seen": 197,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Robinhood": {
    "board": "greenhouse:robinhood",
    "jobs_seen": 179,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Roblox": {
    "board": "greenhouse:roblox",
-   "jobs_seen": 259,
+   "jobs_seen": 258,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Rula": {
    "board": "ashby:rula",
@@ -556,52 +553,48 @@
    "skipped": true
   },
   "Salesforce": {
-   "board": "workday:salesforce/External_Career_Site",
-   "jobs_seen": 278,
-   "matches": 1,
-   "ok": true,
-   "seconds": 299.0
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Samsara": {
    "board": "greenhouse:samsara",
-   "jobs_seen": 297,
+   "jobs_seen": 298,
    "matches": 0,
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "Scopely": {
    "board": "greenhouse:scopely",
-   "jobs_seen": 160,
+   "jobs_seen": 158,
    "matches": 1,
    "ok": true,
    "seconds": 0.2
   },
   "ServiceNow": {
-   "board": "smartrecruiters:ServiceNow",
-   "jobs_seen": 0,
-   "matches": 0,
-   "ok": true,
-   "seconds": 5.0
+   "error": "skipped: run time budget used up before this company",
+   "ok": false,
+   "seconds": 0.0,
+   "skipped": true
   },
   "ServiceTitan": {
-   "board": "workday:servicetitan/ServiceTitan",
-   "jobs_seen": 79,
-   "matches": 0,
-   "ok": true,
-   "seconds": 82.3
+   "budget_hit": true,
+   "error": "time budget used up (stopped reading to keep the run within its time limit)",
+   "ok": false,
+   "seconds": 15.1
   },
   "Skydance": {
    "board": "lever:skydance",
    "jobs_seen": 1,
    "matches": 0,
    "ok": true,
-   "seconds": 0.6
+   "seconds": 11.8
   },
   "Snap": {
-   "error": "skipped: run time budget used up before this company",
+   "error": "HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs",
    "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 222.3
   },
   "Sony Corporation of America": {
    "error": "skipped: run time budget used up before this company",
@@ -614,13 +607,12 @@
    "jobs_seen": 120,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Sony Pictures": {
-   "error": "skipped: run time budget used up before this company",
+   "error": "HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs",
    "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 223.1
   },
   "Sphere Entertainment": {
    "error": "skipped: run time budget used up before this company",
@@ -633,28 +625,28 @@
    "jobs_seen": 106,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   "Stripe": {
    "board": "greenhouse:stripe",
-   "jobs_seen": 761,
+   "jobs_seen": 760,
    "matches": 6,
    "ok": true,
    "seconds": 0.4
   },
   "StubHub": {
    "board": "greenhouse:stubhubinc",
-   "jobs_seen": 55,
+   "jobs_seen": 54,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Toast": {
    "board": "greenhouse:toast",
-   "jobs_seen": 293,
+   "jobs_seen": 292,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "True Anomaly": {
    "error": "skipped: run time budget used up before this company",
@@ -692,13 +684,12 @@
   "Udemy (Coursera)": {
    "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true",
    "ok": false,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "Universal Music Group": {
-   "error": "skipped: run time budget used up before this company",
+   "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs",
    "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 222.3
   },
   "Updater": {
    "error": "skipped: run time budget used up before this company",
@@ -725,36 +716,37 @@
    "skipped": true
   },
   "WME / Endeavor": {
-   "error": "skipped: run time budget used up before this company",
+   "budget_hit": true,
+   "error": "time budget used up (stopped reading to keep the run within its time limit)",
    "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 90.2
   },
   "Warner Bros. Discovery": {
-   "error": "skipped: run time budget used up before this company",
+   "budget_hit": true,
+   "error": "time budget used up (stopped reading to keep the run within its time limit)",
    "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 249.8
   },
   "Waymo": {
    "board": "greenhouse:waymo",
-   "jobs_seen": 345,
+   "jobs_seen": 340,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Webflow": {
    "board": "ashby:webflow",
    "jobs_seen": 31,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "Workiva": {
-   "error": "skipped: run time budget used up before this company",
-   "ok": false,
-   "seconds": 0.0,
-   "skipped": true
+   "board": "workday:workiva/careers",
+   "jobs_seen": 84,
+   "matches": 1,
+   "ok": true,
+   "seconds": 212.4
   },
   "Wrapbook": {
    "error": "skipped: run time budget used up before this company",
@@ -763,15 +755,16 @@
    "skipped": true
   },
   "Yahoo": {
+   "budget_hit": true,
+   "error": "time budget used up (stopped reading to keep the run within its time limit)",
+   "ok": false,
+   "seconds": 289.5
+  },
+  "Zillow": {
    "error": "skipped: run time budget used up before this company",
    "ok": false,
    "seconds": 0.0,
    "skipped": true
-  },
-  "Zillow": {
-   "error": "HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs",
-   "ok": false,
-   "seconds": 222.4
   },
   "a16z portfolio jobs": {
    "error": "skipped: run time budget used up before this company",
@@ -781,5 +774,5 @@
    "trial": true
   }
  },
- "run": "2026-12-03T23:00Z"
+ "run": "2026-12-04T02:45Z"
 }
