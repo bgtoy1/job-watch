@@ -1,4 +1,4 @@
-# Job check 2026-12-04T16:26Z
+# Job check 2026-12-04T17:19Z
 
 ## New since last run (0)
 
@@ -10,56 +10,34 @@
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (40)
+## Companies that failed (20)
 
-- Adobe: time budget used up (stopped reading to keep the run within its time limit)
-- Amazon: skipped: run time budget used up before this company
-- Apple: skipped: run time budget used up before this company
-- Atlassian: skipped: run time budget used up before this company
-- Cast & Crew: skipped: run time budget used up before this company
-- ChowNow: skipped: run time budget used up before this company
-- Electronic Arts: skipped: run time budget used up before this company
-- Entertainment Partners: skipped: run time budget used up before this company
-- Fox: skipped: run time budget used up before this company
-- GoDaddy: skipped: run time budget used up before this company
-- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
-- Google / YouTube: skipped: run time budget used up before this company
-- IMAX: skipped: run time budget used up before this company
-- Luma AI: skipped: run time budget used up before this company
-- Microsoft: skipped: run time budget used up before this company
-- Moonvalley (Asteria): skipped: run time budget used up before this company
-- NBCUniversal: skipped: run time budget used up before this company
-- Netflix: skipped: run time budget used up before this company
-- Paramount Skydance: skipped: run time budget used up before this company
-- Promise Studios: skipped: run time budget used up before this company
-- Runway: skipped: run time budget used up before this company
-- ServiceNow: time budget used up (stopped reading to keep the run within its time limit)
-- ServiceTitan: time budget used up (stopped reading to keep the run within its time limit)
-- Snap: skipped: run time budget used up before this company
-- Sony Corporation of America: skipped: run time budget used up before this company
-- Sony Pictures: skipped: run time budget used up before this company
-- Sphere Entertainment: skipped: run time budget used up before this company
-- True Anomaly: skipped: run time budget used up before this company
-- Uber: skipped: run time budget used up before this company
+- Adobe: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Cast & Crew: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Fox: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- GoodRx: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- IMAX: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Live Nation: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
+- Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Salesforce: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- ServiceTitan: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Snap: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Sony Corporation of America: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Sony Pictures: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Universal Music Group: skipped: run time budget used up before this company
-- Updater: skipped: run time budget used up before this company
-- Upfront Ventures portfolio jobs: skipped: run time budget used up before this company
-- VideoAmp: skipped: run time budget used up before this company
-- VideoAmp (executive board): skipped: run time budget used up before this company
-- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
-- Warner Bros. Discovery: skipped: run time budget used up before this company
-- Wrapbook: skipped: run time budget used up before this company
-- Yahoo: skipped: run time budget used up before this company
-- Zillow: time budget used up (stopped reading to keep the run within its time limit)
-
-Read cut short by the time budget (roles kept, none closed): Salesforce
+- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
+- WME / Endeavor: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Warner Bros. Discovery: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Workiva: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
+- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 
 ## Trial readers (3; roles not logged until confirmed)
 
-- Cosm: FAILED: skipped: run time budget used up before this company
+- Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 531159 bytes
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
-- a16z portfolio jobs: FAILED: skipped: run time budget used up before this company
+- a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
 ## All open matches (136)
 
@@ -67,6 +45,7 @@ Read cut short by the time budget (roles kept, none closed): Salesforce
 |---|---|---|---|---|
 | 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
+| 2026-12-03 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
 | 2026-12-02 | NBCUniversal | [Sr. Manager, Finance](https://jobs.smartrecruiters.com/NBCUniversal3/744000164877629) | Universal City, CALIFORNIA, United States | — |
 | 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
@@ -84,7 +63,6 @@ Read cut short by the time budget (roles kept, none closed): Salesforce
 | 2026-11-27 | Zillow | [Corporate Development Senior Manager](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773) | Remote-USA | $158–252K |
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-25 | Disney (Disney Careers site) | [Sr Manager Franchise & Commercial Strategy](https://join.disneycareers.com/global/en/job/10164438/sr-manager-franchise-commercial-strategy) | Glendale, CA, USA; Celebration, FL, USA | — |
-| 2026-11-24 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
 | 2026-11-23 | Snap | [Senior Manager, Corporate Development](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Francisco-California/Senior-Manager--Corporate-Development_R0047576-1) | 3 Locations; San Francisco, California; New York, New York;  | $229–343K |
