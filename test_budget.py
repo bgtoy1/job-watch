@@ -83,4 +83,32 @@ new, closed, status = run()
 assert not closed and not new
 open_now = json.load(open(os.path.join(fj.DATA, "open.json")))
 assert {j["company"] for j in open_now} == {"Netflix", "GH Co"}, open_now
+
+# Run 7 (Workday, 2026-12-03): every Workday site answers 429. Each gives up after short waits, Workday
+# companies run after the others, and after 2 rate-limited Workday sites the rest are skipped.
+calls = []
+real_urlopen = fj.urllib.request.urlopen
+def wd_urlopen(req, timeout=None):
+    url = req.full_url
+    calls.append(url)
+    if "myworkdayjobs.com" in url:
+        raise urllib.error.HTTPError(url, 429, "Too Many Requests", {"Retry-After": "90"}, None)
+    return real_urlopen(req, timeout)
+fj.urllib.request.urlopen = wd_urlopen
+slept = []
+real_sleep = fj.time.sleep
+fj.time.sleep = lambda s: slept.append(s)
+wds = [{"name": f"WD{i}", "ats": "workday", "host": f"wd{i}.wd1.myworkdayjobs.com", "tenant": "t", "site": "s"} for i in range(4)]
+new, closed, status = run(companies=wds + [{"name": "Netflix", "ats": "netflix", "budget_seconds": 2},
+                                           {"name": "GH Co", "ats": "greenhouse", "id": "x"}])
+fj.time.sleep = real_sleep
+assert status["GH Co"]["ok"] and status["Netflix"]["ok"], status
+assert [n for n in status][:2] == ["GH Co", "Netflix"], list(status)  # Workday last
+assert "HTTP 429" in status["WD0"]["error"] and "HTTP 429" in status["WD1"]["error"], status
+assert status["WD2"].get("skipped") and status["WD3"].get("skipped"), status
+assert max(slept) <= fj.WORKDAY_MAX_WAIT + 6, slept  # no 90-second Retry-After waits
+wd_calls = [u for u in calls if "myworkdayjobs.com" in u]
+assert len(wd_calls) <= 6, wd_calls  # 3 tries per rate-limited site, none for skipped sites
+assert not closed
+fj.urllib.request.urlopen = real_urlopen
 print("ALL BUDGET TESTS PASSED")

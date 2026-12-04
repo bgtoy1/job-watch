@@ -54,6 +54,17 @@ DEFAULT_COMPANY_BUDGET = 300   # seconds per company unless watchlist.json sets 
 DEFAULT_RUN_BUDGET_MIN = 32    # minutes for all companies; the rest are skipped and reported
 _BUDGET = {"deadline": None, "hit": False}
 
+# Workday (2026-12-03): from Dec 1 every *.myworkdayjobs.com site answered HTTP 429 to the checker, and the
+# long rate-limit waits on 8 Workday companies used up the whole run. Workday requests now give up after two
+# short waits, Workday companies are read last, and once WORKDAY_429_LIMIT of them are rate-limited in a run
+# the remaining ones are skipped (reported, never closing roles).
+WORKDAY_429_LIMIT = 2
+WORKDAY_MAX_WAIT = 5  # seconds
+
+
+def _fast_fail(url):
+    return "myworkdayjobs.com" in (url or "")
+
 
 class BudgetExceeded(RuntimeError):
     pass
@@ -95,7 +106,8 @@ def http(url, body=None, timeout=30, retries=2):
     if data is not None:
         headers["Content-Type"] = "application/json"
     last, attempt = None, -1
-    limit = retries + RATE_LIMIT_EXTRA_RETRIES
+    fast = _fast_fail(url)
+    limit = retries + (0 if fast else RATE_LIMIT_EXTRA_RETRIES)
     while attempt < retries:
         attempt += 1
         _check_budget()
@@ -109,7 +121,7 @@ def http(url, body=None, timeout=30, retries=2):
                 break
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)  # keep going: rate limits clear after a pause
-                _sleep(_retry_wait(e, attempt))
+                _sleep(min(_retry_wait(e, attempt), WORKDAY_MAX_WAIT) if fast else _retry_wait(e, attempt))
                 continue
         except Exception as e:  # network, JSON
             last = f"{type(e).__name__}: {e}"
@@ -139,7 +151,8 @@ def http_raw(url, body=None, headers=None, timeout=30, retries=1, form=False):
             h["Content-Type"] = "application/json"
     h.update(headers or {})
     last, attempt = None, -1
-    limit = retries + RATE_LIMIT_EXTRA_RETRIES
+    fast = _fast_fail(url)
+    limit = retries + (0 if fast else RATE_LIMIT_EXTRA_RETRIES)
     while attempt < retries:
         attempt += 1
         _check_budget()
@@ -153,7 +166,7 @@ def http_raw(url, body=None, headers=None, timeout=30, retries=1, form=False):
                 break
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)
-                _sleep(_retry_wait(e, attempt))
+                _sleep(min(_retry_wait(e, attempt), WORKDAY_MAX_WAIT) if fast else _retry_wait(e, attempt))
                 continue
         except Exception as e:
             last = f"{type(e).__name__}: {e}"
@@ -1641,7 +1654,11 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     company_budget = float(wl.get("company_budget_seconds", DEFAULT_COMPANY_BUDGET))
     # Companies that were slow last run (Microsoft, Netflix) go last, so a slow site can only
     # crowd out other slow sites, never the quick boards.
-    companies = sorted(wl["companies"], key=lambda c: (prev_status.get(c["name"], {}).get("seconds") or 0) > 120)
+    # Order: quick boards first, then slow sites (Microsoft, Netflix, or slow last run), Workday last.
+    companies = sorted(wl["companies"], key=lambda c: (
+        c.get("ats") == "workday",
+        bool(c.get("budget_seconds")) or (prev_status.get(c["name"], {}).get("seconds") or 0) > 120))
+    workday_429 = 0
 
     for c in companies:
         if only and c["name"] not in only:
@@ -1653,6 +1670,13 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
             if c.get("trial"):
                 status[c["name"]]["trial"] = True
             print(f"{c['name']}: skipped (run time budget used up)", flush=True)
+            continue
+        if c.get("ats") == "workday" and workday_429 >= WORKDAY_429_LIMIT:
+            status[c["name"]] = {"ok": False, "skipped": True, "seconds": 0.0,
+                                 "error": f"skipped: Workday is rate-limiting this run (HTTP 429 on {workday_429} Workday sites)"}
+            if c.get("trial"):
+                status[c["name"]]["trial"] = True
+            print(f"{c['name']}: skipped (Workday rate-limiting this run)", flush=True)
             continue
         _BUDGET["deadline"] = min(started + float(c.get("budget_seconds", company_budget)), run_deadline)
         _BUDGET["hit"] = False
@@ -1724,6 +1748,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         _BUDGET["deadline"] = None
         status[c["name"]]["seconds"] = round(time.time() - started, 1)
         st = status[c["name"]]
+        if c.get("ats") == "workday" and not st["ok"] and "HTTP 429" in st.get("error", ""):
+            workday_429 += 1
         print(f"{c['name']}: {'ok' if st['ok'] else 'FAILED'} in {st['seconds']}s"
               + (f", {st.get('jobs_seen')} postings, {st.get('matches')} matches" if st["ok"] else f" ({st['error'][:120]})")
               + (" [time budget hit]" if st.get("budget_hit") else ""), flush=True)
