@@ -1,9 +1,11 @@
-# Job check 2026-12-04T19:33Z
+# Job check 2026-12-04T19:56Z
 
-## New since last run (0)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
+| 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 
 ## Closed since last run (1)
 
@@ -11,27 +13,16 @@
 |---|---|---|---|---|
 | 2026-09-18 | True Anomaly | [Lead, Development Planning, Production](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5217948007) | Long Beach, CA | $150–240K |
 
-## Companies that failed (19)
+## Companies that failed (6)
 
-- Adobe: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Cast & Crew: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Fox: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- GoodRx: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- IMAX: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Live Nation: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Salesforce: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- ServiceTitan: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Snap: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Sony Corporation of America: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Sony Pictures: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Netflix: time budget used up (stopped reading to keep the run within its time limit)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 - Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
-- WME / Endeavor: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Warner Bros. Discovery: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
-- Workiva: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
-- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -39,10 +30,11 @@
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (135)
+## All open matches (137)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
 | 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
@@ -111,6 +103,7 @@
 | 2026-10-26 | Headway | [Director of GTM Finance](https://jobs.ashbyhq.com/headway/f4f2074d-ba04-44c3-802f-2add9fdc6388) | Remote | $169–265K |
 | 2026-10-26 | Chainguard | [Strategy & Operations Senior Manager, Security and Technology](https://job-boards.greenhouse.io/chainguard/jobs/4708770006) | United States - Remote | $200–235K |
 | 2026-10-26 | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | $202–265K |
+| 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 | 2026-10-23 | True Anomaly | [VP, FP&A and Program Finance](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5265137007) | Denver, CO; Long Beach, CA | $300–360K |
 | 2026-10-23 | Netflix | [Director, FP&A, Content](https://explore.jobs.netflix.net/careers/job/790319098004) | Los Angeles,California,United States of America | — |
 | 2026-10-22 | Crunchyroll | [Strategic Initiatives Director](https://boards.greenhouse.io/crunchyroll/jobs/8286617?gh_jid=8286617) | Los Angeles, California, United States | $196–245K |
