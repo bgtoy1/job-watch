@@ -1,22 +1,20 @@
-# Job check 2026-12-04T07:52Z
+# Job check 2026-12-04T10:28Z
 
-## New since last run (3)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
-| 2026-12-01 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | $122–255K |
-| 2026-11-04+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
-
-## Closed since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-10 | Amazon | [Enterprise Strategy & Ops Lead, Amazon Supply Chain Services, Amazon Freight](https://www.amazon.jobs/en/jobs/10601539/enterprise-strategy-ops-lead-amazon-supply-chain-services-amazon-freight) | Santa Monica, California, USA | — |
 
-## Companies that failed (34)
+## Closed since last run (0)
 
-- Adobe: skipped: run time budget used up before this company
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+
+## Companies that failed (42)
+
+- Adobe: time budget used up (stopped reading to keep the run within its time limit)
+- Amazon: skipped: run time budget used up before this company
+- Apple: skipped: run time budget used up before this company
 - Atlassian: skipped: run time budget used up before this company
 - Cast & Crew: skipped: run time budget used up before this company
 - ChowNow: skipped: run time budget used up before this company
@@ -24,34 +22,38 @@
 - Entertainment Partners: skipped: run time budget used up before this company
 - Fox: skipped: run time budget used up before this company
 - GoDaddy: skipped: run time budget used up before this company
-- GoodRx: skipped: run time budget used up before this company
+- GoodRx: time budget used up (stopped reading to keep the run within its time limit)
 - Google / YouTube: skipped: run time budget used up before this company
+- IMAX: skipped: run time budget used up before this company
 - Luma AI: skipped: run time budget used up before this company
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
+- Microsoft: skipped: run time budget used up before this company
 - Moonvalley (Asteria): skipped: run time budget used up before this company
+- NBCUniversal: skipped: run time budget used up before this company
 - Netflix: skipped: run time budget used up before this company
 - Paramount Skydance: skipped: run time budget used up before this company
 - Promise Studios: skipped: run time budget used up before this company
 - Runway: skipped: run time budget used up before this company
-- Salesforce: skipped: run time budget used up before this company
-- ServiceTitan: skipped: run time budget used up before this company
-- Snap: time budget used up (stopped reading to keep the run within its time limit)
+- Salesforce: time budget used up (stopped reading to keep the run within its time limit)
+- ServiceNow: time budget used up (stopped reading to keep the run within its time limit)
+- ServiceTitan: time budget used up (stopped reading to keep the run within its time limit)
+- Snap: skipped: run time budget used up before this company
 - Sony Corporation of America: skipped: run time budget used up before this company
-- Sony Pictures: time budget used up (stopped reading to keep the run within its time limit)
+- Sony Pictures: skipped: run time budget used up before this company
 - Sphere Entertainment: skipped: run time budget used up before this company
 - True Anomaly: skipped: run time budget used up before this company
-- Uber: oracle CX_1: time budget used up (stopped reading to keep the r | UberCareers: time budget used up (stopped reading to keep the r | CX_1001: time budget used up (stopped reading to keep the r | CX: ti
+- Uber: skipped: run time budget used up before this company
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Universal Music Group: skipped: run time budget used up before this company
 - Updater: skipped: run time budget used up before this company
 - Upfront Ventures portfolio jobs: skipped: run time budget used up before this company
 - VideoAmp: skipped: run time budget used up before this company
 - VideoAmp (executive board): skipped: run time budget used up before this company
-- WME / Endeavor: skipped: run time budget used up before this company
-- Warner Bros. Discovery: time budget used up (stopped reading to keep the run within its time limit)
+- WME / Endeavor: time budget used up (stopped reading to keep the run within its time limit)
+- Warner Bros. Discovery: skipped: run time budget used up before this company
+- Workiva: skipped: run time budget used up before this company
 - Wrapbook: skipped: run time budget used up before this company
-- Zillow: skipped: run time budget used up before this company
-
-Read cut short by the time budget (roles kept, none closed): Universal Music Group
+- Yahoo: skipped: run time budget used up before this company
+- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -63,16 +65,16 @@ Read cut short by the time budget (roles kept, none closed): Universal Music Gro
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
-| 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-02 | NBCUniversal | [Sr. Manager, Finance](https://jobs.smartrecruiters.com/NBCUniversal3/744000164877629) | Universal City, CALIFORNIA, United States | — |
 | 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
 | 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | — |
 | 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
 | 2026-12-01 | DoorDash | [Senior Manager, New Verticals - Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8434445) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
-| 2026-12-01 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | $150–326K |
 | 2026-12-01 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | $122–255K |
+| 2026-12-01 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | $150–326K |
 | 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 | 2026-11-30 | OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5) | San Francisco; New York City; Remote | $333–445K |
 | 2026-11-30 | Netflix | [Senior Manager, Post Services  - UCAN Operations](https://explore.jobs.netflix.net/careers/job/790319717521) | Los Angeles,California,United States of America | — |
