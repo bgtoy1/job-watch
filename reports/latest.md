@@ -1,23 +1,23 @@
-# Job check 2026-12-05T13:32Z
+# Job check 2026-12-05T16:09Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-02 | Universal Music Group | [Director, YouTube Strategy and Audience Development](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Director--YouTube-Strategy-and-Audience-Development_UMG-28291) | Los Angeles, California | — |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (4)
+## Companies that failed (3)
 
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Sony Corporation of America: HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Yahoo, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -25,7 +25,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, 
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (135)
+## All open matches (136)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, 
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
 | 2026-12-02 | NBCUniversal | [Sr. Manager, Finance](https://jobs.smartrecruiters.com/NBCUniversal3/744000164877629) | Universal City, CALIFORNIA, United States | — |
+| 2026-12-02 | Universal Music Group | [Director, YouTube Strategy and Audience Development](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Director--YouTube-Strategy-and-Audience-Development_UMG-28291) | Los Angeles, California | — |
 | 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
 | 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | $230–270K |
 | 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
@@ -81,8 +82,9 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, 
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
 | 2026-11-07 | Upfront Ventures portfolio jobs | [Managed Services Lead, Community & Player Operations (Pragma)](https://ats.rippling.com/pragma/jobs/1c0c5aec-2651-4ca0-83eb-8d7bdab651e4) | Canada; Remote; Europe; North America; Remote | — |
 | 2026-11-05+ | Fox | [Senior Manager, Client Operations](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Senior-Manager--Client-Operations_R50034180) | Los Angeles, California, USA | — |
+| 2026-11-05+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
+| 2026-11-05+ | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | — |
 | 2026-11-05 | Upfront Ventures portfolio jobs | [Head of Provider Growth Strategy & Operations (Rula)](https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c) | United States; Remote; Remote | $248–294K |
-| 2026-11-04+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
 | 2026-11-04 | Rula | [Head of Provider Growth Strategy & Operations](https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c) | Remote - United States | $248–294K |
 | 2026-11-03 | Ramp | [Senior Manager, Customer Experience Strategy & Operations](https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803) | New York, NY (HQ); San Francisco, CA; Remote (US) | $175–250K |
 | 2026-11-03 | Netflix | [Product Operations Lead: Core Discovery](https://explore.jobs.netflix.net/careers/job/790319295260) | Remote, United States | — |
@@ -98,7 +100,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, 
 | 2026-10-27 | NBCUniversal | [VP, Production Finance - DreamWorks](https://jobs.smartrecruiters.com/NBCUniversal3/744000158135959) | Glendale, CALIFORNIA, United States | — |
 | 2026-10-26 | Headway | [Director of GTM Finance](https://jobs.ashbyhq.com/headway/f4f2074d-ba04-44c3-802f-2add9fdc6388) | Remote | $169–265K |
 | 2026-10-26 | Chainguard | [Strategy & Operations Senior Manager, Security and Technology](https://job-boards.greenhouse.io/chainguard/jobs/4708770006) | United States - Remote | $200–235K |
-| 2026-10-26 | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | $202–265K |
 | 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 | 2026-10-23 | True Anomaly | [VP, FP&A and Program Finance](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5265137007) | Denver, CO; Long Beach, CA | $300–360K |
 | 2026-10-23 | Netflix | [Director, FP&A, Content](https://explore.jobs.netflix.net/careers/job/790319098004) | Los Angeles,California,United States of America | — |
