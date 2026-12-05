@@ -1,4 +1,4 @@
-# Job check 2026-12-05T04:28Z
+# Job check 2026-12-05T07:41Z
 
 ## New since last run (0)
 
@@ -10,13 +10,15 @@
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (3)
+## Companies that failed (5)
 
+- Adobe: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+- GoodRx: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- ServiceTitan: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
+Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, IMAX, Live Nation, Salesforce, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
