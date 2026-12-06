@@ -70,6 +70,45 @@ WORKDAY_PER_RUN = 3
 WORKDAY_PAUSE = 5.0  # seconds between Workday requests
 ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY-MM-DDTHH:MMZ"}
 
+# Workday retries and attempt log (2026-12-05). A site refused with HTTP 429 keeps its old place at the front
+# of the rotation, so the next run (3 hours later, from a different GitHub machine) tries it again instead of
+# waiting a day. After WORKDAY_QUICK_RETRIES refusals in a row it goes to the back as usual, so a site that is
+# always refused can't crowd out the others. Every Workday attempt is appended to WORKDAY_LOG (time, site,
+# Workday data center, result, the runner's public IP) to show whether refusals follow the time of day or the
+# machine the run happens to get.
+WORKDAY_QUICK_RETRIES = 2
+WORKDAY_LOG = "workday_log.jsonl"  # in DATA, one JSON line per Workday attempt
+IP_URL = "https://api.ipify.org"
+
+
+def runner_ip():
+    """The machine's public IP (for the Workday log); empty when the lookup fails."""
+    try:
+        req = urllib.request.Request(IP_URL, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=5) as r:
+            ip = _body(r).decode("ascii", "replace").strip()
+        return ip if re.fullmatch(r"[0-9a-fA-F.:]{3,45}", ip) else ""
+    except Exception:
+        return ""
+
+
+def refused_streaks(path):
+    """{company: number of HTTP 429 refusals in a row at the end of the Workday log}."""
+    streak = {}
+    try:
+        with open(path) as f:
+            for line in f:
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                name = e.get("company")
+                if name:
+                    streak[name] = streak.get(name, 0) + 1 if e.get("result") == "refused" else 0
+    except FileNotFoundError:
+        pass
+    return streak
+
 
 def _fast_fail(url):
     return "myworkdayjobs.com" in (url or "")
@@ -1685,6 +1724,9 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         else {c["name"] for c in wd_all}
     companies = [c for c in companies if c.get("ats") != "workday"] + \
         sorted((c for c in companies if c.get("ats") == "workday"), key=lambda c: rotation.get(c["name"], ""))
+    wd_log_path = os.path.join(DATA, WORKDAY_LOG)
+    wd_streaks = refused_streaks(wd_log_path)
+    wd_log, wd_ip = [], (runner_ip() if wd_due else "")
 
     for c in companies:
         if only and c["name"] not in only:
@@ -1711,6 +1753,7 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 status[c["name"]]["trial"] = True
             print(f"{c['name']}: skipped (Workday rate-limiting this run)", flush=True)
             continue
+        wd_prev = rotation.get(c["name"])  # restored if Workday refuses this site (retry next run)
         if c.get("ats") == "workday":
             rotation[c["name"]] = NOW.strftime("%Y-%m-%dT%H:%MZ")
         _BUDGET["deadline"] = min(started + float(c.get("budget_seconds", company_budget)), run_deadline)
@@ -1785,6 +1828,32 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         st = status[c["name"]]
         if c.get("ats") == "workday" and not st["ok"] and "HTTP 429" in st.get("error", ""):
             workday_429 += 1
+        if c.get("ats") == "workday":
+            refused = not st["ok"] and "HTTP 429" in st.get("error", "")
+            result = "ok" if st["ok"] else ("refused" if refused else "failed")
+            dc = re.search(r"\.(wd\d+)\.", c.get("host", ""))
+            entry = {"ts": NOW.strftime("%Y-%m-%dT%H:%MZ"),
+                     "at": dt.datetime.fromtimestamp(started, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                     "company": c["name"], "dc": dc.group(1) if dc else "", "result": result,
+                     "seconds": st["seconds"], "ip": wd_ip}
+            if st["ok"]:
+                entry["jobs_seen"] = st.get("jobs_seen")
+                if st.get("budget_hit"):
+                    entry["cut_short"] = True
+            else:
+                entry["error"] = st.get("error", "")[:200]
+            if only:
+                entry["manual"] = True  # run by hand for named companies, not the scheduled rotation
+            wd_log.append(entry)
+            if refused and not only:
+                wd_streaks[c["name"]] = wd_streaks.get(c["name"], 0) + 1
+                if wd_streaks[c["name"]] <= WORKDAY_QUICK_RETRIES:
+                    # Keep the old place in the rotation so the next run tries this site again.
+                    if wd_prev:
+                        rotation[c["name"]] = wd_prev
+                    else:
+                        rotation.pop(c["name"], None)
+                    st["retry_next_run"] = True
         print(f"{c['name']}: {'ok' if st['ok'] else 'FAILED'} in {st['seconds']}s"
               + (f", {st.get('jobs_seen')} postings, {st.get('matches')} matches" if st["ok"] else f" ({st['error'][:120]})")
               + (" [time budget hit]" if st.get("budget_hit") else ""), flush=True)
@@ -1839,6 +1908,11 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     save(os.path.join(DATA, "company_status.json"), {"run": ts, "companies": status})
     if not only:
         save(os.path.join(DATA, ROTATION_FILE), rotation)
+    if wd_log:
+        os.makedirs(DATA, exist_ok=True)
+        with open(wd_log_path, "a") as f:
+            for e in wd_log:
+                f.write(json.dumps(e, ensure_ascii=False) + "\n")
     if events:
         with open(os.path.join(DATA, "events.jsonl"), "a") as f:
             for e in events:
@@ -1872,6 +1946,9 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
     resting = sorted(n for n, s in status.items() if s.get("rotation"))
     if resting:
         lines += ["", "Workday sites not due this run (checked in turn, about once a day): " + ", ".join(resting)]
+    retry = sorted(n for n, s in status.items() if s.get("retry_next_run"))
+    if retry:
+        lines += ["", "Workday sites refused (HTTP 429) and tried again next run: " + ", ".join(retry)]
     cut = sorted(n for n, s in status.items() if s.get("ok") and s.get("budget_hit"))
     if cut:
         lines += ["", "Read cut short by the time budget (roles kept, none closed): " + ", ".join(cut)]

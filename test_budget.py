@@ -144,4 +144,49 @@ open_now = json.load(open(os.path.join(fj.DATA, "open.json")))
 assert {j["company"] for j in open_now} >= {"R0", "R1", "R2", "R3", "R4"}, open_now  # rotated sites keep their roles
 fj.time.sleep = real_sleep
 fj.urllib.request.urlopen = real_urlopen
+
+# Run 9 (Workday retries and attempt log, 2026-12-05): a site refused with HTTP 429 is tried again on the next
+# run, up to WORKDAY_QUICK_RETRIES refusals in a row, then goes to the back of the rotation. Every Workday
+# attempt is logged with its time, data center, result and the runner's IP.
+tmp9 = tempfile.mkdtemp()
+fj.DATA, fj.REPORTS = os.path.join(tmp9, "data"), os.path.join(tmp9, "reports")
+def wd_mixed(req, timeout=None):
+    url = req.full_url
+    if url == fj.IP_URL:
+        return FakeResp(b"203.0.113.7")
+    if "blocked.wd5.myworkdayjobs.com" in url:
+        raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+    return wd_ok(req, timeout)
+fj.urllib.request.urlopen = wd_mixed
+fj.time.sleep = lambda s: None
+real_now = fj.NOW
+wds = [{"name": "Blocked", "ats": "workday", "host": "blocked.wd5.myworkdayjobs.com", "tenant": "t", "site": "s"}] + \
+      [{"name": f"S{i}", "ats": "workday", "host": f"s{i}.wd1.myworkdayjobs.com", "tenant": "t", "site": "s"} for i in range(3)]
+tried = []
+for k in range(5):
+    fj.NOW = real_now + fj.dt.timedelta(hours=3 * k)
+    new, closed, status = run(companies=wds + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}], workday_per_run=2)
+    tried.append(sorted(n for n, st in status.items() if n in ("Blocked", "S0", "S1", "S2") and not st.get("skipped")))
+    report = open(os.path.join(fj.REPORTS, "latest.md")).read()
+    if k < 2:
+        assert status["Blocked"].get("retry_next_run"), status["Blocked"]
+        assert "refused (HTTP 429) and tried again next run: Blocked" in report, report
+    assert not closed, closed
+fj.NOW = real_now
+# Runs 1-3: Blocked is tried each time (refused twice, kept at the front); after the 3rd refusal it goes to the
+# back, so run 4 reads two other sites; in run 5 it is simply its turn again in the normal rotation.
+assert all("Blocked" in t for t in tried[:3]), tried
+assert tried[3] == ["S0", "S1"], tried
+assert {"S0", "S1", "S2"} <= set(sum(tried, [])), tried
+log = [json.loads(l) for l in open(os.path.join(fj.DATA, fj.WORKDAY_LOG))]
+assert len(log) == sum(len(t) for t in tried), (len(log), tried)
+b = [e for e in log if e["company"] == "Blocked"]
+assert [e["result"] for e in b] == ["refused"] * len(b) and len(b) == 4 and b[0]["dc"] == "wd5" and "HTTP 429" in b[0]["error"], b
+ok = [e for e in log if e["result"] == "ok"]
+assert ok and all(e["ip"] == "203.0.113.7" and e["dc"] == "wd1" and e["jobs_seen"] == 1 and e["at"].endswith("Z") for e in ok), ok
+assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["Blocked"] == 4
+# A success clears the streak, so a later refusal gets quick retries again.
+assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["S0"] == 0
+fj.time.sleep = real_sleep
+fj.urllib.request.urlopen = real_urlopen
 print("ALL BUDGET TESTS PASSED")

@@ -19,6 +19,8 @@ Rate limits: on HTTP 429 or 503 the checker waits (the server's Retry-After, or 
 
 Time budgets (2026-12-03): runs failed from Dec 1 when rate-limit waits (Microsoft, Netflix) pushed the checker past the workflow's 40-minute limit, which kills the run before anything is saved. Each company now has a time budget (`company_budget_seconds`, 300; Microsoft 720 and Netflix 480 via `budget_seconds`) and the whole run has one (`run_budget_minutes`, 32). When a budget runs out the reader stops, the run finishes and saves, and the company is reported as failed or "cut short"; companies cut short or skipped never close roles. Companies that were slow last run go last. The workflow limit is now 75 minutes as a backstop, the log prints one line per company with its time, and the save step rebases and retries the push. Test: `python3 test_budget.py`.
 
+Workday retries and attempt log (2026-12-05): a Workday site refused with HTTP 429 keeps its place at the front of the rotation, so the next run (3 hours later, from a different GitHub machine) tries it again; after 2 refusals in a row (`WORKDAY_QUICK_RETRIES`) it goes to the back as usual, so a site that is always refused can't crowd out the others. Every Workday attempt is appended to `data/workday_log.jsonl`: run time, attempt time, company, Workday data center (`wd1`, `wd5`…), result (`ok`, `refused`, `failed`), seconds, postings read and the runner's public IP (looked up once per run at api.ipify.org; blank if that fails). After a week this shows whether refusals follow the time of day, the data center or the machine. Test: `python3 test_budget.py` (run 9).
+
 Results after each run:
 
 - `reports/latest.md`: new and closed roles since the last run, companies that failed, all open matches
