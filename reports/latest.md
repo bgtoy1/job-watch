@@ -1,4 +1,4 @@
-# Job check 2026-12-05T22:08Z
+# Job check 2026-12-06T01:41Z
 
 ## New since last run (0)
 
@@ -12,13 +12,13 @@
 
 ## Companies that failed (5)
 
+- GoodRx: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
+- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
-- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, IMAX, Live Nation, Salesforce, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo
 
 ## Trial readers (3; roles not logged until confirmed)
 
