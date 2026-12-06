@@ -1,4 +1,4 @@
-# Job check 2026-12-06T10:16Z
+# Job check 2026-12-06T13:26Z
 
 ## New since last run (0)
 
@@ -10,12 +10,13 @@
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (2)
+## Companies that failed (3)
 
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Yahoo, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
