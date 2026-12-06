@@ -1,24 +1,25 @@
-# Job check 2026-12-06T19:22Z
+# Job check 2026-12-06T22:11Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (0)
+## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-08-03 | Netflix | [Head of Production Finance - INK](https://explore.jobs.netflix.net/careers/job/790317630104) | Los Angeles,California,United States of America | — |
 
 ## Companies that failed (5)
 
+- Adobe: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- ServiceTitan: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
+Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, IMAX, Live Nation, Salesforce, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -26,7 +27,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (134)
+## All open matches (133)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -152,7 +153,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 | 2026-08-25 | Stripe | [Program Manager, Risk Operations](https://stripe.com/jobs/search?gh_jid=8158082) | United States | — |
 | 2026-08-19 | OpenAI | [Hardware Finance Sr. Manager](https://jobs.ashbyhq.com/openai/ccd3c68b-5860-40b5-9aff-e99da9aa669c) | San Francisco; Remote | $234–260K |
 | 2026-08-11 | Netflix | [Manager, Studio Finance & Strategy](https://explore.jobs.netflix.net/careers/job/790317761054) | Los Angeles,California,United States of America | — |
-| 2026-08-03 | Netflix | [Head of Production Finance - INK](https://explore.jobs.netflix.net/careers/job/790317630104) | Los Angeles,California,United States of America | — |
 | 2026-07-31 | Notion | [Outcomes Growth Strategy and Programs Lead](https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee) | San Francisco, California; Remote | $250–280K |
 | 2026-07-31 | Engine | [Director, Sales Strategy and Operations - Travel & Spend](https://job-boards.greenhouse.io/engine/jobs/7822159003) | Remote - US | $170–230K |
 | 2026-07-27 | Updater | [Director, Corporate Development](https://job-boards.greenhouse.io/updater/jobs/8089760) | Remote, US | $250–280K |
