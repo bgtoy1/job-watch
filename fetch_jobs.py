@@ -76,7 +76,12 @@ ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY
 # always refused can't crowd out the others. Every Workday attempt is appended to WORKDAY_LOG (time, site,
 # Workday data center, result, the runner's public IP) to show whether refusals follow the time of day or the
 # machine the run happens to get.
-WORKDAY_QUICK_RETRIES = 2
+# Changed 2026-12-07: one quick retry instead of two. The first week of the log showed refusals are per site
+# (Adobe and Yahoo refused on every attempt from 3 different machines and times of day, while UMG and WBD on the
+# same wd5 data center read fine), so extra retries only took slots from sites that work: Zillow, GoodRx and
+# ServiceTitan went more than a day unchecked. The streak keeps counting across turns, so a site refused on its
+# quick retry, or on any later turn while its streak lasts, goes straight to the back with no retry.
+WORKDAY_QUICK_RETRIES = 1
 WORKDAY_LOG = "workday_log.jsonl"  # in DATA, one JSON line per Workday attempt
 IP_URL = "https://api.ipify.org"
 

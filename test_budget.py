@@ -145,8 +145,8 @@ assert {j["company"] for j in open_now} >= {"R0", "R1", "R2", "R3", "R4"}, open_
 fj.time.sleep = real_sleep
 fj.urllib.request.urlopen = real_urlopen
 
-# Run 9 (Workday retries and attempt log, 2026-12-05): a site refused with HTTP 429 is tried again on the next
-# run, up to WORKDAY_QUICK_RETRIES refusals in a row, then goes to the back of the rotation. Every Workday
+# Run 9 (Workday retries and attempt log, 2026-12-05; one quick retry since 2026-12-07): a site refused with
+# HTTP 429 is tried again on the next run once (WORKDAY_QUICK_RETRIES = 1), then goes to the back of the rotation. Every Workday
 # attempt is logged with its time, data center, result and the runner's IP.
 tmp9 = tempfile.mkdtemp()
 fj.DATA, fj.REPORTS = os.path.join(tmp9, "data"), os.path.join(tmp9, "reports")
@@ -168,23 +168,28 @@ for k in range(5):
     new, closed, status = run(companies=wds + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}], workday_per_run=2)
     tried.append(sorted(n for n, st in status.items() if n in ("Blocked", "S0", "S1", "S2") and not st.get("skipped")))
     report = open(os.path.join(fj.REPORTS, "latest.md")).read()
-    if k < 2:
+    if k < fj.WORKDAY_QUICK_RETRIES:
         assert status["Blocked"].get("retry_next_run"), status["Blocked"]
         assert "refused (HTTP 429) and tried again next run: Blocked" in report, report
+    elif "Blocked" in tried[-1]:
+        assert not status["Blocked"].get("retry_next_run"), (k, status["Blocked"])  # no retry once the streak passes 1
     assert not closed, closed
 fj.NOW = real_now
-# Runs 1-3: Blocked is tried each time (refused twice, kept at the front); after the 3rd refusal it goes to the
-# back, so run 4 reads two other sites; in run 5 it is simply its turn again in the normal rotation.
-assert all("Blocked" in t for t in tried[:3]), tried
-assert tried[3] == ["S0", "S1"], tried
+# Runs 1-2: Blocked is tried both times (refused once, kept at the front); after the 2nd refusal it goes to the
+# back, so run 3 reads two other sites; later it is simply its turn again in the normal rotation, and a refusal
+# then sends it straight back (streak above 1, no quick retry).
+assert fj.WORKDAY_QUICK_RETRIES == 1
+assert all("Blocked" in t for t in tried[:2]), tried
+assert "Blocked" not in tried[2] and len(tried[2]) == 2, tried
+assert "Blocked" in tried[3] and "Blocked" not in tried[4], tried  # its next turn: refused, straight back
 assert {"S0", "S1", "S2"} <= set(sum(tried, [])), tried
 log = [json.loads(l) for l in open(os.path.join(fj.DATA, fj.WORKDAY_LOG))]
 assert len(log) == sum(len(t) for t in tried), (len(log), tried)
 b = [e for e in log if e["company"] == "Blocked"]
-assert [e["result"] for e in b] == ["refused"] * len(b) and len(b) == 4 and b[0]["dc"] == "wd5" and "HTTP 429" in b[0]["error"], b
+assert [e["result"] for e in b] == ["refused"] * len(b) and len(b) == 3 and b[0]["dc"] == "wd5" and "HTTP 429" in b[0]["error"], b
 ok = [e for e in log if e["result"] == "ok"]
 assert ok and all(e["ip"] == "203.0.113.7" and e["dc"] == "wd1" and e["jobs_seen"] == 1 and e["at"].endswith("Z") for e in ok), ok
-assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["Blocked"] == 4
+assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["Blocked"] == 3
 # A success clears the streak, so a later refusal gets quick retries again.
 assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["S0"] == 0
 fj.time.sleep = real_sleep
