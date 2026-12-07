@@ -21,3 +21,6 @@
 {"ts": "2026-12-07T19:53Z", "at": "2026-12-07T20:16:12Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 159.8, "ip": "172.202.101.242", "jobs_seen": 183}
 {"ts": "2026-12-07T19:53Z", "at": "2026-12-07T20:18:52Z", "company": "ServiceTitan", "dc": "wd1", "result": "ok", "seconds": 119.2, "ip": "172.202.101.242", "jobs_seen": 77}
 {"ts": "2026-12-07T19:53Z", "at": "2026-12-07T20:20:52Z", "company": "GoodRx", "dc": "wd1", "result": "ok", "seconds": 33.3, "ip": "172.202.101.242", "jobs_seen": 0}
+{"ts": "2026-12-07T22:26Z", "at": "2026-12-07T22:47:42Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 210.6, "ip": "52.156.111.72", "jobs_seen": 275}
+{"ts": "2026-12-07T22:26Z", "at": "2026-12-07T22:51:13Z", "company": "Yahoo", "dc": "wd5", "result": "refused", "seconds": 16.2, "ip": "52.156.111.72", "error": "HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs"}
+{"ts": "2026-12-07T22:26Z", "at": "2026-12-07T22:51:30Z", "company": "Adobe", "dc": "wd5", "result": "refused", "seconds": 16.1, "ip": "52.156.111.72", "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"}
