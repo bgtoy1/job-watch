@@ -1,4 +1,4 @@
-# Job check 2026-12-07T13:49Z
+# Job check 2026-12-07T16:30Z
 
 ## New since last run (0)
 
@@ -10,12 +10,18 @@
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (2)
+## Companies that failed (6)
 
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
+- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
+
+Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / Endeavor
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -27,8 +33,8 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-07 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
 | 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
-| 2026-12-04 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
 | 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |

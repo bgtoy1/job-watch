@@ -14,3 +14,5 @@
 {"ts": "2026-12-07T13:49Z", "at": "2026-12-07T14:10:15Z", "company": "Workiva", "dc": "wd503", "result": "ok", "seconds": 104.7, "ip": "3.42.157.18", "jobs_seen": 80}
 {"ts": "2026-12-07T13:49Z", "at": "2026-12-07T14:12:00Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 140.8, "ip": "3.42.157.18", "jobs_seen": 136}
 {"ts": "2026-12-07T13:49Z", "at": "2026-12-07T14:14:22Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 170.1, "ip": "3.42.157.18", "jobs_seen": 147}
+{"ts": "2026-12-07T16:30Z", "at": "2026-12-07T16:54:30Z", "company": "Sony Pictures", "dc": "wd1", "result": "refused", "seconds": 21.6, "ip": "20.51.119.43", "error": "HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"}
+{"ts": "2026-12-07T16:30Z", "at": "2026-12-07T16:54:53Z", "company": "WME / Endeavor", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.51.119.43", "error": "HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs"}
