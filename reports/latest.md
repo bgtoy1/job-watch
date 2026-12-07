@@ -1,15 +1,14 @@
-# Job check 2026-12-07T01:46Z
+# Job check 2026-12-07T04:41Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (1)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-10-26 | Headway | [Director of GTM Finance](https://jobs.ashbyhq.com/headway/f4f2074d-ba04-44c3-802f-2add9fdc6388) | Remote | $169–265K |
 
 ## Companies that failed (6)
 
@@ -21,8 +20,6 @@
 - Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
 
 Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, GoodRx, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
-
-Workday sites refused (HTTP 429) and tried again next run: Adobe, Yahoo
 
 ## Trial readers (3; roles not logged until confirmed)
 
