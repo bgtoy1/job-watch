@@ -1,24 +1,26 @@
-# Job check 2026-12-06T23:42Z
+# Job check 2026-12-07T01:46Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (0)
+## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-10-26 | Headway | [Director of GTM Finance](https://jobs.ashbyhq.com/headway/f4f2074d-ba04-44c3-802f-2add9fdc6388) | Remote | $169–265K |
 
-## Companies that failed (5)
+## Companies that failed (6)
 
 - Adobe: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+- IMAX: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 - Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
+Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, GoodRx, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
 
 Workday sites refused (HTTP 429) and tried again next run: Adobe, Yahoo
 
@@ -28,7 +30,7 @@ Workday sites refused (HTTP 429) and tried again next run: Adobe, Yahoo
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (133)
+## All open matches (132)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -100,7 +102,6 @@ Workday sites refused (HTTP 429) and tried again next run: Adobe, Yahoo
 | 2026-10-29 | Workiva | [Senior Director of Strategic Planning and Analysis](https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/Senior-Director-of-Strategic-Planning-and-Analysis_R12754-1) | USA - Remote | $185–315K |
 | 2026-10-27 | Crunchyroll | [Senior Director, Membership Strategy](https://boards.greenhouse.io/crunchyroll/jobs/8328077?gh_jid=8328077) | Los Angeles, California, United States | $228–285K |
 | 2026-10-27 | NBCUniversal | [VP, Production Finance - DreamWorks](https://jobs.smartrecruiters.com/NBCUniversal3/744000158135959) | Glendale, CALIFORNIA, United States | — |
-| 2026-10-26 | Headway | [Director of GTM Finance](https://jobs.ashbyhq.com/headway/f4f2074d-ba04-44c3-802f-2add9fdc6388) | Remote | $169–265K |
 | 2026-10-26 | Chainguard | [Strategy & Operations Senior Manager, Security and Technology](https://job-boards.greenhouse.io/chainguard/jobs/4708770006) | United States - Remote | $200–235K |
 | 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 | 2026-10-23 | True Anomaly | [VP, FP&A and Program Finance](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5265137007) | Denver, CO; Long Beach, CA | $300–360K |
