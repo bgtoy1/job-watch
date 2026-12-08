@@ -29,3 +29,6 @@
 {"ts": "2026-12-08T01:45Z", "at": "2026-12-08T02:11:07Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 173.7, "ip": "20.15.94.11", "jobs_seen": 205}
 {"ts": "2026-12-08T04:31Z", "at": "2026-12-08T04:49:36Z", "company": "Live Nation", "dc": "wd503", "result": "refused", "seconds": 98.5, "ip": "9.234.6.74", "error": "HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs"}
 {"ts": "2026-12-08T04:31Z", "at": "2026-12-08T04:51:15Z", "company": "Cast & Crew", "dc": "wd503", "result": "refused", "seconds": 21.5, "ip": "9.234.6.74", "error": "HTTP 429 for https://castandcrew.wd503.myworkdayjobs.com/wday/cxs/castandcrew/CastandCrew/jobs"}
+{"ts": "2026-12-08T07:49Z", "at": "2026-12-08T08:10:21Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 148.1, "ip": "20.99.236.247", "jobs_seen": 302}
+{"ts": "2026-12-08T07:49Z", "at": "2026-12-08T08:12:49Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 31.5, "ip": "20.99.236.247", "jobs_seen": 6}
+{"ts": "2026-12-08T07:49Z", "at": "2026-12-08T08:13:21Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "ok", "seconds": 147.9, "ip": "20.99.236.247", "jobs_seen": 119}

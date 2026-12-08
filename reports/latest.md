@@ -1,4 +1,4 @@
-# Job check 2026-12-08T04:31Z
+# Job check 2026-12-08T07:49Z
 
 ## New since last run (0)
 
@@ -10,17 +10,12 @@
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (5)
+## Companies that failed (2)
 
-- Cast & Crew: HTTP 429 for https://castandcrew.wd503.myworkdayjobs.com/wday/cxs/castandcrew/CastandCrew/jobs
-- Live Nation: HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Sony Corporation of America: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
 Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
-
-Workday sites refused (HTTP 429) and tried again next run: Cast & Crew, Live Nation
 
 ## Trial readers (3; roles not logged until confirmed)
 
