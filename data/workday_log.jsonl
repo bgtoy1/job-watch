@@ -38,3 +38,5 @@
 {"ts": "2026-12-08T13:44Z", "at": "2026-12-08T14:05:47Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 85.4, "ip": "20.236.103.73", "jobs_seen": 70}
 {"ts": "2026-12-08T13:44Z", "at": "2026-12-08T14:07:13Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 48.3, "ip": "20.236.103.73", "jobs_seen": 27}
 {"ts": "2026-12-08T13:44Z", "at": "2026-12-08T14:08:02Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 161.1, "ip": "20.236.103.73", "jobs_seen": 186}
+{"ts": "2026-12-08T16:30Z", "at": "2026-12-08T16:51:45Z", "company": "ServiceTitan", "dc": "wd1", "result": "refused", "seconds": 16.1, "ip": "3.42.157.49", "error": "HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs"}
+{"ts": "2026-12-08T16:30Z", "at": "2026-12-08T16:52:02Z", "company": "GoodRx", "dc": "wd1", "result": "refused", "seconds": 16.1, "ip": "3.42.157.49", "error": "HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs"}
