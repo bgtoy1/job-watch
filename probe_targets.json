@@ -1,5 +1,5 @@
 {
-  "_comment": "Discovery list for probe.py (2026-11-13; updated 2026-11-16 for Cosm, Meta, Uber, Disney, Microsoft, Legendary, EA; 2026-11-17 for the Tech Targets plan: Cast & Crew, Promise Studios, Tixr, Wrapbook, Entertainment Partners, a16z and Upfront Getro boards). Change anything in this file to make the next run probe again.",
+  "_comment": "Discovery list for probe.py (2026-11-13; updated 2026-11-16 for Cosm, Meta, Uber, Disney, Microsoft, Legendary, EA; 2026-11-17 for the Tech Targets plan: Cast & Crew, Promise Studios, Tixr, Wrapbook, Entertainment Partners, a16z and Upfront Getro boards). Change anything in this file to make the next run probe again. 2026-12-08: large-company targets (Intuit, Warner Music Group, Mattel retry, Roku, TikTok, Yum! Brands / Taco Bell, Autodesk, CAA, Expedia Group, Chipotle, Fanatics, Activision Blizzard) to find their job systems. Updated 2026-12-08: WMG, CAA (Workday) and Mattel (SmartRecruiters) found from posting links and moved to the watchlist; Yum! probe uses a live posting. Yum! found (Oracle, eczd.fa.us2.oraclecloud.com CX_1) and moved to the watchlist.",
   "companies": {
     "Cosm": {
       "pages": [
@@ -254,11 +254,6 @@
       ],
       "scan_js": true
     },
-    "Mattel": {
-      "pages": [
-        "https://jobs.mattel.com/"
-      ]
-    },
     "HubSpot": {
       "pages": [
         "https://www.hubspot.com/careers/jobs"
@@ -271,7 +266,29 @@
     },
     "TikTok": {
       "pages": [
-        "https://lifeattiktok.com/search?keyword=strategy"
+        "https://lifeattiktok.com/search?keyword=strategy&location=CT_247"
+      ],
+      "scan_js": true,
+      "api": [
+        {
+          "name": "lifeattiktok search",
+          "url": "https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts",
+          "body": {
+            "keyword": "strategy",
+            "limit": 5,
+            "offset": 0,
+            "recruitment_id_list": [],
+            "job_category_id_list": [],
+            "location_code_list": []
+          },
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "Origin": "https://lifeattiktok.com",
+            "Referer": "https://lifeattiktok.com/",
+            "website-path": "tiktok"
+          }
+        }
       ]
     },
     "Cast & Crew": {
@@ -360,6 +377,89 @@
       "pages": [
         "https://jobs.upfront.com/jobs",
         "https://jobs.upfront.com/jobs?q=strategy"
+      ],
+      "scan_js": true
+    },
+    "Intuit": {
+      "pages": [
+        "https://jobs.intuit.com/",
+        "https://jobs.intuit.com/search-jobs/strategy"
+      ],
+      "scan_js": true
+    },
+    "Roku": {
+      "pages": [
+        "https://www.weareroku.com/jobs",
+        "https://www.weareroku.com/jobs/search?q=strategy"
+      ],
+      "scan_js": true,
+      "api": [
+        {
+          "name": "greenhouse roku",
+          "url": "https://boards-api.greenhouse.io/v1/boards/roku/jobs"
+        }
+      ]
+    },
+    "Autodesk": {
+      "pages": [
+        "https://autodesk.wd1.myworkdayjobs.com/Ext",
+        "https://www.autodesk.com/careers/overview"
+      ],
+      "scan_js": true,
+      "api": [
+        {
+          "name": "workday guess autodesk/Ext",
+          "url": "https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs",
+          "body": {
+            "appliedFacets": {},
+            "limit": 5,
+            "offset": 0,
+            "searchText": "strategy"
+          },
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "Origin": "https://autodesk.wd1.myworkdayjobs.com",
+            "Referer": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+          }
+        }
+      ]
+    },
+    "Expedia Group": {
+      "pages": [
+        "https://careers.expediagroup.com/jobs/",
+        "https://careers.expediagroup.com/jobs/?keyword=strategy"
+      ],
+      "scan_js": true
+    },
+    "Chipotle": {
+      "pages": [
+        "https://jobs.chipotle.com/",
+        "https://www.chipotle.com/careers"
+      ],
+      "scan_js": true
+    },
+    "Fanatics": {
+      "pages": [
+        "https://www.fanaticsinc.com/careers",
+        "https://www.fanaticsinc.com/careers/jobs"
+      ],
+      "scan_js": true,
+      "api": [
+        {
+          "name": "greenhouse fanatics",
+          "url": "https://boards-api.greenhouse.io/v1/boards/fanatics/jobs"
+        },
+        {
+          "name": "greenhouse fanaticsinc",
+          "url": "https://boards-api.greenhouse.io/v1/boards/fanaticsinc/jobs"
+        }
+      ]
+    },
+    "Activision Blizzard": {
+      "pages": [
+        "https://careers.activisionblizzard.com/",
+        "https://careers.microsoft.com/v2/global/en/activision-blizzard"
       ],
       "scan_js": true
     }

@@ -82,6 +82,24 @@ ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY
 # ServiceTitan went more than a day unchecked. The streak keeps counting across turns, so a site refused on its
 # quick retry, or on any later turn while its streak lasts, goes straight to the back with no retry.
 WORKDAY_QUICK_RETRIES = 1
+# Low-priority Workday sites (2026-12-08): smaller companies ("priority": "low" in watchlist.json) queue as if
+# tried LOW_PRIORITY_DELAY_HOURS later than they were, so the larger companies get the scarce Workday slots
+# first. With about 24 slots a day, larger sites are read about daily and low-priority ones about every 2 days.
+# A site never tried still goes first.
+LOW_PRIORITY_DELAY_HOURS = 24
+
+
+def rotation_key(c, rotation):
+    last = rotation.get(c["name"], "")
+    if not last or c.get("priority") != "low":
+        return last
+    try:
+        t = dt.datetime.strptime(last, "%Y-%m-%dT%H:%MZ") + dt.timedelta(hours=LOW_PRIORITY_DELAY_HOURS)
+    except ValueError:
+        return last
+    return t.strftime("%Y-%m-%dT%H:%MZ")
+
+
 WORKDAY_LOG = "workday_log.jsonl"  # in DATA, one JSON line per Workday attempt
 IP_URL = "https://api.ipify.org"
 
@@ -948,8 +966,8 @@ def fetch_successfactors(c, terms):
                 raise
             rows = re.findall(r'<tr class="data-row.*?</tr>', page_html, re.S)
             for r in rows:
-                a = re.search(r'href="(/job/[^"]+?/(\d+)/?)"[^>]*class="jobTitle-link[^"]*"[^>]*>(.*?)</a>', r, re.S) \
-                    or re.search(r'class="jobTitle-link[^"]*"[^>]*href="(/job/[^"]+?/(\d+)/?)"[^>]*>(.*?)</a>', r, re.S)
+                a = re.search(r'href="((?:/[A-Za-z0-9_-]+)?/job/[^"]+?/(\d+)/?)"[^>]*class="jobTitle-link[^"]*"[^>]*>(.*?)</a>', r, re.S) \
+                    or re.search(r'class="jobTitle-link[^"]*"[^>]*href="((?:/[A-Za-z0-9_-]+)?/job/[^"]+?/(\d+)/?)"[^>]*>(.*?)</a>', r, re.S)
                 if not a or a.group(2) in by_id:
                     continue
                 loc = strip_html((re.search(r'class="jobLocation"[^>]*>(.*?)</span>', r, re.S) or [None, ""])[1])
@@ -965,7 +983,7 @@ def fetch_successfactors(c, terms):
 
 
 def fetch_avature(c, terms):
-    """Avature career sites (e.g. jobs.ea.com): search results HTML, 20 per page.
+    """Avature career sites (e.g. jobs.ea.com, intuit.avature.net/externalCareers): search results HTML, 20 per page.
 
     EA's search ignores the keyword and lists every role, so the whole list is paged once."""
     out, seen = [], set()
@@ -974,7 +992,7 @@ def fetch_avature(c, terms):
     while offset < 1000:
         page_html = http_text(f"{base}/SearchJobs/?jobRecordsPerPage=20&jobOffset={offset}&listFilterMode=1")
         found = 0
-        for m in re.finditer(r'href="([^"]*/careers/JobDetail/([^"/]+)/(\d+))"[^>]*>(.*?)</a>', page_html, re.S):
+        for m in re.finditer(r'href="([^"]*/[A-Za-z]*[Cc]areers/JobDetail/([^"/]+)/(\d+))"[^>]*>(.*?)</a>', page_html, re.S):
             url, slug, jid, label = m.groups()
             title = strip_html(label) or slug.replace("-", " ")
             if jid in seen or not title:
@@ -1593,8 +1611,11 @@ FETCHERS = {
 
 # ---------------------------------------------------------------- filters
 
+DEFAULT_DIRECTOR_LEVEL = r"director|head of|head,|\bhead\b|\bvp\b|vice president|general manager|\bgm\b|chief of staff"
+
+
 class Filters:
-    def __init__(self, f):
+    def __init__(self, f, companies=None):
         flag = re.I
         self.inc = re.compile(f["title_include"], flag)
         self.lvl = re.compile(f["level_include"], flag)
@@ -1609,14 +1630,31 @@ class Filters:
         self.no_level = {x.lower() for x in f.get("level_optional_companies", [])}
         self.min_top = f.get("min_pay_top", 0)
         self.target_top = f.get("target_pay_top", 0)
+        # Level rule for large companies (2026-12-08): at companies marked "tier": "large" in watchlist.json a
+        # title must carry a Director-or-above level word (filters.director_level). Principal, Lead and
+        # Senior Manager titles there pass only at companies whose bands for those levels reach the target
+        # (filters.sub_director_ok_companies) or when the posting's own pay reaches target_pay_top.
+        self.large = {c["name"].lower() for c in (companies or []) if c.get("tier") == "large"}
+        self.dir_lvl = re.compile(f.get("director_level", DEFAULT_DIRECTOR_LEVEL), flag)
+        self.sub_ok = {x.lower() for x in f.get("sub_director_ok_companies", [])}
 
     def title_ok(self, j):
         t = j["title"]
         if not self.inc.search(t) or self.exc.search(t):
             return False
-        if self.lvl.search(t) or j["company"].lower() in self.no_level:
+        co = j["company"].lower()
+        if not (self.lvl.search(t) or co in self.no_level or
+                (co in self.mgr_ok and re.search(r"\bmanager\b", t, re.I))):
+            return False
+        if co in self.large and co not in self.sub_ok and not self.dir_lvl.search(t):
+            j["_level_needs_pay"] = True  # below Director at a large company: kept only if posted pay reaches target
+        return True
+
+    def level_pay_ok(self, j):
+        """Below-Director titles at large companies need posted pay that reaches target_pay_top."""
+        if not j.get("_level_needs_pay"):
             return True
-        return j["company"].lower() in self.mgr_ok and re.search(r"\bmanager\b", t, re.I) is not None
+        return j.get("pay_top") is not None and j["pay_top"] >= self.target_top
 
     def location_ok(self, j):
         loc = j["location"]
@@ -1705,7 +1743,7 @@ def migrate_keys(state, matches):
 
 def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     wl = load(watchlist_path, {})
-    flt = Filters(wl["filters"])
+    flt = Filters(wl["filters"], wl["companies"])
     terms = wl.get("search_terms", ["strategy"])
     state = load(os.path.join(DATA, "state.json"), {})
     first_run = not state
@@ -1717,18 +1755,21 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     # Companies that were slow last run (Microsoft, Netflix) go last, so a slow site can only
     # crowd out other slow sites, never the quick boards.
     # Order: quick boards first, then slow sites (Microsoft, Netflix, or slow last run), Workday last.
+    # Low-priority companies ("priority": "low": smaller companies, 2026-12-08) run after the others, so a run
+    # that runs short of time skips them first.
     companies = sorted(wl["companies"], key=lambda c: (
         c.get("ats") == "workday",
+        c.get("priority") == "low",
         bool(c.get("budget_seconds")) or (prev_status.get(c["name"], {}).get("seconds") or 0) > 120))
     workday_429 = 0
     # Workday rotation: only the WORKDAY_PER_RUN Workday sites tried longest ago are read this run.
     rotation = load(os.path.join(DATA, ROTATION_FILE), {})
     per_run = int(wl.get("workday_per_run", WORKDAY_PER_RUN))
     wd_all = [c for c in companies if c.get("ats") == "workday" and (not only or c["name"] in only)]
-    wd_due = {c["name"] for c in sorted(wd_all, key=lambda c: rotation.get(c["name"], ""))[:per_run]} if not only \
+    wd_due = {c["name"] for c in sorted(wd_all, key=lambda c: rotation_key(c, rotation))[:per_run]} if not only \
         else {c["name"] for c in wd_all}
     companies = [c for c in companies if c.get("ats") != "workday"] + \
-        sorted((c for c in companies if c.get("ats") == "workday"), key=lambda c: rotation.get(c["name"], ""))
+        sorted((c for c in companies if c.get("ats") == "workday"), key=lambda c: rotation_key(c, rotation))
     wd_log_path = os.path.join(DATA, WORKDAY_LOG)
     wd_streaks = refused_streaks(wd_log_path)
     wd_log, wd_ip = [], (runner_ip() if wd_due else "")
@@ -1798,7 +1839,7 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                     if j.get("_closed"):
                         raw_keys.discard(j["key"])
                         continue
-                if flt.location_ok(j) and flt.pay_ok(j):
+                if flt.location_ok(j) and flt.pay_ok(j) and flt.level_pay_ok(j):
                     kept.append(j)
             for j in kept:
                 j["pay_tag"] = flt.tag(j)

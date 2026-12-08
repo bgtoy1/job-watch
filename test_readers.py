@@ -194,6 +194,16 @@ assert sf2[0]["title"] == "VP, Strategy" and sf2[0]["location"] == "New York, NY
 # The RSS feed is a short recent slice; older roles still on the HTML search must be read too
 # (an older Paramount posting was logged closed on 2026-11-17 this way).
 assert {j["id"] for j in sf} == {"1234567", "7654321"}, sf
+# SuccessFactors sites that prefix job links with a site name (Lionsgate, 2026-12-08: /Lionsgate/job/<title>/<id>/)
+_real_text = fj.http_text
+LG_ROW = ('<tr class="data-row"><td><span><a href="/Lionsgate/job/Santa-Monica-Director%2C-Strategic-Planning-CA-90404/1390310700/" '
+          'class="jobTitle-link">Director, Strategic Planning</a></span></td><td><span class="jobLocation">Santa Monica, CA, US, 90404</span>'
+          '<span class="jobDate">Dec 1, 2026</span></td></tr>')
+fj.http_text = lambda url, *a, **k: "" if "/services/rss/" in url else (LG_ROW if "startrow=0" in url else "")
+lg = fj.fetch_successfactors({"name": "Lionsgate", "ats": "successfactors", "host": "jobs.lionsgate.com"}, ["strategy"])
+fj.http_text = _real_text
+assert len(lg) == 1 and lg[0]["id"] == "1390310700" and lg[0]["title"] == "Director, Strategic Planning", lg
+assert lg[0]["url"].startswith("https://jobs.lionsgate.com/Lionsgate/job/") and lg[0]["location"].startswith("Santa Monica"), lg[0]
 # Ashby: posting API 404 -> board page (Moonvalley, 2026-11-18); an empty board is 0 jobs, not a failure
 mv = one(fj.fetch_ashby, C(id="moonvalley-ai"))
 assert mv[0]["title"] == "Head of Strategy" and mv[0]["url"] == "https://jobs.ashbyhq.com/moonvalley-ai/m1", mv[0]
@@ -206,6 +216,13 @@ assert cs[0]["url"] == "https://jobs.a16z.com/jobs/okta/8022979--senior-product-
 assert cs[0]["pay"] == "$180–240K" and cs[0]["posted"] == "2026-11-16", cs[0]
 av = one(fj.fetch_avature, C(base="https://jobs.ea.com/en_US/careers"))
 assert av[0]["id"] == "212771" and "Redwood City" in av[0]["location"], av[0]
+# Avature portals other than EA's /careers path (Intuit, 2026-12-08: /externalCareers/JobDetail/<slug>/<id>)
+_rt = fj.http_raw
+fj.http_raw = lambda url, *a, **k: (200, {}, '<a href="https://intuit.avature.net/externalCareers/JobDetail/Director-Strategy/12345" class="link">'
+                                           'Director, Strategy</a><div class="list-item-location">Woodland Hills, CA</div>' if "jobOffset=0" in url else "")
+it = one(fj.fetch_avature, C(base="https://intuit.avature.net/externalCareers"))
+fj.http_raw = _rt
+assert it[0]["id"] == "12345" and it[0]["location"] == "Woodland Hills, CA", it
 fx = one(fj.fetch_foxcareers, C())
 assert fx[0]["title"] == "Director, Corporate Development" and fx[0]["location"] == "Los Angeles, CA", fx[0]
 cl = one(fj.fetch_clinch, C(host="careers.godaddy"))

@@ -1,5 +1,5 @@
 {
-  "_comment": "Companies to check. 'verified' = board ID confirmed from a live posting; others are best guesses that the first run will confirm (see reports/latest.md, 'Companies that failed').",
+  "_comment": "Companies to check. 'verified' = board ID confirmed from a live posting; others are best guesses that the first run will confirm (see reports/latest.md, 'Companies that failed'). 2026-12-08: 'tier': 'large' turns on the Director-level rule (see filters.director_level, filters.sub_director_ok_companies); 'priority': 'low' marks smaller companies, which run last and, on Workday, are read about every 2 days instead of daily.",
   "filters": {
     "title_include": "strategy|strategies|strategic (finance|planning|initiatives|development|operations|programs)|business operations|bizops|biz ops|operations|fp&a|fp & a|financial planning|finance|chief of staff|planning|corporate development|transformation|business development|general manager|insights",
     "level_include": "director|head of|head,|\\bhead\\b|\\bvp\\b|vice president|principal|\\blead\\b|chief of staff|senior manager|sr\\.? manager|general manager|\\bgm\\b",
@@ -12,11 +12,20 @@
       "Stripe"
     ],
     "title_exclude": "\\bengineer\\b|engineering manager|software|developer|scientist|accountant|accounting|\\btax\\b|payroll|intern\\b|internship|recruit|counsel|attorney|paralegal|legal|account executive|sales representative|sales development|customer success manager|designer|nurse|clinical|security operations|\\bit operations|data center|warehouse|facilities|technician|people operations|hr operations|payments operations analyst|\\bassociate\\b(?! director| vice president| general counsel)|coordinator|specialist|analyst\\b|\\bsales\\b(?! strategy| planning)|client director|account director|strategic accounts|regional vice president|alliances|deal desk|marketing|creative|influencer|\\bbrand\\b|communications|content strategy|campaign|law enforcement|forensic|incident response|fraud|treasury|accounts payable|\\bhr\\b|talent development|regulatory|capacity planning|data science|validation|workforce operations|live operations|manufacturing|retail store|venue|music hall|foundation room|technical director|product support|researcher|price realization|onboarding external|compliance|sortation|\\bevent\\b|user experience|field operations|demand strategy",
-    "la_terms": "los angeles|santa monica|culver city|burbank|glendale|playa vista|playa del rey|el segundo|hollywood|beverly hills|marina del rey|venice|pasadena|irvine|long beach|universal city|torrance|manhattan beach|\\bla\\b|southern california",
+    "la_terms": "los angeles|santa monica|culver city|burbank|glendale|playa vista|playa del rey|el segundo|hollywood|beverly hills|marina del rey|venice|pasadena|irvine|long beach|universal city|torrance|manhattan beach|\\bla\\b|southern california|woodland hills|century city|west hollywood|newport beach",
     "non_us_terms": "canada|toronto|vancouver|london|united kingdom|\\buk\\b|ireland|dublin|india|bangalore|bengaluru|hyderabad|singapore|japan|tokyo|australia|sydney|germany|berlin|france|paris|netherlands|amsterdam|spain|madrid|poland|brazil|mexico|israel|tel aviv|korea|seoul|philippines|argentina|emea|apac|latam|europe",
     "min_pay_top": 220000,
     "target_pay_top": 220000,
-    "remote_terms": "remote|anywhere|distributed|nationwide|virtual|work from home|wfh"
+    "remote_terms": "remote|anywhere|distributed|nationwide|virtual|work from home|wfh",
+    "director_level": "director|head of|head,|\\bhead\\b|\\bvp\\b|vice president|general manager|\\bgm\\b|chief of staff",
+    "sub_director_ok_companies": [
+      "netflix",
+      "snap",
+      "airbnb",
+      "atlassian",
+      "google / youtube",
+      "openai"
+    ]
   },
   "search_terms": [
     "strategy",
@@ -42,14 +51,16 @@
       "ats": "greenhouse",
       "id": "doordashusa",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "2K (Take-Two)",
       "ats": "greenhouse",
       "id": "2k",
       "sector": "Games",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Affirm",
@@ -63,21 +74,24 @@
       "ats": "greenhouse",
       "id": "chainguard",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Engine",
       "ats": "greenhouse",
       "id": "engine",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Ethos",
       "ats": "greenhouse",
       "id": "ethoslife",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Fanatics Collectibles",
@@ -129,35 +143,40 @@
           "ats": "lever",
           "id": "headway"
         }
-      ]
+      ],
+      "priority": "low"
     },
     {
       "name": "Mesh",
       "ats": "greenhouse",
       "id": "mesh",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Metropolis",
       "ats": "greenhouse",
       "id": "metropolis",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Nametag",
       "ats": "greenhouse",
       "id": "nametag",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Reddit",
       "ats": "greenhouse",
       "id": "reddit",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Coursera",
@@ -191,67 +210,77 @@
       "ats": "greenhouse",
       "id": "cloudflare",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Instacart",
       "ats": "greenhouse",
       "id": "instacart",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Pinterest",
       "ats": "greenhouse",
       "id": "pinterest",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Coinbase",
       "ats": "greenhouse",
       "id": "coinbase",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Block",
       "ats": "greenhouse",
       "id": "block",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Airbnb",
       "ats": "greenhouse",
       "id": "airbnb",
       "sector": "Tech / travel",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Lyft",
       "ats": "greenhouse",
       "id": "lyft",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Riot Games",
       "ats": "greenhouse",
       "id": "riotgames",
-      "sector": "Games"
+      "sector": "Games",
+      "tier": "large"
     },
     {
       "name": "Roblox",
       "ats": "greenhouse",
       "id": "roblox",
-      "sector": "Games"
+      "sector": "Games",
+      "tier": "large"
     },
     {
       "name": "Epic Games",
       "ats": "greenhouse",
       "id": "epicgames",
-      "sector": "Games"
+      "sector": "Games",
+      "tier": "large"
     },
     {
       "name": "Discord",
@@ -279,7 +308,8 @@
           "ats": "ashby",
           "id": "jamcity"
         }
-      ]
+      ],
+      "priority": "low"
     },
     {
       "name": "Niantic",
@@ -291,13 +321,15 @@
       "name": "PlayStation (Sony Interactive)",
       "ats": "greenhouse",
       "id": "sonyinteractiveentertainmentglobal",
-      "sector": "Games"
+      "sector": "Games",
+      "tier": "large"
     },
     {
       "name": "Sony Music",
       "ats": "greenhouse",
       "id": "sonymusicentertainment",
-      "sector": "Media / music"
+      "sector": "Media / music",
+      "tier": "large"
     },
     {
       "name": "Tubi",
@@ -309,7 +341,8 @@
       "name": "AEG",
       "ats": "greenhouse",
       "id": "aegworldwide",
-      "sector": "Experiences"
+      "sector": "Experiences",
+      "tier": "large"
     },
     {
       "name": "AXS",
@@ -335,13 +368,15 @@
       "id": "07c8d9de-9e8b-43d7-a4ac-acfdf615588a",
       "sector": "Media",
       "trial": true,
-      "note": "Trial: Paylocity feed reads but returned 0 postings on Nov 16-17. Check legendary.com/careers; if it lists jobs, this company ID is wrong."
+      "note": "Trial: Paylocity feed reads but returned 0 postings on Nov 16-17. Check legendary.com/careers; if it lists jobs, this company ID is wrong.",
+      "priority": "low"
     },
     {
       "name": "Hasbro",
       "ats": "greenhouse",
       "id": "hasbro",
-      "sector": "Media / toys"
+      "sector": "Media / toys",
+      "tier": "large"
     },
     {
       "name": "Match Group",
@@ -357,7 +392,8 @@
           "ats": "ashby",
           "id": "matchgroup"
         }
-      ]
+      ],
+      "tier": "large"
     },
     {
       "name": "StubHub",
@@ -385,25 +421,29 @@
       "name": "Robinhood",
       "ats": "greenhouse",
       "id": "robinhood",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Anthropic",
       "ats": "greenhouse",
       "id": "anthropic",
-      "sector": "Tech / AI"
+      "sector": "Tech / AI",
+      "tier": "large"
     },
     {
       "name": "Databricks",
       "ats": "greenhouse",
       "id": "databricks",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Dropbox",
       "ats": "greenhouse",
       "id": "dropbox",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Duolingo",
@@ -415,25 +455,29 @@
       "name": "Samsara",
       "ats": "greenhouse",
       "id": "samsara",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Okta",
       "ats": "greenhouse",
       "id": "okta",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Twilio",
       "ats": "greenhouse",
       "id": "twilio",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Toast",
       "ats": "greenhouse",
       "id": "toast",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Gusto",
@@ -455,7 +499,8 @@
           "ats": "lever",
           "id": "webflow"
         }
-      ]
+      ],
+      "priority": "low"
     },
     {
       "name": "AppLovin",
@@ -487,7 +532,8 @@
       "name": "Waymo",
       "ats": "greenhouse",
       "id": "waymo",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Skydance",
@@ -500,26 +546,30 @@
       "name": "Spotify",
       "ats": "lever",
       "id": "spotify",
-      "sector": "Media / music"
+      "sector": "Media / music",
+      "tier": "large"
     },
     {
       "name": "Rula",
       "ats": "ashby",
       "id": "rula",
-      "sector": "Tech"
+      "sector": "Tech",
+      "priority": "low"
     },
     {
       "name": "Nirvana Insurance",
       "ats": "ashby",
       "id": "nirvana",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "OpenAI",
       "ats": "ashby",
       "id": "openai",
-      "sector": "Tech / AI"
+      "sector": "Tech / AI",
+      "tier": "large"
     },
     {
       "name": "Notion",
@@ -552,7 +602,8 @@
       "tenant": "ouryahoo",
       "site": "careers",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Universal Music Group",
@@ -561,7 +612,8 @@
       "tenant": "umusic",
       "site": "UMGUS",
       "sector": "Media / music",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Live Nation",
@@ -570,7 +622,8 @@
       "tenant": "livenation",
       "site": "LNExternalSite",
       "sector": "Experiences",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "Workiva",
@@ -579,7 +632,8 @@
       "tenant": "workiva",
       "site": "careers",
       "sector": "Tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Warner Bros. Discovery",
@@ -587,7 +641,8 @@
       "host": "warnerbros.wd5.myworkdayjobs.com",
       "tenant": "warnerbros",
       "site": "global",
-      "sector": "Media"
+      "sector": "Media",
+      "tier": "large"
     },
     {
       "name": "Snap",
@@ -595,7 +650,8 @@
       "host": "snapchat.wd1.myworkdayjobs.com",
       "tenant": "snapchat",
       "site": "snap",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Sony Pictures",
@@ -604,7 +660,8 @@
       "tenant": "spe",
       "site": "SonyPicturesEntertainment",
       "sector": "Media",
-      "verified": true
+      "verified": true,
+      "tier": "large"
     },
     {
       "name": "WME / Endeavor",
@@ -612,7 +669,8 @@
       "host": "wmeimg.wd1.myworkdayjobs.com",
       "tenant": "wmeimg",
       "site": "WMEGRP",
-      "sector": "Media / experiences"
+      "sector": "Media / experiences",
+      "tier": "large"
     },
     {
       "name": "Zillow",
@@ -620,7 +678,8 @@
       "host": "zillow.wd5.myworkdayjobs.com",
       "tenant": "zillow",
       "site": "Zillow_Group_External",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "ServiceTitan",
@@ -628,7 +687,8 @@
       "host": "servicetitan.wd1.myworkdayjobs.com",
       "tenant": "servicetitan",
       "site": "ServiceTitan",
-      "sector": "Tech"
+      "sector": "Tech",
+      "priority": "low"
     },
     {
       "name": "GoodRx",
@@ -636,7 +696,8 @@
       "host": "goodrx.wd1.myworkdayjobs.com",
       "tenant": "goodrx",
       "site": "careers",
-      "sector": "Tech"
+      "sector": "Tech",
+      "priority": "low"
     },
     {
       "name": "Disney (Disney Careers site)",
@@ -646,7 +707,8 @@
       "lang": "en_global",
       "country": "global",
       "sector": "Media / experiences",
-      "note": "Disney's main careers site (Phenom). Went live 2026-11-17 after two good trial runs; replaced the Workday entry, which only showed ~15 postings."
+      "note": "Disney's main careers site (Phenom). Went live 2026-11-17 after two good trial runs; replaced the Workday entry, which only showed ~15 postings.",
+      "tier": "large"
     },
     {
       "name": "Adobe",
@@ -654,7 +716,8 @@
       "host": "adobe.wd5.myworkdayjobs.com",
       "tenant": "adobe",
       "site": "external_experienced",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Salesforce",
@@ -662,27 +725,31 @@
       "host": "salesforce.wd12.myworkdayjobs.com",
       "tenant": "salesforce",
       "site": "External_Career_Site",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "ServiceNow",
       "ats": "smartrecruiters",
       "id": "ServiceNow",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Netflix",
       "ats": "netflix",
       "sector": "Media",
       "verified": true,
-      "budget_seconds": 480
+      "budget_seconds": 480,
+      "tier": "large"
     },
     {
       "name": "NBCUniversal",
       "ats": "smartrecruiters",
       "id": "NBCUniversal3",
       "sector": "Media / experiences",
-      "note": "board ID seen on a live NBCU posting, 2026-11-13"
+      "note": "board ID seen on a live NBCU posting, 2026-11-13",
+      "tier": "large"
     },
     {
       "name": "IMAX",
@@ -691,13 +758,15 @@
       "tenant": "imax",
       "site": "IMAX-Careers",
       "sector": "Media / experiences",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Amazon",
       "ats": "amazon",
       "sector": "Tech / media",
-      "note": "amazon.jobs covers Prime Video, MGM, Twitch, Audible"
+      "note": "amazon.jobs covers Prime Video, MGM, Twitch, Audible",
+      "tier": "large"
     },
     {
       "name": "Microsoft",
@@ -712,13 +781,15 @@
         "planning"
       ],
       "max_start": 100,
-      "budget_seconds": 720
+      "budget_seconds": 720,
+      "tier": "large"
     },
     {
       "name": "Apple",
       "ats": "apple",
       "sector": "Tech / media",
-      "note": "Reader confirmed 2026-11-24 after good runs Nov 18-24 (160+ real postings with locations). 2026-11-17 fix removes duplicate roles with blank locations."
+      "note": "Reader confirmed 2026-11-24 after good runs Nov 18-24 (160+ real postings with locations). 2026-11-17 fix removes duplicate roles with blank locations.",
+      "tier": "large"
     },
     {
       "name": "Uber",
@@ -726,12 +797,14 @@
       "host": "iaziqy.fa.ocs.oraclecloud.com",
       "site": "UberCareers",
       "sector": "Tech",
-      "note": "Oracle Recruiting Cloud reader went live 2026-11-17 after two good trial runs."
+      "note": "Oracle Recruiting Cloud reader went live 2026-11-17 after two good trial runs.",
+      "tier": "large"
     },
     {
       "name": "Atlassian",
       "ats": "atlassian",
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Google / YouTube",
@@ -741,21 +814,24 @@
         "Playa Vista, CA, USA",
         "Irvine, CA, USA"
       ],
-      "sector": "Tech / media"
+      "sector": "Tech / media",
+      "tier": "large"
     },
     {
       "name": "Paramount Skydance",
       "ats": "successfactors",
       "host": "careers.paramount.com",
       "sector": "Media",
-      "note": "Reader pages the full HTML search for every term as well as the RSS feed (the feed is a short recent slice and drops older postings that are still open)."
+      "note": "Reader pages the full HTML search for every term as well as the RSS feed (the feed is a short recent slice and drops older postings that are still open).",
+      "tier": "large"
     },
     {
       "name": "Electronic Arts",
       "ats": "avature",
       "base": "https://jobs.ea.com/en_US/careers",
       "sector": "Games",
-      "note": "Avature reader went live 2026-11-17 after two good trial runs."
+      "note": "Avature reader went live 2026-11-17 after two good trial runs.",
+      "tier": "large"
     },
     {
       "name": "Fox",
@@ -763,7 +839,8 @@
       "host": "fox.wd1.myworkdayjobs.com",
       "tenant": "fox",
       "site": "Domestic",
-      "sector": "Media"
+      "sector": "Media",
+      "tier": "large"
     },
     {
       "name": "GoDaddy",
@@ -775,7 +852,8 @@
           "host": "careers.godaddy"
         }
       ],
-      "sector": "Tech"
+      "sector": "Tech",
+      "tier": "large"
     },
     {
       "name": "Sphere Entertainment",
@@ -789,14 +867,16 @@
       "id": "runway-ml",
       "sector": "Tech / AI (media)",
       "verified": true,
-      "note": "Ashby board runway-ml (Greenhouse \"runwayml\" answered 404 until 2026-11-18)"
+      "note": "Ashby board runway-ml (Greenhouse \"runwayml\" answered 404 until 2026-11-18)",
+      "priority": "low"
     },
     {
       "name": "VideoAmp",
       "ats": "greenhouse",
       "id": "videoamp",
       "sector": "Ad tech / media measurement",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "VideoAmp (executive board)",
@@ -804,7 +884,8 @@
       "id": "videoampexec",
       "sector": "Ad tech / media measurement",
       "verified": true,
-      "note": "VideoAmp's separate board for senior roles"
+      "note": "VideoAmp's separate board for senior roles",
+      "priority": "low"
     },
     {
       "name": "Moonvalley (Asteria)",
@@ -812,7 +893,8 @@
       "id": "moonvalley-ai",
       "sector": "Tech / AI (media)",
       "verified": true,
-      "note": "Ashby board moonvalley-ai (no open roles on 2026-11-18). The posting API answered 404, so the reader falls back to the board page; an empty board reads as 0 jobs, not a failure"
+      "note": "Ashby board moonvalley-ai (no open roles on 2026-11-18). The posting API answered 404, so the reader falls back to the board page; an empty board reads as 0 jobs, not a failure",
+      "priority": "low"
     },
     {
       "name": "Luma AI",
@@ -820,7 +902,8 @@
       "id": "lumaai",
       "sector": "Tech / AI (media)",
       "verified": true,
-      "note": "Dream Lab LA roles are the relevant ones; most roles are Redwood City or overseas"
+      "note": "Dream Lab LA roles are the relevant ones; most roles are Redwood City or overseas",
+      "priority": "low"
     },
     {
       "name": "Wrapbook",
@@ -828,7 +911,8 @@
       "id": "wrapbook",
       "sector": "Media tech (production payroll and accounting)",
       "note": "Ashby board wrapbook confirmed 2026-11-24 (13 real postings on every run Nov 18-24); wrapbook-inc answers 404",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "Entertainment Partners",
@@ -837,7 +921,8 @@
       "site": "CX_1001",
       "site_number": "CX_1001",
       "sector": "Media tech (production payroll and accounting)",
-      "note": "Oracle Recruiting Cloud, same reader as Uber. Reader confirmed 2026-11-24 after good runs Nov 18-24 (6-7 real postings)"
+      "note": "Oracle Recruiting Cloud, same reader as Uber. Reader confirmed 2026-11-24 after good runs Nov 18-24 (6-7 real postings)",
+      "priority": "low"
     },
     {
       "name": "Cast & Crew",
@@ -847,7 +932,8 @@
       "site": "CastandCrew",
       "sector": "Media tech (production payroll and accounting)",
       "verified": true,
-      "note": "Workday board found by the probe on 2026-11-18 (2 postings)"
+      "note": "Workday board found by the probe on 2026-11-18 (2 postings)",
+      "priority": "low"
     },
     {
       "name": "Promise Studios",
@@ -855,7 +941,8 @@
       "id": "promise-studios",
       "sector": "Media / AI (studio)",
       "verified": true,
-      "note": "Ashby board promise-studios found by the probe on 2026-11-18 (4 Los Angeles postings). The Ashby slug \"promise\" is a different company"
+      "note": "Ashby board promise-studios found by the probe on 2026-11-18 (4 Los Angeles postings). The Ashby slug \"promise\" is a different company",
+      "priority": "low"
     },
     {
       "name": "Cosm",
@@ -881,14 +968,16 @@
         {
           "ats": "getro"
         }
-      ]
+      ],
+      "priority": "low"
     },
     {
       "name": "Upfront Ventures portfolio jobs",
       "ats": "getro",
       "board": "https://jobs.upfront.com",
       "sector": "Venture portfolio (LA digital media / consumer)",
-      "note": "Upfront Ventures (LA) portfolio job board (Getro). Company name is shown in each role title. Reader confirmed 2026-11-24 after good runs Nov 18-24 (70+ postings)"
+      "note": "Upfront Ventures (LA) portfolio job board (Getro). Company name is shown in each role title. Reader confirmed 2026-11-24 after good runs Nov 18-24 (70+ postings)",
+      "priority": "low"
     },
     {
       "name": "Sony Corporation of America",
@@ -898,34 +987,122 @@
       "site": "SonyGlobalCareers",
       "sector": "Media / tech",
       "verified": true,
-      "note": "SCA roles; separate from Sony Pictures' board (Workday)"
+      "note": "SCA roles; separate from Sony Pictures' board (Workday)",
+      "tier": "large"
     },
     {
       "name": "Updater",
       "ats": "greenhouse",
       "id": "updater",
       "sector": "Tech / commerce",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "ChowNow",
       "ats": "lever",
       "id": "chownow",
       "sector": "Tech / restaurants",
-      "verified": true
+      "verified": true,
+      "priority": "low"
     },
     {
       "name": "True Anomaly",
       "ats": "greenhouse",
       "id": "trueanomalyinc",
       "sector": "Aerospace / defense tech",
-      "verified": true
+      "verified": true,
+      "priority": "low"
+    },
+    {
+      "name": "Lionsgate",
+      "ats": "successfactors",
+      "host": "jobs.lionsgate.com",
+      "sector": "Media",
+      "tier": "large",
+      "trial": true,
+      "note": "Added 2026-12-08. SuccessFactors career site found by the probe (jobs.lionsgate.com, links like /Lionsgate/job/<title>/<id>/); same reader as Paramount. On trial until two good runs."
+    },
+    {
+      "name": "Chipotle",
+      "ats": "workday",
+      "host": "chipotle.wd5.myworkdayjobs.com",
+      "tenant": "chipotle",
+      "site": "ChipotleCareers",
+      "sector": "Consumer / restaurants",
+      "tier": "large",
+      "verified": true,
+      "note": "Added 2026-12-08. Workday board taken from the Apply link on a jobs.chipotle.com posting (JR-2026-01328230). Newport Beach headquarters (Orange County, case by case)."
+    },
+    {
+      "name": "Expedia Group",
+      "ats": "workday",
+      "host": "expedia.wd108.myworkdayjobs.com",
+      "tenant": "expedia",
+      "site": "search",
+      "sector": "Tech / travel",
+      "tier": "large",
+      "trial": true,
+      "note": "Added 2026-12-08 on trial. Workday host expedia.wd108 seen on careers.expediagroup.com; site name 'search' taken from its Workday account links (/en-US/search/login), not yet confirmed from a posting."
+    },
+    {
+      "name": "Intuit",
+      "ats": "avature",
+      "base": "https://intuit.avature.net/externalCareers",
+      "sector": "Tech",
+      "tier": "large",
+      "trial": true,
+      "note": "Added 2026-12-08 on trial. jobs.intuit.com (TalentBrew) applies through Avature (intuit.avature.net/externalCareers/JobApplication). Same reader as EA; LA site is Woodland Hills."
+    },
+    {
+      "name": "Warner Music Group",
+      "ats": "workday",
+      "host": "wmg.wd1.myworkdayjobs.com",
+      "tenant": "wmg",
+      "site": "WMGUS",
+      "sector": "Media / music",
+      "tier": "large",
+      "verified": true,
+      "note": "Added 2026-12-08 from a live posting link Brandon sent (R-028957)."
+    },
+    {
+      "name": "CAA",
+      "ats": "workday",
+      "host": "caa.wd1.myworkdayjobs.com",
+      "tenant": "caa",
+      "site": "Careers",
+      "sector": "Media / talent agency",
+      "tier": "large",
+      "verified": true,
+      "note": "Added 2026-12-08 from a live posting link Brandon sent (JR9592)."
+    },
+    {
+      "name": "Mattel",
+      "ats": "smartrecruiters",
+      "id": "MattelInc",
+      "sector": "Media / toys and entertainment",
+      "tier": "large",
+      "verified": true,
+      "note": "Added 2026-12-08 from a live SmartRecruiters posting link Brandon sent (company MattelInc)."
+    },
+    {
+      "name": "Yum! Brands / Taco Bell",
+      "ats": "oracle",
+      "host": "eczd.fa.us2.oraclecloud.com",
+      "site": "CX_1",
+      "site_number": "CX_1",
+      "sector": "Consumer / restaurants and digital",
+      "tier": "large",
+      "verified": true,
+      "note": "Added 2026-12-08. Corporate roles on jobs.yum.com apply through Oracle Recruiting (eczd.fa.us2.oraclecloud.com, site CX_1); taken from the Apply link of posting 4929 (Taco Bell Director, Portfolio Strategy & Enablement, which Brandon applied to). Same reader as Uber and Entertainment Partners. Irvine (Orange County, case by case)."
     }
   ],
   "not_covered_yet": [
     "Meta (metacareers.com answers HTTP 400 to scripted requests; check LA/Burbank/remote roles by hand)",
     "Whatnot (no public Greenhouse or Ashby board found; check whatnot.com/careers)",
     "Superhuman / Grammarly (Greenhouse and Ashby boards return 404; check superhuman.com/careers)",
-    "Tixr (Rippling board ats.rippling.com/tixr; needs a reader once the probe finds its data feed)"
+    "Tixr (Rippling board ats.rippling.com/tixr; needs a reader once the probe finds its data feed)",
+    "Activision Blizzard: check whether its roles appear on Microsoft's careers site or only on careers.activisionblizzard.com (probe added 2026-12-08)",
+    "Roku, TikTok, Autodesk, Fanatics (main company): job systems not yet found (2026-12-08); in probe_targets.json. Taco Bell restaurant jobs use Paradox (jobs.tacobell.com), not the corporate board"
   ]
 }

@@ -94,6 +94,22 @@ assert T("Manager, Finance & Strategy", "Netflix") and not T("Manager, Finance &
 assert T("Strategic Business Performance, Central Strategy & Operations", "Stripe")  # level not required at Stripe
 assert not T("Strategic Business Performance, Central Strategy & Operations", "X")
 assert not T("Software Engineer, Payments", "Stripe")  # title filter still applies
+# Large-company level rule (2026-12-08): below-Director titles at "tier": "large" companies pass only at
+# companies in sub_director_ok_companies or when posted pay reaches target_pay_top.
+FL = fj.Filters(wl["filters"], [{"name": "BigCo", "tier": "large"}, {"name": "Netflix", "tier": "large"},
+                                {"name": "SmallCo"}])
+def keep(t, co, top=None):
+    j = {"title": t, "company": co, "pay_top": top, "location": "Los Angeles, CA"}
+    return FL.title_ok(j) and FL.pay_ok(j) and FL.level_pay_ok(j)
+assert keep("Director, Strategy & Operations", "BigCo") and keep("Senior Director, FP&A", "BigCo")
+assert keep("Head of Business Operations", "BigCo") and keep("Chief of Staff, Studio", "BigCo")
+assert keep("VP, Corporate Development", "BigCo") and keep("General Manager, Experiences", "BigCo")
+assert not keep("Senior Manager, FP&A", "BigCo")                    # pay not posted: dropped
+assert not keep("Principal, Strategy", "BigCo", 205000)              # posted pay below target: dropped
+assert keep("Senior Manager, Corporate Development", "BigCo", 251500)  # posted pay reaches target: kept
+assert keep("Manager, Finance & Strategy", "Netflix", None)  # Netflix: sub-Director titles allowed
+assert keep("Senior Manager, FP&A", "SmallCo")                       # rule applies to large companies only
+assert keep("Lead, Strategic Finance", "SmallCo")
 gh1 = [j for j in new if j["id"] == "1"][0]
 assert gh1["pay"] == "$197–290K" and gh1["posted"] == "2026-11-08", gh1
 wd = [j for j in new if j["id"] == "JR1"][0]

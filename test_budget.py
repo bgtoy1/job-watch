@@ -194,4 +194,13 @@ assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["Blocked"] == 3
 assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["S0"] == 0
 fj.time.sleep = real_sleep
 fj.urllib.request.urlopen = real_urlopen
+# Run 10 (low-priority Workday sites, 2026-12-08): "priority": "low" queues a site as if tried 24 hours later,
+# so larger sites get the slots first; a low-priority site still gets its turn once it is a day staler.
+rot = {"Big1": "2026-12-08T10:00Z", "Big2": "2026-12-08T13:00Z", "Small": "2026-12-07T13:00Z", "Fresh": ""}
+cs = [{"name": "Big1"}, {"name": "Big2"}, {"name": "Small", "priority": "low"}, {"name": "Fresh", "priority": "low"}]
+order = [c["name"] for c in sorted(cs, key=lambda c: fj.rotation_key(c, rot))]
+assert order == ["Fresh", "Big1", "Big2", "Small"], order  # never tried goes first; Small waits despite being oldest
+rot["Small"] = "2026-12-06T09:00Z"  # more than a day staler than the others: its turn comes
+order = [c["name"] for c in sorted(cs, key=lambda c: fj.rotation_key(c, rot))]
+assert order[:2] == ["Fresh", "Small"], order
 print("ALL BUDGET TESTS PASSED")
