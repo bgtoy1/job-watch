@@ -27,3 +27,5 @@
 {"ts": "2026-12-08T01:45Z", "at": "2026-12-08T02:08:38Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 111.3, "ip": "20.15.94.11", "jobs_seen": 49}
 {"ts": "2026-12-08T01:45Z", "at": "2026-12-08T02:10:30Z", "company": "IMAX", "dc": "wd10", "result": "ok", "seconds": 36.4, "ip": "20.15.94.11", "jobs_seen": 11}
 {"ts": "2026-12-08T01:45Z", "at": "2026-12-08T02:11:07Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 173.7, "ip": "20.15.94.11", "jobs_seen": 205}
+{"ts": "2026-12-08T04:31Z", "at": "2026-12-08T04:49:36Z", "company": "Live Nation", "dc": "wd503", "result": "refused", "seconds": 98.5, "ip": "9.234.6.74", "error": "HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs"}
+{"ts": "2026-12-08T04:31Z", "at": "2026-12-08T04:51:15Z", "company": "Cast & Crew", "dc": "wd503", "result": "refused", "seconds": 21.5, "ip": "9.234.6.74", "error": "HTTP 429 for https://castandcrew.wd503.myworkdayjobs.com/wday/cxs/castandcrew/CastandCrew/jobs"}

@@ -1,24 +1,26 @@
-# Job check 2026-12-08T01:45Z
+# Job check 2026-12-08T04:31Z
 
-## New since last run (1)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-10-07 | Universal Music Group | [Vice President, Enterprise Data Governance and Strategy](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Vice-President--Data-Strategy---Partnerships_UMG-23256) | 2 Locations; Santa Monica, California; New York, New York | $274–365K |
-
-## Closed since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-10-20 | Hims & Hers | [Director, Strategic Finance - Planning Systems](https://jobs.ashbyhq.com/hims-and-hers/3d939a66-5f86-4315-a7f3-23d18f9421e9) | US - Remote | $205–240K |
 
-## Companies that failed (3)
+## Closed since last run (0)
 
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+
+## Companies that failed (5)
+
+- Cast & Crew: HTTP 429 for https://castandcrew.wd503.myworkdayjobs.com/wday/cxs/castandcrew/CastandCrew/jobs
+- Live Nation: HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Sony Corporation of America: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, GoodRx, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
+
+Workday sites refused (HTTP 429) and tried again next run: Cast & Crew, Live Nation
 
 ## Trial readers (3; roles not logged until confirmed)
 
