@@ -1,4 +1,4 @@
-# Probe 2026-12-08T19:43Z
+# Probe 2026-12-08T20:11Z
 
 ## Cosm
 - page https://jobs.dayforcehcm.com/en-US/cosm/CANDIDATEPORTAL: 200, 553930 bytes, title 'Job Board | Dayforce Jobs'; job systems: none found
@@ -13,7 +13,7 @@
 - api paylocity feed: 200 application/json; charset=utf-8 97 bytes keys=['displayName', 'vidGridId', 'showVideo', 'jobs']
 
 ## Whatnot
-- page https://www.whatnot.com/careers: 200, 771440 bytes, title 'Careers · Whatnot: Shop, Sell, Connect'; job systems: none found
+- page https://www.whatnot.com/careers: 200, 771585 bytes, title 'Careers · Whatnot: Shop, Sell, Connect'; job systems: none found
 - page https://job-boards.greenhouse.io/whatnot: ERROR HTTP 404 for https://job-boards.greenhouse.io/whatnot
 - api boards-api: ERROR HTTP 404 for https://boards-api.greenhouse.io/v1/boards/whatnot/jobs
 - api api.greenhouse.io: ERROR HTTP 404 for https://api.greenhouse.io/v1/boards/whatnot/jobs
@@ -26,8 +26,8 @@
 - api boards-api superhuman: ERROR HTTP 404 for https://boards-api.greenhouse.io/v1/boards/superhuman/jobs
 
 ## Disney
-- page https://join.disneycareers.com/global/en/search-results?keywords=strategy: 200, 118354 bytes, title 'Search Jobs at Disney | Disney Careers'; job systems: {'phenom': ['cdn.phenompeople.com', 'phenom']}
-- page https://join.disneycareers.com/global/en/job/10164962/Director-Partnerships-Strategic-Planning: 200, 164701 bytes, title 'Director, Partnerships Strategic Planning in Santa Monica, California, United States of America with The Walt Disney Com'; job systems: {'phenom': ['cdn.phenompeople.com', 'phenom']}
+- page https://join.disneycareers.com/global/en/search-results?keywords=strategy: 200, 118187 bytes, title 'Search Jobs at Disney | Disney Careers'; job systems: {'phenom': ['cdn.phenompeople.com', 'phenom']}
+- page https://join.disneycareers.com/global/en/job/10164962/Director-Partnerships-Strategic-Planning: 200, 164702 bytes, title 'Director, Partnerships Strategic Planning in Santa Monica, California, United States of America with The Walt Disney Com'; job systems: {'phenom': ['cdn.phenompeople.com', 'phenom']}
 - api phenom widgets: 200 application/json 31449 bytes keys=['refineSearch']
 
 ## GoDaddy
@@ -35,10 +35,10 @@
 - api greenhouse godaddy: 200 application/json 97857 bytes keys=['jobs', 'meta']
 
 ## Electronic Arts
-- page https://jobs.ea.com/en_US/careers/SearchJobs/?jobRecordsPerPage=20&jobOffset=20&listFilterMode=1: 200, 237427 bytes, title 'Job Search | Electronic Arts'; job systems: none found
+- page https://jobs.ea.com/en_US/careers/SearchJobs/?jobRecordsPerPage=20&jobOffset=20&listFilterMode=1: 200, 237430 bytes, title 'Job Search | Electronic Arts'; job systems: none found
 
 ## Paramount Skydance
-- page https://careers.paramount.com/search/?q=strategy: 200, 328110 bytes, title 'Strategy - Paramount Jobs'; job systems: none found
+- page https://careers.paramount.com/search/?q=strategy: 200, 328119 bytes, title 'Strategy - Paramount Jobs'; job systems: none found
 - api rss: 200 application/rss+xml 207919 bytes keys=None
 
 ## NBCUniversal
@@ -49,10 +49,10 @@
 - api workday: 200 application/json 5908 bytes keys=['total', 'jobPostings', 'facets', 'userAuthenticated']
 
 ## Microsoft
-- api eightfold pcsx: 200 application/json 22343 bytes keys=['status', 'error', 'data', 'metadata']
+- api eightfold pcsx: 200 application/json 22045 bytes keys=['status', 'error', 'data', 'metadata']
 
 ## Amazon
-- api search.json: 200 application/json; charset=utf-8 50816 bytes keys=['error', 'hits', 'facets', 'content', 'jobs', 'job_posting_search_request']
+- api search.json: 200 application/json; charset=utf-8 45029 bytes keys=['error', 'hits', 'facets', 'content', 'jobs', 'job_posting_search_request']
 
 ## Apple
 - page https://jobs.apple.com/en-us/search?search=strategy&location=united-states-USA: 200, 317183 bytes, title 'Search Jobs - United States - Jobs - Careers at Apple'; job systems: none found
@@ -68,7 +68,7 @@
 - api listings: 200 application/json; charset=utf-8 1506107 bytes keys=list[205]
 
 ## Google / YouTube
-- page https://www.google.com/about/careers/applications/jobs/results?q=strategy&location=Los%20Angeles%2C%20CA%2C%20USA&target_level=DIRECTOR: 200, 1339781 bytes, title 'Search Jobs — Google Careers'; job systems: none found
+- page https://www.google.com/about/careers/applications/jobs/results?q=strategy&location=Los%20Angeles%2C%20CA%2C%20USA&target_level=DIRECTOR: 200, 1339789 bytes, title 'Search Jobs — Google Careers'; job systems: none found
 
 ## Meta
 - page https://www.metacareers.com/jobsearch/?q=strategy: ERROR HTTP 400 for https://www.metacareers.com/jobsearch/?q=strategy
@@ -81,7 +81,7 @@
 - page https://www.lionsgate.com/careers: 200, 69446 bytes, title ''; job systems: {'successfactors': ['career4.successfactors.com']}
 
 ## TikTok
-- page https://lifeattiktok.com/search?keyword=strategy&location=CT_247: 200, 88071 bytes, title 'Jobs | TikTok Careers'; job systems: none found
+- page https://lifeattiktok.com/search?keyword=strategy&location=CT_247: 200, 88072 bytes, title 'Jobs | TikTok Careers'; job systems: none found
   - scripts scanned: 0; API paths: []
 - api lifeattiktok search: 200 application/json; charset=utf-8 19350 bytes keys=['code', 'data', 'message', 'error']
 
@@ -93,7 +93,7 @@
 
 ## Promise Studios
 - page https://www.promise.studio/careers: 200, 114 bytes, title ''; job systems: none found
-- page https://jobs.a16z.com/jobs/promise-studios: 200, 75599 bytes, title 'Jobs at Promise | Andreessen Horowitz'; job systems: {'ashby': ['promise-studios']}
+- page https://jobs.a16z.com/jobs/promise-studios: 200, 75925 bytes, title 'Jobs at Promise | Andreessen Horowitz'; job systems: {'ashby': ['promise-studios']}
   - ashby:promise-studios: {'ok': True, 'jobs': 4, 'sample': ['Pipeline Technical Director, AYON & Data I/O | Los Angeles', 'General Application | Los Angeles', 'Technical Product Manager | Los Angeles', 'Head of Partnerships | Los Angeles']}
 - api ashby promise: 200 application/json; charset=utf-8 200641 bytes keys=['jobs', 'apiVersion']
 - api ashby promisestudios: ERROR HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/promisestudios?includeCompensation=true
@@ -118,18 +118,18 @@
 - page https://eoko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions: 200, 3571 bytes, title 'EP | Central Casting'; job systems: none found
 
 ## a16z portfolio jobs
-- page https://jobs.a16z.com/jobs: 200, 387490 bytes, title 'Jobs at Andreessen Horowitz Companies | Andreessen Horowitz'; job systems: {'greenhouse': ['andurilindustries', 'arcboatcompany', 'braveheartbio', 'reddit', 'senrasystems', 'yubico'], 'ashby': ['EliseAI', 'adaptivesecurity', 'decagon', 'harvey', 'lumaai', 'marianaminerals', 'northwoodspace', 'shield']}
-  - greenhouse:andurilindustries: {'ok': True, 'jobs': 2618, 'sample': ['2026 Early Career Test & Evaluation Engineer | Channel Islands, California, United States', '2027 Brand Marketing Intern | Costa Mesa, California, United States', '2027 Business Operations Engineer Intern | Ashville, Ohio, United States; Costa Mesa, California, United States', '2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States']}
-  - greenhouse:arcboatcompany: {'ok': True, 'jobs': 46, 'sample': ['Build Engineer, Commercial | Torrance, CA', 'Business Operations, Defense | Torrance, CA', 'Cloud Developer Security Operations Engineer | Torrance, CA', 'Commercial Field Systems Technician | Torrance, CA']}
+- page https://jobs.a16z.com/jobs: 200, 386884 bytes, title 'Jobs at Andreessen Horowitz Companies | Andreessen Horowitz'; job systems: {'greenhouse': ['andurilindustries', 'astranis', 'braveheartbio', 'mercury', 'reddit', 'senrasystems', 'yubico'], 'ashby': ['EliseAI', 'decagon', 'lumaai', 'marianaminerals', 'shield', 'sprinter-health']}
+  - greenhouse:andurilindustries: {'ok': True, 'jobs': 2617, 'sample': ['2026 Early Career Test & Evaluation Engineer | Channel Islands, California, United States', '2027 Brand Marketing Intern | Costa Mesa, California, United States', '2027 Business Operations Engineer Intern | Ashville, Ohio, United States; Costa Mesa, California, United States', '2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States']}
+  - greenhouse:astranis: {'ok': True, 'jobs': 165, 'sample': ['Aerospace Fabricator | San Francisco', 'AI Enablement & Learning and Development Partner | San Francisco', 'Antenna Associate (Winter 2027) | San Francisco', 'Antenna Intern (Winter 2027) | San Francisco']}
   - greenhouse:braveheartbio: {'ok': True, 'jobs': 10, 'sample': ['Associate Director, Clinical Science | San Francisco, CA or Remote or Hybrid', 'Associate Director, Quality (Clinical) | San Francisco, CA or Remote or Hybrid', 'Clinical Trial Manager | San Francisco, CA or Remote or Hybrid', 'Director/Senior Director, Clinical Quality | San Francisco, CA or Remote or Hybrid']}
   - ashby:EliseAI: {'ok': True, 'jobs': 117, 'sample': ['GTM Enablement Program Manager | Housing | New York City; Boston', 'Senior Research Scientist | New York City', 'Mid-Market Account Executive | Housing | New York City; Boston; Austin; San Francisco', 'Enterprise Account Executive | Housing | New York City; Boston; Austin; San Francisco; Chicago']}
-  - ashby:adaptivesecurity: {'ok': True, 'jobs': 13, 'sample': ['Software Engineer, Product & Platform | NYC', 'Business Development Representative | NYC, LA, SF', 'Senior Customer Success Manager | NYC', 'Senior Account Executive | NYC, LA, SF']}
   - ashby:decagon: {'ok': True, 'jobs': 90, 'sample': ['Enterprise Account Executive | San Francisco', 'Director of Sales, Enterprise | San Francisco', 'Senior Research Engineer | San Francisco; New York City', 'Engineering Manager, Agent Orchestration | San Francisco']}
+  - ashby:lumaai: {'ok': True, 'jobs': 12, 'sample': ['Robotics Lab Technician | Redwood City, CA', 'Research Scientist / Engineer – Reinforcement Learning Infrastructure | Redwood City, CA; Remote, US; New York, NY; Seattle, WA', 'Research Scientist / Engineer – Training Infrastructure | Redwood City, CA; Remote, US; Remote, EU; New York, NY; Remote, INT; Seattle, WA; London, UK; Remote, UK', 'Talent Community (General Application) | Redwood City, CA; Remote']}
   - scripts scanned: 12; API paths: ['/api/early_access_features/', '/api/product_tours/', '/api/surveys/', '/api/web_experiments/']
-- page https://jobs.a16z.com/jobs?q=strategy: 200, 217732 bytes, title 'Strategy Jobs at Andreessen Horowitz Companies | Andreessen Horowitz'; job systems: {'greenhouse': ['andurilindustries', 'reddit', 'setpoint', 'unitedmasterstranslation'], 'lever': ['tryjeeves'], 'ashby': ['Abridge', 'EliseAI', 'base-power', 'ferryhealth', 'hadrian-automation', 'harvey', 'openai', 'sentilink']}
-  - greenhouse:andurilindustries: {'ok': True, 'jobs': 2618, 'sample': ['2026 Early Career Test & Evaluation Engineer | Channel Islands, California, United States', '2027 Brand Marketing Intern | Costa Mesa, California, United States', '2027 Business Operations Engineer Intern | Ashville, Ohio, United States; Costa Mesa, California, United States', '2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States']}
-  - greenhouse:reddit: {'ok': True, 'jobs': 178, 'sample': ['Account Executive, Mid-Market (DACH) | Amsterdam, Netherlands', 'Agency Partner Manager | London, United Kingdom', 'Agency Partner Manager | New York City, NY', 'Agency Partner Manager | Toronto, Canada']}
-  - greenhouse:setpoint: {'ok': True, 'jobs': 10, 'sample': ['Analyst, Diligence | Salt Lake City (Hybrid)', 'Capital Solutions Manager | Austin or New York (Hybrid)', 'Director, Business Development | New York, NY (Hybrid)', 'Director, Strategy & Operations | New York, NY (Hybrid)']}
+- page https://jobs.a16z.com/jobs?q=strategy: 200, 217911 bytes, title 'Strategy Jobs at Andreessen Horowitz Companies | Andreessen Horowitz'; job systems: {'greenhouse': ['andurilindustries', 'flockhomes', 'reddit', 'unitedmasterstranslation'], 'lever': ['tryjeeves'], 'ashby': ['Abridge', 'EliseAI', 'base-power', 'ferryhealth', 'hadrian-automation', 'openai', 'sentilink']}
+  - greenhouse:andurilindustries: {'ok': True, 'jobs': 2617, 'sample': ['2026 Early Career Test & Evaluation Engineer | Channel Islands, California, United States', '2027 Brand Marketing Intern | Costa Mesa, California, United States', '2027 Business Operations Engineer Intern | Ashville, Ohio, United States; Costa Mesa, California, United States', '2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States']}
+  - greenhouse:flockhomes: {'ok': True, 'jobs': 6, 'sample': ['Asset Manager | Denver', 'Exchange Director (Multifamily + Single Family) | Denver, New York, or San Francisco', 'Fund Strategy Analyst | New York', 'Property Manager (Property Management Analyst) | Denver']}
+  - greenhouse:reddit: {'ok': True, 'jobs': 180, 'sample': ['Account Executive, Mid-Market (DACH) | Amsterdam, Netherlands', 'Agency Partner Manager | London, United Kingdom', 'Agency Partner Manager | New York City, NY', 'Agency Partner Manager | Toronto, Canada']}
   - lever:tryjeeves: {'ok': True, 'jobs': 91, 'sample': ['Account Executive | United States; Remote', 'Account Executive | Spain; Remote', 'Account Executive | London; Remote', 'Account Executive | Bogota']}
   - ashby:Abridge: {'ok': True, 'jobs': 33, 'sample': ['Member of Technical Staff, Machine Learning | SF Office; NYC Office; Remote', 'Member of Data Science Staff | SF Office; Remote', 'Member of Design Staff, Product Design | SF Office; NYC Office; Remote', 'Member of Technical Staff, Research Science | NYC Office; Remote']}
   - ashby:EliseAI: {'ok': True, 'jobs': 117, 'sample': ['GTM Enablement Program Manager | Housing | New York City; Boston', 'Senior Research Scientist | New York City', 'Mid-Market Account Executive | Housing | New York City; Boston; Austin; San Francisco', 'Enterprise Account Executive | Housing | New York City; Boston; Austin; San Francisco; Chicago']}
@@ -138,7 +138,7 @@
 
 ## Upfront Ventures portfolio jobs
 - page https://jobs.upfront.com/jobs: 200, 348137 bytes, title 'Jobs | Upfront Ventures Job Board'; job systems: {'greenhouse': ['modernanimal'], 'ashby': ['apex-technology-inc', 'canvas-medical', 'certifyos', 'rula']}
-  - greenhouse:modernanimal: {'ok': True, 'jobs': 119, 'sample': ['Area Medical Director - Los Angeles | Los Angeles, California', 'Associate Veterinarian- Austin | Austin, TX', 'Associate Veterinarian- Berkeley | Berkeley, CA', 'Associate Veterinarian- Rockridge | Rockridge, CA']}
+  - greenhouse:modernanimal: {'ok': True, 'jobs': 118, 'sample': ['Area Medical Director - Los Angeles | Los Angeles, California', 'Associate Veterinarian- Austin | Austin, TX', 'Associate Veterinarian- Berkeley | Berkeley, CA', 'Associate Veterinarian- Rockridge | Rockridge, CA']}
   - ashby:apex-technology-inc: {'ok': True, 'jobs': 141, 'sample': ['Master Scheduler | Los Angeles', 'Principal Spacecraft GNC Engineer | Los Angeles; Seattle, WA', 'Senior Flight Software Engineer | Los Angeles; Seattle, WA', 'Launch Engineer | Los Angeles']}
   - ashby:canvas-medical: {'ok': True, 'jobs': 5, 'sample': ['Implementation Manager | Fully Remote', 'Product Experience Builder | Fully Remote', 'Solutions Consultant | Fully Remote', 'Key Account Manager | Fully Remote']}
   - ashby:certifyos: {'ok': True, 'jobs': 24, 'sample': ['Director, Customer Success | Remote US', 'SDET | Bengaluru, India; Remote', 'Customer Success Manager | Remote US', 'Senior Site Reliability Engineer | Remote US']}
@@ -157,9 +157,9 @@
   - scripts scanned: 15; API paths: []
 
 ## Roku
-- page https://www.weareroku.com/jobs: 200, 156548 bytes, title 'Search Page | Roku Jobs'; job systems: {'clinch': ['clinchtalent.com']}
+- page https://www.weareroku.com/jobs: 200, 157129 bytes, title 'Search Page | Roku Jobs'; job systems: {'clinch': ['clinchtalent.com']}
   - scripts scanned: 1; API paths: []
-- page https://www.weareroku.com/jobs/search?q=strategy: 200, 156608 bytes, title 'Search Page | Roku Jobs'; job systems: {'clinch': ['clinchtalent.com']}
+- page https://www.weareroku.com/jobs/search?q=strategy: 200, 157189 bytes, title 'Search Page | Roku Jobs'; job systems: {'clinch': ['clinchtalent.com']}
   - scripts scanned: 1; API paths: []
 - api greenhouse roku: 200 application/json 83561 bytes keys=['jobs', 'meta']
 

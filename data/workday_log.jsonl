@@ -40,6 +40,6 @@
 {"ts": "2026-12-08T13:44Z", "at": "2026-12-08T14:08:02Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 161.1, "ip": "20.236.103.73", "jobs_seen": 186}
 {"ts": "2026-12-08T16:30Z", "at": "2026-12-08T16:51:45Z", "company": "ServiceTitan", "dc": "wd1", "result": "refused", "seconds": 16.1, "ip": "3.42.157.49", "error": "HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs"}
 {"ts": "2026-12-08T16:30Z", "at": "2026-12-08T16:52:02Z", "company": "GoodRx", "dc": "wd1", "result": "refused", "seconds": 16.1, "ip": "3.42.157.49", "error": "HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs"}
-{"ts": "2026-12-08T19:11Z", "at": "2026-12-08T19:35:28Z", "company": "Chipotle", "dc": "wd5", "result": "failed", "seconds": 299.9, "ip": "135.18.244.85", "error": "time budget used up (stopped reading to keep the run within its time limit)"}
-{"ts": "2026-12-08T19:11Z", "at": "2026-12-08T19:40:28Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 89.9, "ip": "135.18.244.85", "jobs_seen": 90}
-{"ts": "2026-12-08T19:11Z", "at": "2026-12-08T19:41:59Z", "company": "Warner Music Group", "dc": "wd1", "result": "ok", "seconds": 61.5, "ip": "135.18.244.85", "jobs_seen": 58, "cut_short": true}
+{"ts": "2026-12-08T19:45Z", "at": "2026-12-08T20:09:22Z", "company": "Chipotle", "dc": "wd5", "result": "refused", "seconds": 16.2, "ip": "48.217.26.101", "error": "HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs"}
+{"ts": "2026-12-08T19:45Z", "at": "2026-12-08T20:09:39Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 89.9, "ip": "48.217.26.101", "jobs_seen": 90}
+{"ts": "2026-12-08T19:45Z", "at": "2026-12-08T20:11:09Z", "company": "Warner Music Group", "dc": "wd1", "result": "refused", "seconds": 21.7, "ip": "48.217.26.101", "error": "HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs"}
