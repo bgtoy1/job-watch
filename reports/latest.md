@@ -1,26 +1,24 @@
-# Job check 2026-12-07T22:26Z
+# Job check 2026-12-08T01:45Z
 
-## New since last run (2)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
-| 2026-12-07 | Atlassian | [Lead, Executive Compensation Strategy](https://www.atlassian.com/company/careers/details/31266) | New York - United States -   New York, New York 10003 United | $184–241K |
-
-## Closed since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-10-07 | Universal Music Group | [Vice President, Enterprise Data Governance and Strategy](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Vice-President--Data-Strategy---Partnerships_UMG-23256) | 2 Locations; Santa Monica, California; New York, New York | $274–365K |
 
-## Companies that failed (5)
+## Closed since last run (1)
 
-- Adobe: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-10-20 | Hims & Hers | [Director, Strategic Finance - Planning Systems](https://jobs.ashbyhq.com/hims-and-hers/3d939a66-5f86-4315-a7f3-23d18f9421e9) | US - Remote | $205–240K |
+
+## Companies that failed (3)
+
 - Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Fox, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, GoodRx, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -28,20 +26,19 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (135)
+## All open matches (134)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
 | 2026-12-07 | Perplexity | [Customer Experience Operations Lead](https://jobs.ashbyhq.com/Perplexity/a4375bbf-5c7d-4b3d-ae70-4ff1a3f80fa5) | San Francisco; Austin; New York City; Remote | $210–270K |
 | 2026-12-07 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
-| 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
 | 2026-12-07 | Atlassian | [Lead, Executive Compensation Strategy](https://www.atlassian.com/company/careers/details/31266) | New York - United States -   New York, New York 10003 United | $184–241K |
 | 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
 | 2026-12-03 | Apple | [Services Operations Lead, Apple TV](https://jobs.apple.com/en-us/details/200694605-0670/services-operations-lead-apple-tv) | Culver City | — |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
 | 2026-12-02 | NBCUniversal | [Sr. Manager, Finance](https://jobs.smartrecruiters.com/NBCUniversal3/744000164877629) | Universal City, CALIFORNIA, United States | — |
-| 2026-12-02 | Universal Music Group | [Director, YouTube Strategy and Audience Development](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Director--YouTube-Strategy-and-Audience-Development_UMG-28291) | Los Angeles, California | — |
 | 2026-12-02 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | — |
 | 2026-12-02 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | — |
 | 2026-12-02 | Zillow | [Principal, Sales Strategy](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal--Sales-Strategy_P751486) | Remote-USA | — |
@@ -86,9 +83,8 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-11-10 | Snap | [Manager, Finance](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Manager--Finance_R0047410-1) | Los Angeles, California | — |
 | 2026-11-09 | Stripe | [Product Operations Manager](https://stripe.com/jobs/search?gh_jid=8315943) | US Remote | — |
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
-| 2026-11-07+ | Fox | [Senior Manager, Client Operations](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Senior-Manager--Client-Operations_R50034180) | Los Angeles, California, USA | — |
-| 2026-11-07+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
-| 2026-11-07+ | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | — |
+| 2026-11-08+ | Fox | [Senior Manager, Client Operations](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Senior-Manager--Client-Operations_R50034180) | Los Angeles, California, USA | — |
+| 2026-11-08+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
 | 2026-11-07+ | Workiva | [Senior Director of Strategic Planning and Analysis](https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/Senior-Director-of-Strategic-Planning-and-Analysis_R12754-1) | USA - Remote | — |
 | 2026-11-07 | Upfront Ventures portfolio jobs | [Managed Services Lead, Community & Player Operations (Pragma)](https://ats.rippling.com/pragma/jobs/1c0c5aec-2651-4ca0-83eb-8d7bdab651e4) | Canada; Remote; Europe; North America; Remote | — |
 | 2026-11-06+ | Yahoo | [Senior Manager, Corporate Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Corporate-Development_JR0027300) | United States of America | — |
@@ -106,6 +102,7 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-10-27 | Crunchyroll | [Senior Director, Membership Strategy](https://boards.greenhouse.io/crunchyroll/jobs/8328077?gh_jid=8328077) | Los Angeles, California, United States | $228–285K |
 | 2026-10-27 | NBCUniversal | [VP, Production Finance - DreamWorks](https://jobs.smartrecruiters.com/NBCUniversal3/744000158135959) | Glendale, CALIFORNIA, United States | — |
 | 2026-10-26 | Chainguard | [Strategy & Operations Senior Manager, Security and Technology](https://job-boards.greenhouse.io/chainguard/jobs/4708770006) | United States - Remote | $200–235K |
+| 2026-10-26 | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | $202–265K |
 | 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 | 2026-10-23 | True Anomaly | [VP, FP&A and Program Finance](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5265137007) | Denver, CO; Long Beach, CA | $300–360K |
 | 2026-10-23 | Netflix | [Director, FP&A, Content](https://explore.jobs.netflix.net/careers/job/790319098004) | Los Angeles,California,United States of America | — |
@@ -113,7 +110,6 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-10-21 | AEG | [Sr. Director, Business Development - AXS](https://job-boards.greenhouse.io/aegworldwide/jobs/8906432002) | Los Angeles, CA | — |
 | 2026-10-21 | AXS | [Sr. Director, Business Development](https://job-boards.greenhouse.io/axs/jobs/8861853002) | Los Angeles, CA | — |
 | 2026-10-21 | Mesh | [Director, Strategic Finance & Operations](https://job-boards.greenhouse.io/mesh/jobs/5460501008) | United States - Remote | $220–250K |
-| 2026-10-20 | Hims & Hers | [Director, Strategic Finance - Planning Systems](https://jobs.ashbyhq.com/hims-and-hers/3d939a66-5f86-4315-a7f3-23d18f9421e9) | US - Remote | $205–240K |
 | 2026-10-20 | OpenAI | [Head of Business Development, LATAM](https://jobs.ashbyhq.com/openai/3a24a9a2-47e1-427c-ac76-81b5c59b638b) | São Paulo; Remote | — |
 | 2026-10-20 | GitLab | [Corporate Development Director](https://job-boards.greenhouse.io/gitlab/jobs/8872259002) | Remote, United States | $168–286K |
 | 2026-10-20 | Metropolis | [Director, Engineering Operations & Strategy](https://job-boards.greenhouse.io/metropolis/jobs/8036057003) | Los Angeles, California, United States | $220–260K |
@@ -137,6 +133,7 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-10-08 | DoorDash | [Director, Finance & Strategy - Ads & Promos](https://job-boards.greenhouse.io/doordashusa/jobs/8265499) | San Francisco, CA; Seattle,  WA; Los Angeles, CA; Austin, TX | $194–285K |
 | 2026-10-08 | Instacart | [Director, AI Solutions Strategy & Planning](https://instacart.careers/job/?gh_jid=8265981) | United States - Remote | $248–262K |
 | 2026-10-07 | OpenAI | [Senior Manager, Occupancy Planning & Workplace Strategy](https://jobs.ashbyhq.com/openai/5280c9d2-8090-47d1-a881-1fec37c90e64) | San Francisco; Remote | $203–225K |
+| 2026-10-07 | Universal Music Group | [Vice President, Enterprise Data Governance and Strategy](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Vice-President--Data-Strategy---Partnerships_UMG-23256) | 2 Locations; Santa Monica, California; New York, New York | $274–365K |
 | 2026-10-02 | Coinbase | [Corporate Development Senior Manager](https://www.coinbase.com/careers/positions/8238602?gh_jid=8238602) | Remote - USA | $230–271K |
 | 2026-10-01 | Crunchyroll | [Vice President, FP&A - GTM](https://boards.greenhouse.io/crunchyroll/jobs/8244816?gh_jid=8244816) | Los Angeles, California, United States | $236–295K |
 | 2026-10-01 | Fanatics Collectibles | [Director, Product Strategy and Operations](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414184009) | Dallas, TX, United States; Los Angeles, CA, United States; N | $220–275K |
