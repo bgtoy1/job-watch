@@ -1,21 +1,24 @@
-# Job check 2026-12-08T10:27Z
+# Job check 2026-12-08T13:44Z
 
-## New since last run (0)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-
-## Closed since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-08+ | Sony Pictures | [Sr. Manager, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Sr-Manager--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114431-1) | Culver City, California | — |
 
-## Companies that failed (2)
+## Closed since last run (1)
 
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-11-27 | Zillow | [Corporate Development Senior Manager](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773) | Remote-USA | $158–252K |
+
+## Companies that failed (3)
+
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
 
 ## Trial readers (3; roles not logged until confirmed)
 
@@ -49,7 +52,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
 | 2026-11-27 | ElevenLabs | [Company Operations Lead](https://jobs.ashbyhq.com/ElevenLabs/4aaebda4-53be-424c-8246-cde77ff853bb) | London; United States; New York; United Kingdom; Remote | — |
 | 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
-| 2026-11-27 | Zillow | [Corporate Development Senior Manager](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773) | Remote-USA | $158–252K |
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-25 | Disney (Disney Careers site) | [Sr Manager Franchise & Commercial Strategy](https://join.disneycareers.com/global/en/job/10164438/sr-manager-franchise-commercial-strategy) | Glendale, CA, USA; Celebration, FL, USA | — |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
@@ -81,7 +83,9 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
 | 2026-11-08+ | Fox | [Senior Manager, Client Operations](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Senior-Manager--Client-Operations_R50034180) | Los Angeles, California, USA | — |
 | 2026-11-08+ | Universal Music Group | [Senior Manager, Strategic Initiatives and Investing](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Los-Angeles-California/Senior-Manager--Strategic-Initiatives-and-Investing_UMG-27728) | Los Angeles, California | — |
+| 2026-11-08+ | WME / Endeavor | [Senior Manager, Finance](https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/CA-Beverly-Hills---9601-Wilshire/Senior-Manager--Finance_JR28707-1) | CA-Beverly Hills - 9601 Wilshire | — |
 | 2026-11-08+ | Workiva | [Senior Director of Strategic Planning and Analysis](https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/Senior-Director-of-Strategic-Planning-and-Analysis_R12754-1) | USA - Remote | — |
+| 2026-11-08+ | Sony Pictures | [Sr. Manager, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Sr-Manager--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114431-1) | Culver City, California | — |
 | 2026-11-07 | Upfront Ventures portfolio jobs | [Managed Services Lead, Community & Player Operations (Pragma)](https://ats.rippling.com/pragma/jobs/1c0c5aec-2651-4ca0-83eb-8d7bdab651e4) | Canada; Remote; Europe; North America; Remote | — |
 | 2026-11-06+ | Yahoo | [Senior Manager, Corporate Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Corporate-Development_JR0027300) | United States of America | — |
 | 2026-11-06+ | Yahoo | [Senior Manager, Corporate and Enterprise Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Corporate-and-Enterprise-Business-Development_JR0027623) | United States of America | — |
@@ -153,7 +157,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, Cast 
 | 2026-07-31 | Engine | [Director, Sales Strategy and Operations - Travel & Spend](https://job-boards.greenhouse.io/engine/jobs/7822159003) | Remote - US | $170–230K |
 | 2026-07-27 | Updater | [Director, Corporate Development](https://job-boards.greenhouse.io/updater/jobs/8089760) | Remote, US | $250–280K |
 | 2026-07-23 | Affirm | [Chief of Staff Director, Product](https://job-boards.greenhouse.io/affirm/jobs/7808142003) | Remote US | $255–335K |
-| 2026-07-23 | WME / Endeavor | [Senior Manager, Finance](https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/CA-Beverly-Hills---9601-Wilshire/Senior-Manager--Finance_JR28707-1) | CA-Beverly Hills - 9601 Wilshire | — |
 | 2026-07-20 | Netflix | [Finance Program Manager - M&A](https://explore.jobs.netflix.net/careers/job/790316790147) | Los Gatos,California,United States of America; Los Angeles,C | — |
 | 2026-07-02 | Upfront Ventures portfolio jobs | [VP of Product and Technical Strategy (AnySignal)](https://jobs.ashbyhq.com/anysignal/06632450-4f11-4324-8bf6-f7a8bd4f9ec2) | Los Angeles, CA, USA | $225–350K |
 | 2026-06-08 | Sphere Entertainment | [VP Audio Technology Operations](https://www.sphereentertainmentco.com/job/5154557007?gh_jid=5154557007) | Burbank, CA; Las Vegas, NV; New York City, NY | $300–375K |
