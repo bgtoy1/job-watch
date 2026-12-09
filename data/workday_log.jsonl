@@ -45,3 +45,6 @@
 {"ts": "2026-12-08T19:45Z", "at": "2026-12-08T20:11:09Z", "company": "Warner Music Group", "dc": "wd1", "result": "refused", "seconds": 21.7, "ip": "48.217.26.101", "error": "HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs"}
 {"ts": "2026-12-08T22:20Z", "at": "2026-12-08T22:45:16Z", "company": "Chipotle", "dc": "wd5", "result": "refused", "seconds": 16.3, "ip": "20.168.124.58", "error": "HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs"}
 {"ts": "2026-12-08T22:20Z", "at": "2026-12-08T22:45:33Z", "company": "CAA", "dc": "wd1", "result": "refused", "seconds": 22.5, "ip": "20.168.124.58", "error": "HTTP 429 for https://caa.wd1.myworkdayjobs.com/wday/cxs/caa/Careers/jobs"}
+{"ts": "2026-12-09T01:46Z", "at": "2026-12-09T02:07:51Z", "company": "CAA", "dc": "wd1", "result": "ok", "seconds": 96.2, "ip": "20.169.52.164", "jobs_seen": 99}
+{"ts": "2026-12-09T01:46Z", "at": "2026-12-09T02:09:28Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 90.7, "ip": "20.169.52.164", "jobs_seen": 65}
+{"ts": "2026-12-09T01:46Z", "at": "2026-12-09T02:10:59Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 147.8, "ip": "20.169.52.164", "jobs_seen": 206}
