@@ -51,3 +51,6 @@
 {"ts": "2026-12-09T04:56Z", "at": "2026-12-09T05:19:48Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 213.7, "ip": "20.65.155.18", "jobs_seen": 286}
 {"ts": "2026-12-09T04:56Z", "at": "2026-12-09T05:23:22Z", "company": "Universal Music Group", "dc": "wd5", "result": "refused", "seconds": 21.7, "ip": "20.65.155.18", "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs"}
 {"ts": "2026-12-09T04:56Z", "at": "2026-12-09T05:23:45Z", "company": "Fox", "dc": "wd1", "result": "refused", "seconds": 101.1, "ip": "20.65.155.18", "error": "HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs"}
+{"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:44:51Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 79.7, "ip": "20.171.198.159", "jobs_seen": 50}
+{"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:46:11Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 154.5, "ip": "20.171.198.159", "jobs_seen": 205}
+{"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:48:47Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 148.4, "ip": "20.171.198.159", "jobs_seen": 302}
