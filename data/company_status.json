@@ -5,70 +5,70 @@
    "jobs_seen": 82,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "AEG": {
    "board": "greenhouse:aegworldwide",
    "jobs_seen": 126,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "AXS": {
    "board": "greenhouse:axs",
    "jobs_seen": 18,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Adobe": {
-   "board": "workday:adobe/external_experienced",
-   "jobs_seen": 206,
-   "matches": 0,
-   "ok": true,
-   "seconds": 147.8
+   "error": "not due this run (Workday rotation; last tried 2026-12-09T01:46Z)",
+   "ok": false,
+   "rotation": true,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Affirm": {
    "board": "greenhouse:affirm",
    "jobs_seen": 224,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Airbnb": {
    "board": "greenhouse:airbnb",
    "jobs_seen": 184,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "Amazon": {
    "board": "amazon:",
-   "jobs_seen": 923,
+   "jobs_seen": 922,
    "matches": 0,
    "ok": true,
-   "seconds": 27.8
+   "seconds": 34.4
   },
   "Anthropic": {
    "board": "greenhouse:anthropic",
-   "jobs_seen": 679,
+   "jobs_seen": 681,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   "AppLovin": {
    "board": "greenhouse:applovin",
    "jobs_seen": 38,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Apple": {
    "board": "apple:",
-   "jobs_seen": 154,
+   "jobs_seen": 152,
    "matches": 0,
    "ok": true,
-   "seconds": 20.9
+   "seconds": 20.7
   },
   "Atlassian": {
    "board": "atlassian:",
@@ -79,17 +79,17 @@
   },
   "Block": {
    "board": "greenhouse:block",
-   "jobs_seen": 181,
+   "jobs_seen": 183,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "CAA": {
-   "board": "workday:caa/Careers",
-   "jobs_seen": 99,
-   "matches": 0,
-   "ok": true,
-   "seconds": 96.2
+   "error": "not due this run (Workday rotation; last tried 2026-12-09T01:46Z)",
+   "ok": false,
+   "rotation": true,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Cast & Crew": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T07:49Z)",
@@ -103,14 +103,14 @@
    "jobs_seen": 102,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Chime": {
    "board": "greenhouse:chime",
    "jobs_seen": 78,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Chipotle": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T22:20Z)",
@@ -124,26 +124,26 @@
    "jobs_seen": 4,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 1.1
   },
   "Cloudflare": {
    "board": "greenhouse:cloudflare",
    "jobs_seen": 540,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   "Coinbase": {
    "board": "greenhouse:coinbase",
-   "jobs_seen": 256,
+   "jobs_seen": 255,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Cosm": {
    "error": "dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes",
    "ok": false,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "trial": true
   },
   "Coursera": {
@@ -158,21 +158,21 @@
    "jobs_seen": 42,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Crunchyroll": {
    "board": "greenhouse:crunchyroll",
    "jobs_seen": 79,
    "matches": 4,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "Databricks": {
    "board": "greenhouse:databricks",
-   "jobs_seen": 817,
+   "jobs_seen": 819,
    "matches": 1,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   "Discord": {
    "board": "greenhouse:discord",
@@ -183,38 +183,38 @@
   },
   "Disney (Disney Careers site)": {
    "board": "phenom:join.disneycareers.com",
-   "jobs_seen": 420,
+   "jobs_seen": 419,
    "matches": 2,
    "ok": true,
-   "seconds": 14.6
+   "seconds": 14.4
   },
   "DoorDash": {
    "board": "greenhouse:doordashusa",
-   "jobs_seen": 403,
+   "jobs_seen": 402,
    "matches": 9,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "Dropbox": {
    "board": "greenhouse:dropbox",
    "jobs_seen": 83,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Duolingo": {
    "board": "greenhouse:duolingo",
    "jobs_seen": 62,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Electronic Arts": {
    "board": "avature:https://jobs.ea.com/en_US/careers",
    "jobs_seen": 296,
    "matches": 0,
    "ok": true,
-   "seconds": 41.6
+   "seconds": 39.4
   },
   "ElevenLabs": {
    "board": "ashby:elevenlabs",
@@ -228,14 +228,14 @@
    "jobs_seen": 71,
    "matches": 4,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Entertainment Partners": {
    "board": "oracle:eoko.fa.us2.oraclecloud.com",
    "jobs_seen": 9,
    "matches": 0,
    "ok": true,
-   "seconds": 6.0
+   "seconds": 6.5
   },
   "Epic Games": {
    "board": "greenhouse:epicgames",
@@ -249,7 +249,7 @@
    "jobs_seen": 70,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Expedia Group": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T19:45Z)",
@@ -264,35 +264,34 @@
    "jobs_seen": 203,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "Figma": {
    "board": "greenhouse:figma",
    "jobs_seen": 142,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Fox": {
-   "error": "not due this run (Workday rotation; last tried 2026-12-08T01:45Z)",
+   "error": "HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs",
    "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "retry_next_run": true,
+   "seconds": 101.1
   },
   "GitLab": {
    "board": "greenhouse:gitlab",
    "jobs_seen": 232,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "GoDaddy": {
    "board": "greenhouse:godaddy",
    "jobs_seen": 23,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "GoodRx": {
    "error": "not due this run (Workday rotation; last tried 2026-12-07T19:53Z)",
@@ -306,21 +305,21 @@
    "jobs_seen": 15,
    "matches": 0,
    "ok": true,
-   "seconds": 6.6
+   "seconds": 6.3
   },
   "Grafana Labs": {
    "board": "greenhouse:grafanalabs",
    "jobs_seen": 121,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Gusto": {
    "board": "greenhouse:gusto",
-   "jobs_seen": 82,
+   "jobs_seen": 81,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Hasbro": {
    "board": "greenhouse:hasbro",
@@ -331,7 +330,7 @@
   },
   "Headway": {
    "board": "ashby:headway",
-   "jobs_seen": 77,
+   "jobs_seen": 76,
    "matches": 1,
    "ok": true,
    "seconds": 0.2
@@ -355,7 +354,7 @@
    "jobs_seen": 107,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Intuit": {
    "error": "HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1",
@@ -368,14 +367,14 @@
    "jobs_seen": 11,
    "matches": 0,
    "ok": true,
-   "seconds": 6.5
+   "seconds": 3.5
   },
   "LA28": {
    "board": "greenhouse:la28careers",
    "jobs_seen": 48,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Legendary Entertainment": {
    "board": "paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a",
@@ -385,7 +384,7 @@
    "ok": true,
    "sample_matches": [],
    "sample_raw": [],
-   "seconds": 0.3,
+   "seconds": 0.2,
    "trial": true
   },
   "Lionsgate": {
@@ -433,7 +432,7 @@
      "url": "https://jobs.lionsgate.com/LionsgateCanada/job/Toronto-Director%2C-Marketing%2C-Publicity-&-Events-%28Canada%29-ON-M5V-1G1/1456174000/"
     }
    ],
-   "seconds": 11.8,
+   "seconds": 11.5,
    "trial": true
   },
   "Live Nation": {
@@ -455,42 +454,42 @@
    "jobs_seen": 140,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Match Group": {
    "board": "lever:matchgroup",
    "jobs_seen": 74,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   "Mattel": {
    "board": "smartrecruiters:MattelInc",
    "jobs_seen": 163,
    "matches": 0,
    "ok": true,
-   "seconds": 5.3
+   "seconds": 5.2
   },
   "Mesh": {
    "board": "greenhouse:mesh",
    "jobs_seen": 23,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Metropolis": {
    "board": "greenhouse:metropolis",
    "jobs_seen": 84,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Microsoft": {
    "board": "eightfold_pcsx:apply.careers.microsoft.com",
-   "jobs_seen": 204,
+   "jobs_seen": 178,
    "matches": 0,
    "ok": true,
-   "seconds": 569.8
+   "seconds": 697.7
   },
   "Moonvalley (Asteria)": {
    "error": "HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai",
@@ -506,10 +505,10 @@
   },
   "NBCUniversal": {
    "board": "smartrecruiters:NBCUniversal3",
-   "jobs_seen": 281,
+   "jobs_seen": 278,
    "matches": 4,
    "ok": true,
-   "seconds": 5.6
+   "seconds": 5.3
   },
   "Nametag": {
    "board": "greenhouse:nametag",
@@ -523,7 +522,7 @@
    "jobs_seen": 353,
    "matches": 11,
    "ok": true,
-   "seconds": 367.1
+   "seconds": 373.3
   },
   "Niantic": {
    "board": "ashby:niantic-spatial",
@@ -544,18 +543,18 @@
    "jobs_seen": 172,
    "matches": 5,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Okta": {
    "board": "greenhouse:okta",
-   "jobs_seen": 344,
+   "jobs_seen": 342,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   "OpenAI": {
    "board": "ashby:openai",
-   "jobs_seen": 880,
+   "jobs_seen": 881,
    "matches": 14,
    "ok": true,
    "seconds": 0.2
@@ -565,14 +564,14 @@
    "jobs_seen": 92,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Paramount Skydance": {
    "board": "successfactors:careers.paramount.com",
    "jobs_seen": 72,
    "matches": 1,
    "ok": true,
-   "seconds": 14.5
+   "seconds": 13.3
   },
   "Perplexity": {
    "board": "ashby:perplexity",
@@ -583,17 +582,17 @@
   },
   "Pinterest": {
    "board": "greenhouse:pinterest",
-   "jobs_seen": 138,
+   "jobs_seen": 137,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "PlayStation (Sony Interactive)": {
    "board": "greenhouse:sonyinteractiveentertainmentglobal",
    "jobs_seen": 203,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "Promise Studios": {
    "board": "ashby:promise-studios",
@@ -614,28 +613,28 @@
    "jobs_seen": 175,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Riot Games": {
    "board": "greenhouse:riotgames",
    "jobs_seen": 192,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Robinhood": {
    "board": "greenhouse:robinhood",
    "jobs_seen": 179,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Roblox": {
    "board": "greenhouse:roblox",
    "jobs_seen": 259,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Rula": {
    "board": "ashby:rula",
@@ -652,32 +651,32 @@
    "seconds": 0.1
   },
   "Salesforce": {
-   "error": "not due this run (Workday rotation; last tried 2026-12-07T22:26Z)",
-   "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "board": "workday:salesforce/External_Career_Site",
+   "jobs_seen": 286,
+   "matches": 2,
+   "ok": true,
+   "seconds": 213.7
   },
   "Samsara": {
    "board": "greenhouse:samsara",
    "jobs_seen": 307,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "Scopely": {
    "board": "greenhouse:scopely",
    "jobs_seen": 164,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "ServiceNow": {
    "board": "smartrecruiters:ServiceNow",
    "jobs_seen": 0,
    "matches": 0,
    "ok": true,
-   "seconds": 5.0
+   "seconds": 4.9
   },
   "ServiceTitan": {
    "error": "not due this run (Workday rotation; last tried 2026-12-07T19:53Z)",
@@ -691,7 +690,7 @@
    "jobs_seen": 1,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Snap": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T10:27Z)",
@@ -712,7 +711,7 @@
    "jobs_seen": 117,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Sony Pictures": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T13:44Z)",
@@ -726,56 +725,56 @@
    "jobs_seen": 29,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Spotify": {
    "board": "lever:spotify",
    "jobs_seen": 104,
    "matches": 0,
    "ok": true,
-   "seconds": 1.3
+   "seconds": 0.6
   },
   "Stripe": {
    "board": "greenhouse:stripe",
    "jobs_seen": 738,
    "matches": 5,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "StubHub": {
    "board": "greenhouse:stubhubinc",
    "jobs_seen": 56,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   "Toast": {
    "board": "greenhouse:toast",
    "jobs_seen": 274,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "True Anomaly": {
    "board": "greenhouse:trueanomalyinc",
    "jobs_seen": 208,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "Tubi": {
    "board": "greenhouse:tubitv",
    "jobs_seen": 20,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Twilio": {
    "board": "greenhouse:twilio",
-   "jobs_seen": 100,
+   "jobs_seen": 99,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "UTA": {
    "board": "ashby:united-talent-agency",
@@ -789,7 +788,7 @@
    "jobs_seen": 402,
    "matches": 0,
    "ok": true,
-   "seconds": 39.4
+   "seconds": 42.3
   },
   "Udemy (Coursera)": {
    "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true",
@@ -797,11 +796,10 @@
    "seconds": 0.1
   },
   "Universal Music Group": {
-   "error": "not due this run (Workday rotation; last tried 2026-12-08T01:45Z)",
+   "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs",
    "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "retry_next_run": true,
+   "seconds": 21.7
   },
   "Updater": {
    "board": "greenhouse:updater",
@@ -815,7 +813,7 @@
    "jobs_seen": 68,
    "matches": 8,
    "ok": true,
-   "seconds": 10.3
+   "seconds": 9.6
   },
   "VideoAmp": {
    "board": "greenhouse:videoamp",
@@ -857,14 +855,14 @@
    "jobs_seen": 332,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   "Webflow": {
    "board": "ashby:webflow",
    "jobs_seen": 31,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Workiva": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T10:27Z)",
@@ -881,18 +879,18 @@
    "seconds": 0.1
   },
   "Yahoo": {
-   "board": "workday:ouryahoo/careers",
-   "jobs_seen": 65,
-   "matches": 4,
-   "ok": true,
-   "seconds": 90.7
+   "error": "not due this run (Workday rotation; last tried 2026-12-09T01:46Z)",
+   "ok": false,
+   "rotation": true,
+   "seconds": 0.0,
+   "skipped": true
   },
   "Yum! Brands / Taco Bell": {
    "board": "oracle:eczd.fa.us2.oraclecloud.com",
    "jobs_seen": 148,
    "matches": 1,
    "ok": true,
-   "seconds": 22.4
+   "seconds": 23.1
   },
   "Zillow": {
    "error": "not due this run (Workday rotation; last tried 2026-12-08T13:44Z)",
@@ -904,9 +902,9 @@
   "a16z portfolio jobs": {
    "error": "consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__",
    "ok": false,
-   "seconds": 7.0,
+   "seconds": 10.5,
    "trial": true
   }
  },
- "run": "2026-12-09T01:46Z"
+ "run": "2026-12-09T04:56Z"
 }

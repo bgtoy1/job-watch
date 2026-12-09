@@ -1,21 +1,27 @@
-# Job check 2026-12-09T01:46Z
+# Job check 2026-12-09T04:56Z
 
-## New since last run (0)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-
-## Closed since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-07 | Salesforce | [Director of Customer Operations](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Remote/Lead-Qualified-Success-Architect_JR352183) | 5 Locations; California - Remote; Illinois - Chicago; Georgi | $206–298K |
 
-## Companies that failed (2)
+## Closed since last run (1)
 
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-10-09 | ElevenLabs | [Lead Generation Strategy and Operations](https://jobs.ashbyhq.com/ElevenLabs/65f83bd7-70da-4a31-a364-28fd0f361ea9) | United States; United Kingdom; Remote | — |
+
+## Companies that failed (4)
+
+- Fox: HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+
+Workday sites refused (HTTP 429) and tried again next run: Fox, Universal Music Group
 
 ## Trial readers (6; roles not logged until confirmed)
 
@@ -39,6 +45,7 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
 | 2026-12-07 | Perplexity | [Customer Experience Operations Lead](https://jobs.ashbyhq.com/Perplexity/a4375bbf-5c7d-4b3d-ae70-4ff1a3f80fa5) | San Francisco; Austin; New York City; Remote | $210–270K |
 | 2026-12-07 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
+| 2026-12-07 | Salesforce | [Director of Customer Operations](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Remote/Lead-Qualified-Success-Architect_JR352183) | 5 Locations; California - Remote; Illinois - Chicago; Georgi | $206–298K |
 | 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
@@ -125,7 +132,6 @@ Workday sites not due this run (checked in turn, about once a day): Cast & Crew,
 | 2026-10-12 | DoorDash | [Senior Manager, Strategy & Operations - Dasher Financial](https://job-boards.greenhouse.io/doordashusa/jobs/8273925) | Austin, TX; Washington D.C.; Seattle, WA; Los Angeles, CA; C | $170–250K |
 | 2026-10-12 | Engine | [VP, Finance](https://job-boards.greenhouse.io/engine/jobs/8017188003) | Remote - US | $300–375K |
 | 2026-10-10 | Netflix | [Senior Manager, Strategy and Operations (Games)](https://explore.jobs.netflix.net/careers/job/790318883368) | Los Angeles,California,United States of America | — |
-| 2026-10-09 | ElevenLabs | [Lead Generation Strategy and Operations](https://jobs.ashbyhq.com/ElevenLabs/65f83bd7-70da-4a31-a364-28fd0f361ea9) | United States; United Kingdom; Remote | — |
 | 2026-10-08 | DoorDash | [Director, Finance & Strategy - Ads & Promos](https://job-boards.greenhouse.io/doordashusa/jobs/8265499) | San Francisco, CA; Seattle,  WA; Los Angeles, CA; Austin, TX | $194–285K |
 | 2026-10-08 | Instacart | [Director, AI Solutions Strategy & Planning](https://instacart.careers/job/?gh_jid=8265981) | United States - Remote | $248–262K |
 | 2026-10-07 | OpenAI | [Senior Manager, Occupancy Planning & Workplace Strategy](https://jobs.ashbyhq.com/openai/5280c9d2-8090-47d1-a881-1fec37c90e64) | San Francisco; Remote | $203–225K |
