@@ -1,27 +1,30 @@
-# Job check 2026-12-09T14:13Z
+# Job check 2026-12-09T16:59Z
 
-## New since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-09+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (2)
+## Companies that failed (6)
 
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Netflix: time budget used up (stopped reading to keep the run within its time limit)
+- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Warner Music Group: HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
+Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Fox, GoodRx, IMAX, Live Nation, Salesforce, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
 
 ## Trial readers (6; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not due this run (Workday rotation; last tried 2026-12-08T19:45Z)
+- Expedia Group: OK via workday:expedia/search, 94 postings read, 0 match
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - Lionsgate: OK via successfactors:jobs.lionsgate.com, 34 postings read, 0 match

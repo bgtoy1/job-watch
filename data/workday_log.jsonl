@@ -60,3 +60,6 @@
 {"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:31:23Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 108.7, "ip": "20.169.123.58", "jobs_seen": 66}
 {"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:33:13Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 42.9, "ip": "20.169.123.58", "jobs_seen": 27}
 {"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:33:56Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 139.5, "ip": "20.169.123.58", "jobs_seen": 200}
+{"ts": "2026-12-09T16:59Z", "at": "2026-12-09T17:24:28Z", "company": "Warner Music Group", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.109.84.201", "error": "HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs"}
+{"ts": "2026-12-09T16:59Z", "at": "2026-12-09T17:24:45Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 90.6, "ip": "20.109.84.201", "jobs_seen": 94}
+{"ts": "2026-12-09T16:59Z", "at": "2026-12-09T17:26:16Z", "company": "ServiceTitan", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.109.84.201", "error": "HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs"}
