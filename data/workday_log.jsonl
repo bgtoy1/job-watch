@@ -57,3 +57,6 @@
 {"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:26:03Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "ok", "seconds": 132.9, "ip": "57.151.126.82", "jobs_seen": 119}
 {"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:28:17Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 124.2, "ip": "57.151.126.82", "jobs_seen": 132}
 {"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:30:21Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 159.5, "ip": "57.151.126.82", "jobs_seen": 144}
+{"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:31:23Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 108.7, "ip": "20.169.123.58", "jobs_seen": 66}
+{"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:33:13Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 42.9, "ip": "20.169.123.58", "jobs_seen": 27}
+{"ts": "2026-12-09T14:13Z", "at": "2026-12-09T14:33:56Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 139.5, "ip": "20.169.123.58", "jobs_seen": 200}
