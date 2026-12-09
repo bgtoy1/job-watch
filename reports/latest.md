@@ -1,9 +1,10 @@
-# Job check 2026-12-09T08:22Z
+# Job check 2026-12-09T11:07Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-10-21 | Warner Bros. Discovery | [Senior Director, Enterprise Technology Finance Solutions](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/CA-Burbank-Bldg-700-Second-Century-Tower-1/Senior-Director--Enterprise-Technology-Finance-Solutions--SAP-Financial-Solutions-_R000101446) | 2 Locations; CA Burbank Bldg. 700, Second Century, Tower 1;  | $177–329K |
 
 ## Closed since last run (0)
 
@@ -15,7 +16,7 @@
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
 
 ## Trial readers (6; roles not logged until confirmed)
 
@@ -26,7 +27,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 - Lionsgate: OK via successfactors:jobs.lionsgate.com, 34 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (128)
+## All open matches (129)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -77,7 +78,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 | 2026-11-11 | Updater | [VP, Strategic Finance & Business Operations](https://job-boards.greenhouse.io/updater/jobs/8379091) | Remote, US | $260–300K |
 | 2026-11-11 | Disney (Disney Careers site) | [Director, Partnerships Strategic Planning](https://join.disneycareers.com/global/en/job/10164962/director-partnerships-strategic-planning) | Santa Monica, CA, USA | — |
 | 2026-11-10 | DoorDash | [Senior Manager, New Verticals - Fulfillment Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8374039) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
-| 2026-11-10 | Snap | [Manager, Finance](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Manager--Finance_R0047410-1) | Los Angeles, California | $173–259K |
+| 2026-11-10 | Snap | [Manager, Finance](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Manager--Finance_R0047410-1) | Los Angeles, California | — |
 | 2026-11-09 | Stripe | [Product Operations Manager](https://stripe.com/jobs/search?gh_jid=8315943) | US Remote | — |
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
 | 2026-11-08+ | Sony Pictures | [Sr. Manager, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Sr-Manager--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114431-1) | Culver City, California | — |
@@ -106,6 +107,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 | 2026-10-21 | AEG | [Sr. Director, Business Development - AXS](https://job-boards.greenhouse.io/aegworldwide/jobs/8906432002) | Los Angeles, CA | — |
 | 2026-10-21 | AXS | [Sr. Director, Business Development](https://job-boards.greenhouse.io/axs/jobs/8861853002) | Los Angeles, CA | — |
 | 2026-10-21 | Mesh | [Director, Strategic Finance & Operations](https://job-boards.greenhouse.io/mesh/jobs/5460501008) | United States - Remote | $220–250K |
+| 2026-10-21 | Warner Bros. Discovery | [Senior Director, Enterprise Technology Finance Solutions](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/CA-Burbank-Bldg-700-Second-Century-Tower-1/Senior-Director--Enterprise-Technology-Finance-Solutions--SAP-Financial-Solutions-_R000101446) | 2 Locations; CA Burbank Bldg. 700, Second Century, Tower 1;  | $177–329K |
 | 2026-10-20 | OpenAI | [Head of Business Development, LATAM](https://jobs.ashbyhq.com/openai/3a24a9a2-47e1-427c-ac76-81b5c59b638b) | São Paulo; Remote | — |
 | 2026-10-20 | GitLab | [Corporate Development Director](https://job-boards.greenhouse.io/gitlab/jobs/8872259002) | Remote, United States | $168–286K |
 | 2026-10-20 | Metropolis | [Director, Engineering Operations & Strategy](https://job-boards.greenhouse.io/metropolis/jobs/8036057003) | Los Angeles, California, United States | $220–260K |

@@ -54,3 +54,6 @@
 {"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:44:51Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 79.7, "ip": "20.171.198.159", "jobs_seen": 50}
 {"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:46:11Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 154.5, "ip": "20.171.198.159", "jobs_seen": 205}
 {"ts": "2026-12-09T08:22Z", "at": "2026-12-09T08:48:47Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 148.4, "ip": "20.171.198.159", "jobs_seen": 302}
+{"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:26:03Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "ok", "seconds": 132.9, "ip": "57.151.126.82", "jobs_seen": 119}
+{"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:28:17Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 124.2, "ip": "57.151.126.82", "jobs_seen": 132}
+{"ts": "2026-12-09T11:07Z", "at": "2026-12-09T11:30:21Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 159.5, "ip": "57.151.126.82", "jobs_seen": 144}
