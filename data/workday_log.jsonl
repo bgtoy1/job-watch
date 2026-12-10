@@ -68,3 +68,6 @@
 {"ts": "2026-12-10T09:48Z", "at": "2026-12-10T10:08:45Z", "company": "IMAX", "dc": "wd10", "result": "ok", "seconds": 36.9, "ip": "74.249.191.237", "jobs_seen": 13}
 {"ts": "2026-12-10T09:48Z", "at": "2026-12-10T10:09:22Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 91.1, "ip": "74.249.191.237", "jobs_seen": 63}
 {"ts": "2026-12-10T09:48Z", "at": "2026-12-10T10:10:54Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 147.6, "ip": "74.249.191.237", "jobs_seen": 206}
+{"ts": "2026-12-10T18:00Z", "at": "2026-12-10T18:22:34Z", "company": "CAA", "dc": "wd1", "result": "ok", "seconds": 106.5, "ip": "40.74.205.241", "jobs_seen": 97}
+{"ts": "2026-12-10T18:00Z", "at": "2026-12-10T18:24:21Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 202.1, "ip": "40.74.205.241", "jobs_seen": 279}
+{"ts": "2026-12-10T18:00Z", "at": "2026-12-10T18:27:43Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 31.8, "ip": "40.74.205.241", "jobs_seen": 5}
