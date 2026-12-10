@@ -1,26 +1,22 @@
-# Job check 2026-12-09T19:30Z
+# Job check 2026-12-10T09:48Z
 
-## New since last run (2)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
-| 2026-12-08 | Atlassian | [Principal Partner Solutions Business Lead - Strategy Collection (Global)](https://www.atlassian.com/company/careers/details/30804) | Austin - United States -   Austin, Texas 78702 United States | — |
+| 2026-12-10 | OpenAI | [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) | San Francisco; Remote | $200–260K |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (5)
+## Companies that failed (2)
 
-- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
-- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
-- IMAX: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Expedia Group, Fox, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
 
 ## Trial readers (6; roles not logged until confirmed)
 
@@ -31,18 +27,19 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 - Lionsgate: OK via successfactors:jobs.lionsgate.com, 33 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (129)
+## All open matches (130)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-10 | OpenAI | [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) | San Francisco; Remote | $200–260K |
 | 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-08 | Notion | [Central Sales Strategy & Operations Lead](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) | San Francisco, California; New York, New York; Remote | $190–235K |
+| 2026-12-08 | Atlassian | [Principal Partner Solutions Business Lead - Strategy Collection (Global)](https://www.atlassian.com/company/careers/details/30804) | Austin - United States -   Austin, Texas 78702 United States | — |
 | 2026-12-08 | Atlassian | [Lead, Executive Compensation Strategy](https://www.atlassian.com/company/careers/details/31266) | New York - United States -   New York, New York 10003 United | $184–241K |
 | 2026-12-08 | Affirm | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Remote US | $165–225K |
 | 2026-12-08 | GitLab | [Director, Ecosystem Operations](https://job-boards.greenhouse.io/gitlab/jobs/8976546002) | Remote, United States | $168–286K |
 | 2026-12-08 | Tubi | [Director, Creator Operations](https://job-boards.greenhouse.io/tubitv/jobs/8460804) | Los Angeles, CA; New York, NY (Hybrid) | $180–257K |
 | 2026-12-08 | NBCUniversal | [Vice President, Cyber Defense Operations](https://jobs.smartrecruiters.com/NBCUniversal3/744000166025859) | Orlando, Florida, United States; Remote | — |
-| 2026-12-08 | Atlassian | [Principal Partner Solutions Business Lead - Strategy Collection (Global)](https://www.atlassian.com/company/careers/details/30804) | Austin - United States -   Austin, Texas 78702 United States | — |
 | 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
 | 2026-12-07 | Perplexity | [Customer Experience Operations Lead](https://jobs.ashbyhq.com/Perplexity/a4375bbf-5c7d-4b3d-ae70-4ff1a3f80fa5) | San Francisco; Austin; New York City; Remote | $210–270K |
 | 2026-12-07 | Atlassian | [Senior Principal, Engineering Strategy & Execution](https://www.atlassian.com/company/careers/details/28583) | New York - United States -   New York, New York 10003 United | — |
