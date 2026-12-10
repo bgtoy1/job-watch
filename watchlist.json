@@ -1020,8 +1020,8 @@
       "host": "jobs.lionsgate.com",
       "sector": "Media",
       "tier": "large",
-      "trial": true,
-      "note": "Added 2026-12-08. SuccessFactors career site found by the probe (jobs.lionsgate.com, links like /Lionsgate/job/<title>/<id>/); same reader as Paramount. On trial until two good runs."
+      "verified": true,
+      "note": "Added 2026-12-08. SuccessFactors career site found by the probe (jobs.lionsgate.com, links like /Lionsgate/job/<title>/<id>/); same reader as Paramount. Trial ended 2026-12-10 after two good runs (Dec 9 and Dec 10: 33-34 real Santa Monica postings read). First live run logs all current matches as new."
     },
     {
       "name": "Chipotle",
