@@ -1,17 +1,17 @@
-# Job check 2026-12-11T05:59Z
+# Job check 2026-12-11T23:45Z
 
 ## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-10 | Motive | [Senior Director, GTM Strategy & Operations](https://job-boards.greenhouse.io/gomotive/jobs/8981880002) | United States - Remote | $322–403K |
-| 2026-12-09 | Disney (Disney Careers site) | [General Manager, Disney Accelerator](https://join.disneycareers.com/global/en/job/10165278/general-manager-disney-accelerator) | Glendale, CA, USA | — |
+| 2026-12-11 | Stripe | [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) | Chicago, Remote | — |
+| 2026-12-11 | OpenAI | [Compensation Strategy Lead, Total Rewards](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) | San Francisco; Remote | $347–385K |
 
 ## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-16 | Disney (Disney Careers site) | [Director, Production & Planning](https://join.disneycareers.com/global/en/job/10165136/director-production-planning) | Burbank, CA, USA | — |
+| 2026-10-30 | Webflow | [Director, EPD Operations](https://jobs.ashbyhq.com/webflow/ee79ec93-dc5d-4b28-85d0-1f0555eb552b) | United States; Remote | — |
 
 ## Companies that failed (7)
 
@@ -25,8 +25,6 @@
 
 Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Workday sites refused (HTTP 429) and tried again next run: Live Nation, Universal Music Group
-
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
@@ -35,15 +33,17 @@ Workday sites refused (HTTP 429) and tried again next run: Live Nation, Universa
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (129)
+## All open matches (130)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-11 | Stripe | [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) | Chicago, Remote | — |
+| 2026-12-11 | OpenAI | [Compensation Strategy Lead, Total Rewards](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) | San Francisco; Remote | $347–385K |
 | 2026-12-10 | OpenAI | [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) | San Francisco; Remote | $200–260K |
 | 2026-12-10 | Atlassian | [Principal Partner Solutions Business Lead - Strategy Collection (Global)](https://www.atlassian.com/company/careers/details/30804) | Austin - United States -   Austin, Texas 78702 United States | — |
 | 2026-12-10 | Motive | [Senior Director, GTM Strategy & Operations](https://job-boards.greenhouse.io/gomotive/jobs/8981880002) | United States - Remote | $322–403K |
-| 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-09 | Disney (Disney Careers site) | [General Manager, Disney Accelerator](https://join.disneycareers.com/global/en/job/10165278/general-manager-disney-accelerator) | Glendale, CA, USA | — |
+| 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-08 | Notion | [Central Sales Strategy & Operations Lead](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) | San Francisco, California; New York, New York; Remote | $190–235K |
 | 2026-12-08 | Atlassian | [Lead, Executive Compensation Strategy](https://www.atlassian.com/company/careers/details/31266) | New York - United States -   New York, New York 10003 United | $184–241K |
 | 2026-12-08 | Affirm | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Remote US | $165–225K |
@@ -100,7 +100,6 @@ Workday sites refused (HTTP 429) and tried again next run: Live Nation, Universa
 | 2026-11-03 | Ramp | [Senior Manager, Customer Experience Strategy & Operations](https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803) | New York, NY (HQ); San Francisco, CA; Remote (US) | $175–250K |
 | 2026-11-03 | Netflix | [Product Operations Lead: Core Discovery](https://explore.jobs.netflix.net/careers/job/790319295260) | Remote, United States | — |
 | 2026-11-01 | ElevenLabs | [Finance Systems Lead](https://jobs.ashbyhq.com/ElevenLabs/a435a526-e2b3-4fcf-a732-0e70864178bb) | United Kingdom; Belgium; Poland; France; Remote | — |
-| 2026-10-30 | Webflow | [Director, EPD Operations](https://jobs.ashbyhq.com/webflow/ee79ec93-dc5d-4b28-85d0-1f0555eb552b) | United States; Remote | — |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Insights & Analytics](https://stripe.com/jobs/search?gh_jid=8234710) | Remote US | — |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Product Strategy](https://stripe.com/jobs/search?gh_jid=8248415) | US-Remote | — |
 | 2026-10-29 | OpenAI | [Trusted Access Lead, Critical Harm Operations](https://jobs.ashbyhq.com/openai/500c16b5-26ca-46be-9280-abbfff3b5c2b) | San Francisco; Remote | $252–335K |
