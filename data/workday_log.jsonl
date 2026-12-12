@@ -75,3 +75,6 @@
 {"ts": "2026-12-11T05:59Z", "at": "2026-12-11T06:24:46Z", "company": "Live Nation", "dc": "wd503", "result": "refused", "seconds": 70.9, "ip": "40.124.164.193", "error": "HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs"}
 {"ts": "2026-12-11T23:45Z", "at": "2026-12-12T00:10:03Z", "company": "Universal Music Group", "dc": "wd5", "result": "refused", "seconds": 16.2, "ip": "172.175.244.17", "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs"}
 {"ts": "2026-12-11T23:45Z", "at": "2026-12-12T00:10:20Z", "company": "Live Nation", "dc": "wd503", "result": "refused", "seconds": 37.4, "ip": "172.175.244.17", "error": "HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs"}
+{"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:21:04Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 181.9, "ip": "20.64.156.246", "jobs_seen": 206}
+{"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:24:06Z", "company": "Workiva", "dc": "wd503", "result": "ok", "seconds": 104.6, "ip": "20.64.156.246", "jobs_seen": 79}
+{"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:25:52Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 103.8, "ip": "20.64.156.246", "jobs_seen": 134}
