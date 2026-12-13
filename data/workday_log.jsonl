@@ -78,3 +78,5 @@
 {"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:21:04Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 181.9, "ip": "20.64.156.246", "jobs_seen": 206}
 {"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:24:06Z", "company": "Workiva", "dc": "wd503", "result": "ok", "seconds": 104.6, "ip": "20.64.156.246", "jobs_seen": 79}
 {"ts": "2026-12-12T14:55Z", "at": "2026-12-12T15:25:52Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 103.8, "ip": "20.64.156.246", "jobs_seen": 134}
+{"ts": "2026-12-13T06:00Z", "at": "2026-12-13T06:22:25Z", "company": "Snap", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.15.101.129", "error": "HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"}
+{"ts": "2026-12-13T06:00Z", "at": "2026-12-13T06:22:42Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.15.101.129", "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"}
