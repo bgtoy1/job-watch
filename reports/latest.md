@@ -1,15 +1,14 @@
-# Job check 2026-12-13T06:00Z
+# Job check 2026-12-13T21:58Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (1)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-01 | Upfront Ventures portfolio jobs | [Senior Director of Business Development, Commercial Markets (Apex)](https://jobs.ashbyhq.com/apex-technology-inc/56803750-ea41-420c-825b-bd34a015fa3d) | Remote; Los Angeles, CA, USA; Washington, DC, USA; Seattle,  | $200–600K |
 
 ## Companies that failed (5)
 
@@ -20,8 +19,6 @@
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
 Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
-
-Workday sites refused (HTTP 429) and tried again next run: Snap, Sony Corporation of America
 
 ## Trial readers (5; roles not logged until confirmed)
 
