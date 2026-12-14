@@ -1,24 +1,29 @@
-# Job check 2026-12-13T21:58Z
+# Job check 2026-12-14T14:33Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (0)
+## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 
-## Companies that failed (5)
+## Companies that failed (7)
 
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
-- Sony Corporation of America: HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs
-- Sony Pictures: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
+- Netflix: time budget used up (stopped reading to keep the run within its time limit)
+- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
+- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
+
+Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / Endeavor
 
 ## Trial readers (5; roles not logged until confirmed)
 
@@ -28,7 +33,7 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (127)
+## All open matches (126)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -61,7 +66,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 | 2026-11-30 | OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5) | San Francisco; New York City; Remote | $333–445K |
 | 2026-11-30 | Netflix | [Senior Manager, Post Services  - UCAN Operations](https://explore.jobs.netflix.net/careers/job/790319717521) | Los Angeles,California,United States of America | — |
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
-| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
