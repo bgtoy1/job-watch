@@ -36,8 +36,11 @@
     "planning"
   ],
   "close_after_misses": 2,
-  "run_budget_minutes": 32,
+  "run_budget_minutes": 38,
   "company_budget_seconds": 300,
+  "workday_minutes": 12,
+  "full_read_hours": 20,
+  "min_gap_minutes": 80,
   "companies": [
     {
       "name": "Crunchyroll",
@@ -740,8 +743,10 @@
       "ats": "netflix",
       "sector": "Media",
       "verified": true,
-      "budget_seconds": 480,
-      "tier": "large"
+      "budget_seconds": 600,
+      "tier": "large",
+      "quick_read": true,
+      "note": "2026-12-15: quick_read (newest 2 pages per term most runs; a full read, which can close roles, about every 20 hours) after full reads ran past the 480 s budget on 5 of 9 runs Dec 10-15; budget 600 s for the full read."
     },
     {
       "name": "NBCUniversal",
@@ -774,7 +779,7 @@
       "host": "apply.careers.microsoft.com",
       "domain": "microsoft.com",
       "sector": "Tech / games",
-      "note": "Reader confirmed 2026-11-24 after good runs Nov 19-24 (165+ real postings; one HTTP 429 on Nov 21). Earlier: rate-limited (HTTP 429) on Nov 16-18 while paging to start=140+; 2026-11-18 fix: 3 terms, first 100 results each (newest first), and a late 429 keeps what was read.",
+      "note": "Reader confirmed 2026-11-24 after good runs Nov 19-24 (165+ real postings; one HTTP 429 on Nov 21). Earlier: rate-limited (HTTP 429) on Nov 16-18 while paging to start=140+; 2026-11-18 fix: 3 terms, first 100 results each (newest first), and a late 429 keeps what was read. 2026-12-15: quick_read (newest 2 pages per term most runs; full read about every 20 hours) after full reads ran past the 720 s budget on 5 of 9 runs Dec 10-15.",
       "terms": [
         "strategy",
         "finance",
@@ -782,7 +787,8 @@
       ],
       "max_start": 100,
       "budget_seconds": 720,
-      "tier": "large"
+      "tier": "large",
+      "quick_read": true
     },
     {
       "name": "Apple",

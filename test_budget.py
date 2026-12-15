@@ -32,6 +32,7 @@ def fake_urlopen(req, timeout=None):
 
 fj.urllib.request.urlopen = fake_urlopen
 fj.SLOW_SITE_PAUSE = 0
+fj.SLOW_SITE_PAUSE_FAST = 0
 tmp = tempfile.mkdtemp()
 fj.DATA, fj.REPORTS = os.path.join(tmp, "data"), os.path.join(tmp, "reports")
 wl = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "watchlist.json")))
@@ -103,7 +104,9 @@ new, closed, status = run(companies=wds + [{"name": "Netflix", "ats": "netflix",
                                            {"name": "GH Co", "ats": "greenhouse", "id": "x"}])
 fj.time.sleep = real_sleep
 assert status["GH Co"]["ok"] and status["Netflix"]["ok"], status
-assert [n for n in status][:2] == ["GH Co", "Netflix"], list(status)  # Workday last
+# Order since 2026-12-15: quick boards, then Workday, then the slow sites (Netflix), so the slow sites can't
+# use up the Workday time.
+assert list(status)[0] == "GH Co" and list(status)[-1] == "Netflix", list(status)
 assert "HTTP 429" in status["WD0"]["error"] and "HTTP 429" in status["WD1"]["error"], status
 assert status["WD2"].get("skipped") and status["WD3"].get("skipped"), status
 assert max(slept) <= fj.WORKDAY_MAX_WAIT + 6, slept  # no 90-second Retry-After waits
@@ -137,7 +140,7 @@ for _ in range(3):
     resting = [n for n, st in status.items() if st.get("rotation")]
     assert len(resting) == 3 and all(status[n].get("skipped") for n in resting), status
     report = open(os.path.join(fj.REPORTS, "latest.md")).read()
-    assert "not due this run" in report and "- " + resting[0] + ":" not in report.split("## Companies that failed")[1].split("##")[0], report
+    assert "waiting their turn" in report and "- " + resting[0] + ":" not in report.split("## Companies that failed")[1].split("##")[0], report
 assert read_by_run[0] == ["R0", "R1"] and read_by_run[1] == ["R2", "R3"] and "R4" in read_by_run[2], read_by_run
 assert seen_headers and all("Mozilla/5.0 (Windows" in h.get("user-agent", "") and h.get("origin", "").startswith("https://r") for h in seen_headers), seen_headers[:2]
 open_now = json.load(open(os.path.join(fj.DATA, "open.json")))
@@ -145,16 +148,18 @@ assert {j["company"] for j in open_now} >= {"R0", "R1", "R2", "R3", "R4"}, open_
 fj.time.sleep = real_sleep
 fj.urllib.request.urlopen = real_urlopen
 
-# Run 9 (Workday retries and attempt log, 2026-12-05; one quick retry since 2026-12-07): a site refused with
-# HTTP 429 is tried again on the next run once (WORKDAY_QUICK_RETRIES = 1), then goes to the back of the rotation. Every Workday
-# attempt is logged with its time, data center, result and the runner's IP.
+# Run 9 (Workday refusals and attempt log; rule changed 2026-12-15): Workday accepts or refuses a whole run
+# by machine. When every Workday site tried is refused, the run stops after WORKDAY_429_LIMIT refusals and the
+# refused sites keep their place (first in line next run, not listed as failures). When another site reads fine
+# in the same run, the refused site is blocked on its own and goes to the back. Every attempt is logged.
 tmp9 = tempfile.mkdtemp()
 fj.DATA, fj.REPORTS = os.path.join(tmp9, "data"), os.path.join(tmp9, "reports")
+machine = {"refused": False}
 def wd_mixed(req, timeout=None):
     url = req.full_url
     if url == fj.IP_URL:
         return FakeResp(b"203.0.113.7")
-    if "blocked.wd5.myworkdayjobs.com" in url:
+    if "myworkdayjobs.com" in url and (machine["refused"] or "blocked.wd5" in url):
         raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
     return wd_ok(req, timeout)
 fj.urllib.request.urlopen = wd_mixed
@@ -162,36 +167,34 @@ fj.time.sleep = lambda s: None
 real_now = fj.NOW
 wds = [{"name": "Blocked", "ats": "workday", "host": "blocked.wd5.myworkdayjobs.com", "tenant": "t", "site": "s"}] + \
       [{"name": f"S{i}", "ats": "workday", "host": f"s{i}.wd1.myworkdayjobs.com", "tenant": "t", "site": "s"} for i in range(3)]
-tried = []
-for k in range(5):
-    fj.NOW = real_now + fj.dt.timedelta(hours=3 * k)
-    new, closed, status = run(companies=wds + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}], workday_per_run=2)
-    tried.append(sorted(n for n, st in status.items() if n in ("Blocked", "S0", "S1", "S2") and not st.get("skipped")))
-    report = open(os.path.join(fj.REPORTS, "latest.md")).read()
-    if k < fj.WORKDAY_QUICK_RETRIES:
-        assert status["Blocked"].get("retry_next_run"), status["Blocked"]
-        assert "refused (HTTP 429) and tried again next run: Blocked" in report, report
-    elif "Blocked" in tried[-1]:
-        assert not status["Blocked"].get("retry_next_run"), (k, status["Blocked"])  # no retry once the streak passes 1
-    assert not closed, closed
+comps9 = wds + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}]
+# 9a: the machine is refused: Blocked and S0 are refused, the rest wait; both refused sites keep their place.
+machine["refused"] = True
 fj.NOW = real_now
-# Runs 1-2: Blocked is tried both times (refused once, kept at the front); after the 2nd refusal it goes to the
-# back, so run 3 reads two other sites; later it is simply its turn again in the normal rotation, and a refusal
-# then sends it straight back (streak above 1, no quick retry).
-assert fj.WORKDAY_QUICK_RETRIES == 1
-assert all("Blocked" in t for t in tried[:2]), tried
-assert "Blocked" not in tried[2] and len(tried[2]) == 2, tried
-assert "Blocked" in tried[3] and "Blocked" not in tried[4], tried  # its next turn: refused, straight back
-assert {"S0", "S1", "S2"} <= set(sum(tried, [])), tried
+new, closed, status = run(companies=comps9)
+assert "HTTP 429" in status["Blocked"]["error"] and "HTTP 429" in status["S0"]["error"], status
+assert status["Blocked"].get("retry_next_run") and status["S0"].get("retry_next_run"), status
+assert status["S1"].get("rotation") and status["S2"].get("rotation"), status
+report = open(os.path.join(fj.REPORTS, "latest.md")).read()
+failed_part = report.split("## Companies that failed")[1].split("##")[0]
+assert "- Blocked:" not in failed_part and "- S0:" not in failed_part, report  # machine problem, not a failure
+assert "first in line next run: Blocked, S0" in report, report
+rot = json.load(open(os.path.join(fj.DATA, fj.ROTATION_FILE)))
+assert "Blocked" not in rot and "S0" not in rot, rot  # never read: still first in line
+assert not closed
+# 9b: a good machine: Blocked (refused on its own) goes to the back; S0, S1, S2 all read in the same run.
+machine["refused"] = False
+fj.NOW = real_now + fj.dt.timedelta(hours=2)
+new, closed, status = run(companies=comps9)
+assert all(status[n]["ok"] for n in ("S0", "S1", "S2")), status
+assert "HTTP 429" in status["Blocked"]["error"] and not status["Blocked"].get("retry_next_run"), status["Blocked"]
+rot = json.load(open(os.path.join(fj.DATA, fj.ROTATION_FILE)))
+assert rot["Blocked"] == fj.NOW.strftime("%Y-%m-%dT%H:%MZ"), rot  # back of the queue
+assert rot["Blocked"] == rot["S0"], rot  # queued with the sites read this run, not kept in front
 log = [json.loads(l) for l in open(os.path.join(fj.DATA, fj.WORKDAY_LOG))]
-assert len(log) == sum(len(t) for t in tried), (len(log), tried)
-b = [e for e in log if e["company"] == "Blocked"]
-assert [e["result"] for e in b] == ["refused"] * len(b) and len(b) == 3 and b[0]["dc"] == "wd5" and "HTTP 429" in b[0]["error"], b
-ok = [e for e in log if e["result"] == "ok"]
-assert ok and all(e["ip"] == "203.0.113.7" and e["dc"] == "wd1" and e["jobs_seen"] == 1 and e["at"].endswith("Z") for e in ok), ok
-assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["Blocked"] == 3
-# A success clears the streak, so a later refusal gets quick retries again.
-assert fj.refused_streaks(os.path.join(fj.DATA, fj.WORKDAY_LOG))["S0"] == 0
+assert [e["result"] for e in log] == ["refused", "refused", "refused", "ok", "ok", "ok"], log
+assert all(e["ip"] == "203.0.113.7" for e in log) and log[0]["dc"] == "wd5" and log[3]["jobs_seen"] == 1, log
+fj.NOW = real_now
 fj.time.sleep = real_sleep
 fj.urllib.request.urlopen = real_urlopen
 # Run 10 (low-priority Workday sites, 2026-12-08): "priority": "low" queues a site as if tried 24 hours later,

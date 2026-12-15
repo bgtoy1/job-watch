@@ -66,7 +66,7 @@ WORKDAY_MAX_WAIT = 5  # seconds
 # WORKDAY_PER_RUN sites that were tried longest ago (watchlist.json "workday_per_run" overrides), waits
 # WORKDAY_PAUSE seconds between requests and sends browser-like headers. Each site is still checked about
 # once a day. Sites not due this run are reported as such, keep their open roles and never close any.
-WORKDAY_PER_RUN = 3
+WORKDAY_PER_RUN = None  # was 3 until 2026-12-15; None = no cap (see WORKDAY_MINUTES)
 WORKDAY_PAUSE = 5.0  # seconds between Workday requests
 ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY-MM-DDTHH:MMZ"}
 
@@ -81,7 +81,17 @@ ROTATION_FILE = "workday_rotation.json"  # in DATA: {company: last attempt "YYYY
 # same wd5 data center read fine), so extra retries only took slots from sites that work: Zillow, GoodRx and
 # ServiceTitan went more than a day unchecked. The streak keeps counting across turns, so a site refused on its
 # quick retry, or on any later turn while its streak lasts, goes straight to the back with no retry.
-WORKDAY_QUICK_RETRIES = 1
+WORKDAY_QUICK_RETRIES = 1  # superseded 2026-12-15 (see "read while Workday accepts the run" below); kept for reference
+# Read while Workday accepts the run (2026-12-15). The attempt log (34 runs, Dec 6-15) shows Workday accepts or
+# refuses a whole run at a time, by the GitHub machine the run lands on: 16 runs read every site they tried, 13
+# were refused on every site and only 5 were mixed. Adobe and Yahoo, thought blocked per site on Dec 7, read fine
+# on Dec 9 and Dec 10. So the cap of 3 sites a run only wasted the good runs. Now a run reads Workday sites,
+# oldest first, until its Workday time (WORKDAY_MINUTES; watchlist.json "workday_minutes") is used; a refused run
+# stops after WORKDAY_429_LIMIT refusals and the refused sites keep their place for the next run. A site refused
+# in a run where another Workday site read fine is blocked on its own, so it goes to the back of the queue and
+# can't hold up the rest. Workday now runs before Netflix and Microsoft, which used to take most of the run first.
+# "workday_per_run" in watchlist.json still caps the number of sites a run tries (tests; off by default).
+WORKDAY_MINUTES = 12
 # Low-priority Workday sites (2026-12-08): smaller companies ("priority": "low" in watchlist.json) queue as if
 # tried LOW_PRIORITY_DELAY_HOURS later than they were, so the larger companies get the scarce Workday slots
 # first. With about 24 slots a day, larger sites are read about daily and low-priority ones about every 2 days.
@@ -137,6 +147,23 @@ def _fast_fail(url):
     return "myworkdayjobs.com" in (url or "")
 
 
+# Quick reads (2026-12-15). Netflix and Microsoft page through every search term 10 postings at a time, spaced
+# out for their rate limits, so a full read takes 4-12 minutes and ran past its time budget on 5 of the 9 runs
+# Dec 10-15 (and a cut-short read can't close roles). Companies marked "quick_read": true in watchlist.json now
+# usually read only the newest QUICK_PAGES pages per term (results are sorted newest first): enough to catch new
+# roles, and a quick read never closes roles. A full read, which can close roles, runs when the last complete one
+# is more than FULL_READ_HOURS old (watchlist.json "full_read_hours"; history in data/full_reads.json); a full
+# read that is cut short is simply due again next run. Running a company by hand always does a full read.
+QUICK_PAGES = 2
+FULL_READ_HOURS = 20
+FULL_READS_FILE = "full_reads.json"  # in DATA: {company: {"at": run time, "jobs_seen": postings read}}
+QUICK_RESERVE_SECONDS = 150  # time set aside for one quick read when the run plans its Workday time
+
+# Rate-limit-aware spacing (2026-12-15): requests to Netflix and Microsoft start SLOW_SITE_PAUSE_FAST apart and
+# slow to SLOW_SITE_PAUSE once the site answers HTTP 429, for the rest of that company's read.
+_RATE = {"limited": False}
+
+
 class BudgetExceeded(RuntimeError):
     pass
 
@@ -190,6 +217,8 @@ def http(url, body=None, timeout=30, retries=2, headers=None):
             last = f"HTTP {e.code}"
             if e.code in (400, 401, 403, 404, 410, 422):
                 break
+            if e.code == 429:
+                _RATE["limited"] = True
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)  # keep going: rate limits clear after a pause
                 _sleep(min(_retry_wait(e, attempt), WORKDAY_MAX_WAIT) if fast else _retry_wait(e, attempt))
@@ -235,6 +264,8 @@ def http_raw(url, body=None, headers=None, timeout=30, retries=1, form=False):
             last = f"HTTP {e.code}"
             if e.code in (400, 401, 403, 404, 405, 410, 422):
                 break
+            if e.code == 429:
+                _RATE["limited"] = True
             if e.code in (429, 503) and attempt < limit:
                 retries = max(retries, attempt + 1)
                 _sleep(min(_retry_wait(e, attempt), WORKDAY_MAX_WAIT) if fast else _retry_wait(e, attempt))
@@ -253,7 +284,17 @@ def pause(seconds=0.6):
     _sleep(seconds)
 
 
-SLOW_SITE_PAUSE = 3.0  # seconds between requests to sites that rate-limit (Netflix, Microsoft)
+SLOW_SITE_PAUSE = 3.0  # seconds between requests to sites that rate-limit (Netflix, Microsoft), once they do
+SLOW_SITE_PAUSE_FAST = 1.0  # until the site has answered HTTP 429 in this read (2026-12-15)
+
+
+def slow_pause():
+    pause(SLOW_SITE_PAUSE if _RATE["limited"] else SLOW_SITE_PAUSE_FAST)
+
+
+def read_pages(c):
+    """Pages to read per search term: QUICK_PAGES on a quick read, else no limit (the reader's own cap)."""
+    return QUICK_PAGES if c.get("_quick") else 10 ** 6
 
 
 # ---------------------------------------------------------------- helpers
@@ -517,8 +558,9 @@ def fetch_netflix(c, terms):
     out, seen = [], set()
     base = "https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&sort_by=new"
     for term in terms:
-        start = 0
-        while start < 200:
+        start, pages = 0, 0
+        while start < 200 and pages < read_pages(c):
+            pages += 1
             d = http(f"{base}&query={urllib.parse.quote(term)}&start={start}&num=50")
             pos = d.get("positions") or []
             for p in pos:
@@ -529,7 +571,7 @@ def fetch_netflix(c, terms):
                 url = p.get("canonicalPositionUrl") or f"https://explore.jobs.netflix.net/careers/job/{p['id']}"
                 out.append(job(c, "netflix", p["id"], p.get("name"), loc, url,
                                iso_from_s(p.get("t_create"))))
-            pause(SLOW_SITE_PAUSE)
+            slow_pause()
             if not pos or start + len(pos) >= int(d.get("count") or 0):
                 break
             start += len(pos)
@@ -1266,8 +1308,9 @@ def fetch_eightfold_pcsx(c, terms):
     # tripped Microsoft's rate limit (HTTP 429) on Nov 16-18. A 429 after some pages keeps what was read.
     max_start = int(c.get("max_start", 100))
     for term in c.get("terms") or terms:
-        start = 0
-        while start < max_start:
+        start, pages = 0, 0
+        while start < max_start and pages < read_pages(c):
+            pages += 1
             try:
                 d = json.loads(http_text(f"https://{host}/api/pcsx/search?domain={c['domain']}&query={urllib.parse.quote(term)}"
                                          f"&location={loc}&start={start}&sort_by=timestamp",
@@ -1290,7 +1333,7 @@ def fetch_eightfold_pcsx(c, terms):
                 out.append(job(c, "eightfold", p.get("id"), p.get("name"), locs,
                                url if url.startswith("http") else f"https://{host}{url}",
                                iso_from_s(p.get("postedTs") or p.get("creationTs"))))
-            pause(SLOW_SITE_PAUSE)
+            slow_pause()
             if not pos or start + len(pos) >= int(data.get("count") or 0):
                 break
             start += len(pos)
@@ -1752,27 +1795,56 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     run_started = time.time()
     run_deadline = run_started + 60 * float(wl.get("run_budget_minutes", DEFAULT_RUN_BUDGET_MIN))
     company_budget = float(wl.get("company_budget_seconds", DEFAULT_COMPANY_BUDGET))
-    # Companies that were slow last run (Microsoft, Netflix) go last, so a slow site can only
-    # crowd out other slow sites, never the quick boards.
-    # Order: quick boards first, then slow sites (Microsoft, Netflix, or slow last run), Workday last.
-    # Low-priority companies ("priority": "low": smaller companies, 2026-12-08) run after the others, so a run
-    # that runs short of time skips them first.
-    companies = sorted(wl["companies"], key=lambda c: (
-        c.get("ats") == "workday",
-        c.get("priority") == "low",
-        bool(c.get("budget_seconds")) or (prev_status.get(c["name"], {}).get("seconds") or 0) > 120))
-    workday_429 = 0
-    # Workday rotation: only the WORKDAY_PER_RUN Workday sites tried longest ago are read this run.
+    # Order (2026-12-15): quick boards first, then Workday (oldest first), then the slow sites (Microsoft,
+    # Netflix, anything with its own budget or slow last run), so the slow sites can't eat the Workday time.
+    # Low-priority companies ("priority": "low": smaller companies, 2026-12-08) run after the others in their group.
     rotation = load(os.path.join(DATA, ROTATION_FILE), {})
-    per_run = int(wl.get("workday_per_run", WORKDAY_PER_RUN))
-    wd_all = [c for c in companies if c.get("ats") == "workday" and (not only or c["name"] in only)]
-    wd_due = {c["name"] for c in sorted(wd_all, key=lambda c: rotation_key(c, rotation))[:per_run]} if not only \
-        else {c["name"] for c in wd_all}
-    companies = [c for c in companies if c.get("ats") != "workday"] + \
-        sorted((c for c in companies if c.get("ats") == "workday"), key=lambda c: rotation_key(c, rotation))
+
+    def slow(c):
+        return bool(c.get("budget_seconds")) or bool(c.get("quick_read")) or \
+            (prev_status.get(c["name"], {}).get("seconds") or 0) > 120
+
+    def group(c):
+        return 1 if c.get("ats") == "workday" else (2 if slow(c) else 0)
+
+    companies = sorted(wl["companies"], key=lambda c: (group(c), c.get("priority") == "low"))
+    companies = [c for c in companies if group(c) == 0] + \
+        sorted((c for c in companies if group(c) == 1), key=lambda c: rotation_key(c, rotation)) + \
+        [c for c in companies if group(c) == 2]
+
+    # Quick or full read for "quick_read" companies (Netflix, Microsoft).
+    full_reads = load(os.path.join(DATA, FULL_READS_FILE), {})
+    full_hours = float(wl.get("full_read_hours", FULL_READ_HOURS))
+
+    def full_due(c):
+        if only:
+            return True  # run by hand: always read everything
+        last = (full_reads.get(c["name"]) or {}).get("at", "")
+        try:
+            age = (NOW - dt.datetime.strptime(last, "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)).total_seconds()
+        except ValueError:
+            return True
+        return age >= full_hours * 3600
+
+    quick = {c["name"] for c in companies if c.get("quick_read") and not full_due(c)}
+    # Time kept back for the slow sites after Workday: their budget for a full read, less for a quick one.
+    reserve = sum(min(float(c.get("budget_seconds", company_budget)), QUICK_RESERVE_SECONDS) if c["name"] in quick
+                  else float(c.get("budget_seconds", company_budget))
+                  for c in companies if group(c) == 2 and (not only or c["name"] in only))
+    workday_429, wd_read, wd_tried, wd_deadline = 0, 0, 0, None
+    per_run = wl.get("workday_per_run", WORKDAY_PER_RUN)
+    wd_minutes = float(wl.get("workday_minutes", WORKDAY_MINUTES))
+    wd_any = any(c.get("ats") == "workday" and (not only or c["name"] in only) for c in companies)
     wd_log_path = os.path.join(DATA, WORKDAY_LOG)
-    wd_streaks = refused_streaks(wd_log_path)
-    wd_log, wd_ip = [], (runner_ip() if wd_due else "")
+    wd_refused = {}  # company -> its rotation time before this run, for refused sites
+    wd_log, wd_ip = [], (runner_ip() if wd_any else "")
+
+    def waiting(c, why):
+        status[c["name"]] = {"ok": False, "skipped": True, "rotation": True, "seconds": 0.0,
+                             "error": f"not read this run ({why}; last tried "
+                                      + (rotation.get(c["name"]) or "never") + "; read in turn)"}
+        if c.get("trial"):
+            status[c["name"]]["trial"] = True
 
     for c in companies:
         if only and c["name"] not in only:
@@ -1785,26 +1857,25 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 status[c["name"]]["trial"] = True
             print(f"{c['name']}: skipped (run time budget used up)", flush=True)
             continue
-        if c.get("ats") == "workday" and c["name"] not in wd_due:
-            status[c["name"]] = {"ok": False, "skipped": True, "rotation": True, "seconds": 0.0,
-                                 "error": "not due this run (Workday rotation; last tried "
-                                          + (rotation.get(c["name"]) or "never") + ")"}
-            if c.get("trial"):
-                status[c["name"]]["trial"] = True
-            continue
-        if c.get("ats") == "workday" and workday_429 >= WORKDAY_429_LIMIT:
-            status[c["name"]] = {"ok": False, "skipped": True, "seconds": 0.0,
-                                 "error": f"skipped: Workday is rate-limiting this run (HTTP 429 on {workday_429} Workday sites)"}
-            if c.get("trial"):
-                status[c["name"]]["trial"] = True
-            print(f"{c['name']}: skipped (Workday rate-limiting this run)", flush=True)
-            continue
-        wd_prev = rotation.get(c["name"])  # restored if Workday refuses this site (retry next run)
         if c.get("ats") == "workday":
+            if wd_deadline is None:
+                # Workday gets WORKDAY_MINUTES from its first site, less whatever the slow sites still need.
+                wd_deadline = min(started + 60 * wd_minutes, run_deadline - reserve)
+            if workday_429 >= WORKDAY_429_LIMIT:
+                waiting(c, f"Workday refused this run's machine: HTTP 429 on {workday_429} sites")
+                continue
+            if not only and (started >= wd_deadline or (per_run is not None and wd_tried >= int(per_run))):
+                waiting(c, "Workday time for this run used")
+                continue
+            wd_tried += 1
+            wd_prev = rotation.get(c["name"])
             rotation[c["name"]] = NOW.strftime("%Y-%m-%dT%H:%MZ")
         _BUDGET["deadline"] = min(started + float(c.get("budget_seconds", company_budget)), run_deadline)
         _BUDGET["hit"] = False
-        tries = [c] + [dict(c, **alt) for alt in c.get("try", [])]
+        _RATE["limited"] = False
+        is_quick = c["name"] in quick
+        tries = [dict(c, _quick=True) if is_quick else c] + \
+            [dict(c, _quick=True, **alt) if is_quick else dict(c, **alt) for alt in c.get("try", [])]
         jobs, used, errors = None, None, []
         for t in tries:
             fetch = FETCHERS.get(t["ats"])
@@ -1872,8 +1943,21 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         _BUDGET["deadline"] = None
         status[c["name"]]["seconds"] = round(time.time() - started, 1)
         st = status[c["name"]]
+        if c.get("quick_read"):
+            st["read"] = "quick" if is_quick else "full"
+            if _RATE["limited"]:
+                st["rate_limited"] = True
+            if not is_quick and st["ok"] and not st.get("budget_hit") and not st.get("trial"):
+                last_full = full_reads.get(c["name"])
+                before = {"ok": True, "jobs_seen": last_full.get("jobs_seen")} if last_full else prev_status.get(c["name"])
+                if not partial_read(st, before):
+                    full_reads[c["name"]] = {"at": NOW.strftime("%Y-%m-%dT%H:%MZ"), "jobs_seen": st.get("jobs_seen")}
+                else:
+                    st["partial"] = True
         if c.get("ats") == "workday" and not st["ok"] and "HTTP 429" in st.get("error", ""):
             workday_429 += 1
+        if c.get("ats") == "workday" and st["ok"]:
+            wd_read += 1
         if c.get("ats") == "workday":
             refused = not st["ok"] and "HTTP 429" in st.get("error", "")
             result = "ok" if st["ok"] else ("refused" if refused else "failed")
@@ -1892,18 +1976,22 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                 entry["manual"] = True  # run by hand for named companies, not the scheduled rotation
             wd_log.append(entry)
             if refused and not only:
-                wd_streaks[c["name"]] = wd_streaks.get(c["name"], 0) + 1
-                if wd_streaks[c["name"]] <= WORKDAY_QUICK_RETRIES:
-                    # Keep the old place in the rotation so the next run tries this site again.
-                    if wd_prev:
-                        rotation[c["name"]] = wd_prev
-                    else:
-                        rotation.pop(c["name"], None)
-                    st["retry_next_run"] = True
+                wd_refused[c["name"]] = wd_prev
         print(f"{c['name']}: {'ok' if st['ok'] else 'FAILED'} in {st['seconds']}s"
               + (f", {st.get('jobs_seen')} postings, {st.get('matches')} matches" if st["ok"] else f" ({st['error'][:120]})")
               + (" [time budget hit]" if st.get("budget_hit") else ""), flush=True)
         time.sleep(0.6)
+
+    # Refused Workday sites: if no Workday site read this run, the machine was refused, so they keep their
+    # place and go first next run. If another site read fine, the refused site is blocked on its own and
+    # goes to the back (its rotation time stays "now"), so it can't hold up the rest.
+    if wd_read == 0:
+        for name, prev_time in wd_refused.items():
+            if prev_time:
+                rotation[name] = prev_time
+            else:
+                rotation.pop(name, None)
+            status[name]["retry_next_run"] = True
 
     ts = NOW.strftime("%Y-%m-%dT%H:%MZ")
     new, closed, events = [], [], []
@@ -1924,8 +2012,10 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     # readers (Paramount's RSS feed, Netflix, Apple…) sometimes return a partial list, which used to
     # close roles that were still open (a Paramount posting, 2026-11-17).
     close_after = int(wl.get("close_after_misses", CLOSE_AFTER_MISSES))
+    # Quick reads (newest pages only) never close roles; neither does a full read that looks partial.
     ok_companies = {n for n, st in status.items() if st.get("ok") and not st.get("trial")
-                    and not st.get("budget_hit") and not partial_read(st, prev_status.get(n))}
+                    and not st.get("budget_hit") and st.get("read") != "quick" and not st.get("partial")
+                    and (st.get("read") == "full" or not partial_read(st, prev_status.get(n)))}
     watched = {c["name"] for c in wl["companies"]}
     for key, prev in state.items():
         if prev.get("status") != "open" or key in matches:
@@ -1954,6 +2044,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     save(os.path.join(DATA, "company_status.json"), {"run": ts, "companies": status})
     if not only:
         save(os.path.join(DATA, ROTATION_FILE), rotation)
+    if full_reads:
+        save(os.path.join(DATA, FULL_READS_FILE), full_reads)
     if wd_log:
         os.makedirs(DATA, exist_ok=True)
         with open(wd_log_path, "a") as f:
@@ -1986,15 +2078,33 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
         lines += ["First run: every match is listed as new and no alert was sent.", ""]
     lines += [f"## New since last run ({len(new)})", "", head] + [row(j) for j in sorted(new, key=lambda j: j.get('posted') or '', reverse=True)] + [""]
     lines += [f"## Closed since last run ({len(closed)})", "", head] + [row(j) for j in closed] + [""]
-    failed = {n: s for n, s in status.items() if not s.get("ok") and not s.get("trial") and not s.get("rotation")}
+    # Workday sites refused because the whole run was refused (retry_next_run) are a machine problem, not a
+    # site problem: they are listed on their own line below, not as failures.
+    failed = {n: s for n, s in status.items()
+              if not s.get("ok") and not s.get("trial") and not s.get("rotation") and not s.get("retry_next_run")}
     lines += [f"## Companies that failed ({len(failed)})", ""]
     lines += [f"- {n}: {s['error']}" for n, s in sorted(failed.items())] or ["- none"]
-    resting = sorted(n for n, s in status.items() if s.get("rotation"))
-    if resting:
-        lines += ["", "Workday sites not due this run (checked in turn, about once a day): " + ", ".join(resting)]
+    wd = {n: s for n, s in status.items() if s.get("board", "").startswith("workday:") or "myworkdayjobs" in s.get("error", "")
+          or s.get("rotation") or s.get("retry_next_run")}
+    if wd:
+        n_read = sum(1 for s in wd.values() if s.get("ok"))
+        n_ref = sum(1 for s in wd.values() if not s.get("rotation") and "HTTP 429" in s.get("error", ""))
+        lines += ["", f"Workday this run: {n_read} sites read, {n_ref} refused (HTTP 429)."]
     retry = sorted(n for n, s in status.items() if s.get("retry_next_run"))
     if retry:
-        lines += ["", "Workday sites refused (HTTP 429) and tried again next run: " + ", ".join(retry)]
+        lines += ["", "Workday refused this run's machine (HTTP 429); first in line next run: " + ", ".join(retry)]
+    resting = sorted(n for n, s in status.items() if s.get("rotation"))
+    if resting:
+        lines += ["", "Workday sites waiting their turn (read oldest first while Workday accepts the run): "
+                  + ", ".join(resting)]
+    quick = sorted(n for n, s in status.items() if s.get("ok") and s.get("read") == "quick")
+    if quick:
+        lines += ["", "Quick read, newest postings only (finds new roles; closes none): " + ", ".join(quick)]
+    full = sorted(n for n, s in status.items() if s.get("read") == "full")
+    if full:
+        lines += ["", "Full read due: " + ", ".join(
+            f"{n} ({'complete' if status[n].get('ok') and not status[n].get('budget_hit') and not status[n].get('partial') else 'not complete, tried again next run'})"
+            for n in full)]
     cut = sorted(n for n, s in status.items() if s.get("ok") and s.get("budget_hit"))
     if cut:
         lines += ["", "Read cut short by the time budget (roles kept, none closed): " + ", ".join(cut)]
@@ -2015,6 +2125,27 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
         f.write("\n".join(lines) + "\n")
 
 
+def too_soon(watchlist_path=os.path.join(ROOT, "watchlist.json")):
+    """True when a scheduled run starts less than "min_gap_minutes" (watchlist.json) after the last saved run.
+
+    Added 2026-12-15 with the hourly schedule: GitHub drops or delays many scheduled runs, so the workflow
+    is now triggered every hour and this check keeps the saved runs at least min_gap_minutes apart."""
+    gap = float(load(watchlist_path, {}).get("min_gap_minutes", 0) or 0)
+    last = load(os.path.join(DATA, "company_status.json"), {}).get("run", "")
+    if not gap or not last:
+        return False
+    try:
+        t = dt.datetime.strptime(last, "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return False
+    return (NOW - t).total_seconds() < gap * 60
+
+
 if __name__ == "__main__":
     only = set(sys.argv[1:]) or None
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule" or \
+        os.environ.get("SCHEDULED_TRIGGER", "").strip().lower() == "yes"  # outside scheduler (cron-job.org)
+    if not only and scheduled and too_soon():
+        print("Last run was less than min_gap_minutes ago; skipping this scheduled run.", flush=True)
+        sys.exit(0)
     run(only=only)
