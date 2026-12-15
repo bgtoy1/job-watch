@@ -87,3 +87,6 @@
 {"ts": "2026-12-15T12:06Z", "at": "2026-12-15T12:31:28Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 86.8, "ip": "20.171.16.96", "jobs_seen": 63}
 {"ts": "2026-12-15T12:06Z", "at": "2026-12-15T12:32:55Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 37.5, "ip": "20.171.16.96", "jobs_seen": 34}
 {"ts": "2026-12-15T12:06Z", "at": "2026-12-15T12:33:34Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 149.3, "ip": "20.171.16.96", "jobs_seen": 175}
+{"ts": "2026-12-15T21:32Z", "at": "2026-12-15T21:37:57Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 95.2, "ip": "172.200.222.209", "jobs_seen": 97}
+{"ts": "2026-12-15T21:32Z", "at": "2026-12-15T21:39:33Z", "company": "Warner Music Group", "dc": "wd1", "result": "refused", "seconds": 26.9, "ip": "172.200.222.209", "error": "HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs"}
+{"ts": "2026-12-15T21:32Z", "at": "2026-12-15T21:40:01Z", "company": "Chipotle", "dc": "wd5", "result": "refused", "seconds": 16.2, "ip": "172.200.222.209", "error": "HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs"}

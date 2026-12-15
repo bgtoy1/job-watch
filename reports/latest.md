@@ -1,42 +1,47 @@
-# Job check 2026-12-15T12:06Z
+# Job check 2026-12-15T21:32Z
 
-## New since last run (3)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
-| 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
-| 2026-12-14 | Disney (Disney Careers site) | [Executive Director, Technical Operations for Advertising & Data Platforms](https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms) | Glendale, CA, USA | — |
-
-## Closed since last run (1)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-07-27 | Updater | [Director, Corporate Development](https://job-boards.greenhouse.io/updater/jobs/8089760) | Remote, US | $250–280K |
+| 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
+
+## Closed since last run (3)
+
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
+| 2026-08-19 | OpenAI | [Hardware Finance Sr. Manager](https://jobs.ashbyhq.com/openai/ccd3c68b-5860-40b5-9aff-e99da9aa669c) | San Francisco; Remote | $234–260K |
+| 2026-08-28 | Nametag | [VP of Operations](https://job-boards.greenhouse.io/nametag/jobs/4386013009) | Remote | — |
 
 ## Companies that failed (4)
 
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
+- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Netflix: time budget used up (stopped reading to keep the run within its time limit)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Warner Music Group: HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs
 
-Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
+Workday this run: 1 sites read, 2 refused (HTTP 429).
+
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Workiva, Yahoo, Zillow
+
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not due this run (Workday rotation; last tried 2026-12-09T16:59Z)
+- Expedia Group: OK via workday:expedia/search, 97 postings read, 0 match
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (127)
+## All open matches (125)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
+| 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
 | 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
+| 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
 | 2026-12-14 | Disney (Disney Careers site) | [Executive Director, Technical Operations for Advertising & Data Platforms](https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms) | Glendale, CA, USA | — |
 | 2026-12-11 | OpenAI | [Compensation Strategy Lead, Total Rewards](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) | San Francisco; Remote | $347–385K |
 | 2026-12-11 | Stripe | [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) | Chicago, Remote | — |
@@ -58,7 +63,6 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 | 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
-| 2026-12-01 | Headway | [Director, Business Operations - Provider](https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb) | Remote | $170–265K |
 | 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | $230–270K |
 | 2026-12-01 | DoorDash | [Senior Manager, New Verticals - Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8434445) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
 | 2026-12-01 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | $122–255K |
@@ -148,10 +152,8 @@ Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, 
 | 2026-08-31 | Notion | [GTM Compensation Lead, Commercial Operations](https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f) | San Francisco, California; New York, New York; Remote | $230–257K |
 | 2026-08-31 | OpenAI | [Cyber Operations Lead, Critical Harm Operations](https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3) | San Francisco; Remote | $252–335K |
 | 2026-08-28 | OpenAI | [Safety Response Operations Lead](https://jobs.ashbyhq.com/openai/91653d95-27fc-44bd-bbb3-7078fd6a5718) | San Francisco; Remote | $252–280K |
-| 2026-08-28 | Nametag | [VP of Operations](https://job-boards.greenhouse.io/nametag/jobs/4386013009) | Remote | — |
 | 2026-08-27 | Engine | [Senior Director, Client Operations](https://job-boards.greenhouse.io/engine/jobs/7931252003) | Remote - US | $192–266K |
 | 2026-08-27 | Stripe | [Strategic Business Performance, Central Strategy & Operations](https://stripe.com/jobs/search?gh_jid=8155580) | US-Chicago, US-Remote, US-Seattle, US-San Francisco | — |
-| 2026-08-19 | OpenAI | [Hardware Finance Sr. Manager](https://jobs.ashbyhq.com/openai/ccd3c68b-5860-40b5-9aff-e99da9aa669c) | San Francisco; Remote | $234–260K |
 | 2026-08-11 | Netflix | [Manager, Studio Finance & Strategy](https://explore.jobs.netflix.net/careers/job/790317761054) | Los Angeles,California,United States of America | — |
 | 2026-07-31 | Notion | [Outcomes Growth Strategy and Programs Lead](https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee) | San Francisco, California; Remote | $250–280K |
 | 2026-07-31 | Engine | [Director, Sales Strategy and Operations - Travel & Spend](https://job-boards.greenhouse.io/engine/jobs/7822159003) | Remote - US | $170–230K |
