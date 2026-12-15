@@ -1,29 +1,27 @@
-# Job check 2026-12-14T14:33Z
+# Job check 2026-12-15T12:06Z
 
-## New since last run (0)
+## New since last run (3)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
+| 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
+| 2026-12-14 | Disney (Disney Careers site) | [Executive Director, Technical Operations for Advertising & Data Platforms](https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms) | Glendale, CA, USA | — |
 
 ## Closed since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
+| 2026-07-27 | Updater | [Director, Corporate Development](https://job-boards.greenhouse.io/updater/jobs/8089760) | Remote, US | $250–280K |
 
-## Companies that failed (7)
+## Companies that failed (4)
 
 - Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Netflix: time budget used up (stopped reading to keep the run within its time limit)
-- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
-- Zillow: skipped: Workday is rate-limiting this run (HTTP 429 on 2 Workday sites)
 
 Workday sites not due this run (checked in turn, about once a day): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
-
-Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / Endeavor
 
 ## Trial readers (5; roles not logged until confirmed)
 
@@ -33,10 +31,13 @@ Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / 
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (126)
+## All open matches (127)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
+| 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
+| 2026-12-14 | Disney (Disney Careers site) | [Executive Director, Technical Operations for Advertising & Data Platforms](https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms) | Glendale, CA, USA | — |
 | 2026-12-11 | OpenAI | [Compensation Strategy Lead, Total Rewards](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) | San Francisco; Remote | $347–385K |
 | 2026-12-11 | Stripe | [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) | Chicago, Remote | — |
 | 2026-12-10 | OpenAI | [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) | San Francisco; Remote | $200–260K |
@@ -84,10 +85,9 @@ Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / 
 | 2026-11-12 | Netflix | [Manager, Audience Strategy - Publishing](https://explore.jobs.netflix.net/careers/job/790319479285) | Los Angeles,California,United States of America | — |
 | 2026-11-12 | Zillow | [Director, Workforce Planning](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Workforce-Planning_P751529-1) | Remote-USA | $142–228K |
 | 2026-11-11 | Updater | [VP, Strategic Finance & Business Operations](https://job-boards.greenhouse.io/updater/jobs/8379091) | Remote, US | $260–300K |
-| 2026-11-11 | Disney (Disney Careers site) | [Director, Partnerships Strategic Planning](https://join.disneycareers.com/global/en/job/10164962/director-partnerships-strategic-planning) | Santa Monica, CA, USA | — |
 | 2026-11-10 | DoorDash | [Senior Manager, New Verticals - Fulfillment Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8374039) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
+| 2026-11-10 | Disney (Disney Careers site) | [Director, Partnerships Strategic Planning](https://join.disneycareers.com/global/en/job/10164962/director-partnerships-strategic-planning) | Santa Monica, CA, USA | — |
 | 2026-11-10 | Snap | [Manager, Finance](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Manager--Finance_R0047410-1) | Los Angeles, California | — |
-| 2026-11-09+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 | 2026-11-09 | Stripe | [Product Operations Manager](https://stripe.com/jobs/search?gh_jid=8315943) | US Remote | — |
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
 | 2026-11-07 | Upfront Ventures portfolio jobs | [Managed Services Lead, Community & Player Operations (Pragma)](https://ats.rippling.com/pragma/jobs/1c0c5aec-2651-4ca0-83eb-8d7bdab651e4) | Canada; Remote; Europe; North America; Remote | — |
@@ -155,7 +155,6 @@ Workday sites refused (HTTP 429) and tried again next run: Sony Pictures, WME / 
 | 2026-08-11 | Netflix | [Manager, Studio Finance & Strategy](https://explore.jobs.netflix.net/careers/job/790317761054) | Los Angeles,California,United States of America | — |
 | 2026-07-31 | Notion | [Outcomes Growth Strategy and Programs Lead](https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee) | San Francisco, California; Remote | $250–280K |
 | 2026-07-31 | Engine | [Director, Sales Strategy and Operations - Travel & Spend](https://job-boards.greenhouse.io/engine/jobs/7822159003) | Remote - US | $170–230K |
-| 2026-07-27 | Updater | [Director, Corporate Development](https://job-boards.greenhouse.io/updater/jobs/8089760) | Remote, US | $250–280K |
 | 2026-07-23 | Affirm | [Chief of Staff Director, Product](https://job-boards.greenhouse.io/affirm/jobs/7808142003) | Remote US | $255–335K |
 | 2026-07-20 | Netflix | [Finance Program Manager - M&A](https://explore.jobs.netflix.net/careers/job/790316790147) | Los Gatos,California,United States of America; Los Angeles,C | — |
 | 2026-07-02 | Upfront Ventures portfolio jobs | [VP of Product and Technical Strategy (AnySignal)](https://jobs.ashbyhq.com/anysignal/06632450-4f11-4324-8bf6-f7a8bd4f9ec2) | Los Angeles, CA, USA | $225–350K |
