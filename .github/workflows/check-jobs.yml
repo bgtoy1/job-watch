@@ -2,8 +2,20 @@ name: Check jobs
 
 on:
   schedule:
-    - cron: "23 */3 * * *"   # every 3 hours (UTC); GitHub may start runs a few minutes late
-  workflow_dispatch: {}       # adds a "Run workflow" button on the Actions tab
+    # Every hour (UTC), changed 2026-12-15 from every 3 hours: GitHub skipped most scheduled runs from
+    # Dec 10 (about one a day ran, none failed; about 8 a day before). fetch_jobs.py skips a scheduled run that starts
+    # less than min_gap_minutes (watchlist.json, 80) after the last saved run, so runs stay about 1.5-2 hours apart.
+    - cron: "17 * * * *"
+  # "Run workflow" button on the Actions tab. Also called every 2 hours by an outside cron service
+  # (cron-job.org, set up 2026-12-15) with scheduled = "yes", because GitHub skipped most scheduled runs
+  # from Dec 10 (about one a day ran; none failed). A run with scheduled = "yes" follows the same
+  # min_gap_minutes rule as a scheduled run; a click on the button always runs.
+  workflow_dispatch:
+    inputs:
+      scheduled:
+        description: "Set to yes when an outside scheduler starts the run"
+        required: false
+        default: "no"
   push:                       # also run right after the checker or watchlist changes
     branches: [main]
     paths: ["fetch_jobs.py", "watchlist.json", "probe.py", "probe_targets.json"]
@@ -18,7 +30,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # The checker stops itself after 32 minutes (run_budget_minutes in watchlist.json), so this
+    # The checker stops itself after 38 minutes (run_budget_minutes in watchlist.json; 32 until 2026-12-15), so this
     # limit is only a backstop. It was 40 minutes until 2026-12-03, and slow, rate-limited runs hit
     # it from Dec 1, which killed the run before its results were saved.
     timeout-minutes: 75
@@ -31,6 +43,7 @@ jobs:
         timeout-minutes: 50
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SCHEDULED_TRIGGER: ${{ github.event.inputs.scheduled }}
           PYTHONUNBUFFERED: "1"   # print each company's result as it finishes, so the log shows where a run is slow
         run: python fetch_jobs.py
       - name: Probe new career sites (only when probe_targets.json changed)
