@@ -1,41 +1,46 @@
-# Job check 2026-12-16T09:49Z
+# Job check 2026-12-16T19:54Z
 
-## New since last run (2)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-14 | Yahoo | [Director, Corporate Business Development, New Products](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Corporate-Business-Development--New-Products_JR0027688) | United States of America | $141–307K |
-| 2026-12-10 | Salesforce | [Business Strategy Director (Financial Services, Healthcare & Life Sciences)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Remote/Business-Strategy-Director--Financial-Services--Healthcare---Life-Sciences-_JR365063) | 8 Locations; Indiana - Remote; Massachusetts - Remote; Calif | $238–345K |
-
-## Closed since last run (1)
+## New since last run (3)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-07 | Salesforce | [Director of Customer Operations](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Remote/Lead-Qualified-Success-Architect_JR352183) | 5 Locations; California - Remote; Illinois - Chicago; Georgi | $206–298K |
+| 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
+| 2026-12-16 | Apple | [WW Head of Paid Search Strategy](https://jobs.apple.com/en-us/details/200699956-1756/ww-head-of-paid-search-strategy) |  | — |
+| 2026-11-16+ | Live Nation | [Director, Finance - Studio Operations](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Beverly-Hills-CA-USA/Director--Finance---Studio-Operations_JR-92557-1) | Beverly Hills, CA, USA | — |
 
-## Companies that failed (2)
+## Closed since last run (0)
 
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+
+## Companies that failed (5)
+
+- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 
-Workday this run: 5 sites read, 0 refused (HTTP 429).
+Workday this run: 4 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Chipotle, Expedia Group, Fox, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Full read due: Microsoft (not complete, tried again next run), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-15T21:32Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-15T21:32Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (124)
+## All open matches (127)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
+| 2026-12-16 | Apple | [WW Head of Paid Search Strategy](https://jobs.apple.com/en-us/details/200699956-1756/ww-head-of-paid-search-strategy) |  | — |
 | 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
 | 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
 | 2026-12-14 | Pinterest | [Sales Strategy & Operations Lead (tvScientific)](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) | New York, NY, US; San Francisco, CA, US; Remote, US | $132–272K |
@@ -80,6 +85,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-11-17 | OpenAI | [Strategy & Operations Lead, France](https://jobs.ashbyhq.com/openai/5899e8d5-132f-40b3-9ff6-37830644743f) | Paris, France; Remote | — |
 | 2026-11-17 | Upfront Ventures portfolio jobs | [VP, Strategic Finance & Planning (Reveleer)](https://reveleer.breezy.hr/p/0a14e4270d31-vp-strategic-finance-planning) | glendale, ca, usa | — |
 | 2026-11-17 | Motive | [Director, Product Finance](https://job-boards.greenhouse.io/gomotive/jobs/8941487002) | United States - Remote | $175–241K |
+| 2026-11-16+ | Live Nation | [Director, Finance - Studio Operations](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Beverly-Hills-CA-USA/Director--Finance---Studio-Operations_JR-92557-1) | Beverly Hills, CA, USA | — |
 | 2026-11-16 | Coinbase | [Chief of Staff, CTO](https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768) | Remote - USA | $212–250K |
 | 2026-11-16 | DoorDash | [Senior Manager, Audience Insights](https://job-boards.greenhouse.io/doordashusa/jobs/8392708) | Seattle, WA; Los Angeles, CA, Chicago, IL; Austin, TX; Denve | $160–235K |
 | 2026-11-13 | Perplexity | [Head of Pipeline Operations](https://jobs.ashbyhq.com/Perplexity/0ddf1b9a-9875-445c-a78f-f033d023a34a) | San Francisco; Austin; New York City; Remote | $225–275K |
@@ -126,7 +132,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-10-15 | Pinterest | [Director Corporate Strategy, Ads](https://www.pinterestcareers.com/jobs/?gh_jid=8027430) | New York, NY, US; Remote, US | $193–397K |
 | 2026-10-14 | Scopely | [Senior Director, Business Development](https://job-boards.greenhouse.io/scopely/jobs/5451210008?gh_jid=5451210008) | US - Culver City, California, United States | $193–284K |
 | 2026-10-13 | Live Nation | [LN Concerts, Sr. Director of Operations – VIP Nation](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Concerts--Sr-Director-of-Operations---VIP-Nation_JR-93737) | Beverly Hills, CA, USA | $216–270K |
-| 2026-10-12 | Perplexity | [Strategic Finance Lead - GTM](https://jobs.ashbyhq.com/Perplexity/f3c7ce0d-026e-4b5d-b22d-8b6041746c3d) | San Francisco; New York City; Remote | $190–240K |
+| 2026-10-12 | Perplexity | [Strategic Finance Lead - Growth](https://jobs.ashbyhq.com/Perplexity/f3c7ce0d-026e-4b5d-b22d-8b6041746c3d) | San Francisco; New York City; Remote | $190–240K |
 | 2026-10-12 | Crunchyroll | [Vice President, Commercial Planning](https://boards.greenhouse.io/crunchyroll/jobs/8255544?gh_jid=8255544) | Los Angeles, California, United States | $259–324K |
 | 2026-10-12 | DoorDash | [Senior Manager, Strategy & Operations - Dasher Financial](https://job-boards.greenhouse.io/doordashusa/jobs/8273925) | Austin, TX; Washington D.C.; Seattle, WA; Los Angeles, CA; C | $170–250K |
 | 2026-10-12 | Engine | [VP, Finance](https://job-boards.greenhouse.io/engine/jobs/8017188003) | Remote - US | $300–375K |

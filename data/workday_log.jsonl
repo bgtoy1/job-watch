@@ -95,3 +95,9 @@
 {"ts": "2026-12-16T09:49Z", "at": "2026-12-16T10:01:33Z", "company": "ServiceTitan", "dc": "wd1", "result": "ok", "seconds": 33.9, "ip": "130.131.101.208", "jobs_seen": 1}
 {"ts": "2026-12-16T09:49Z", "at": "2026-12-16T10:02:08Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 204.9, "ip": "130.131.101.208", "jobs_seen": 297}
 {"ts": "2026-12-16T09:49Z", "at": "2026-12-16T10:05:33Z", "company": "CAA", "dc": "wd1", "result": "ok", "seconds": 93.9, "ip": "130.131.101.208", "jobs_seen": 89}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:00:24Z", "company": "GoodRx", "dc": "wd1", "result": "refused", "seconds": 32.1, "ip": "20.169.15.24", "error": "HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs"}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:00:57Z", "company": "IMAX", "dc": "wd10", "result": "ok", "seconds": 37.8, "ip": "20.169.15.24", "jobs_seen": 13}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:01:35Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 32.0, "ip": "20.169.15.24", "jobs_seen": 4}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:02:08Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 90.4, "ip": "20.169.15.24", "jobs_seen": 51}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:03:39Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 203.5, "ip": "20.169.15.24", "jobs_seen": 298}
+{"ts": "2026-12-16T19:54Z", "at": "2026-12-16T20:07:03Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "refused", "seconds": 43.4, "ip": "20.169.15.24", "error": "HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"}
