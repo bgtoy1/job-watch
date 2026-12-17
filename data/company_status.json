@@ -5,7 +5,7 @@
    "jobs_seen": 70,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "AEG": {
    "board": "greenhouse:aegworldwide",
@@ -19,7 +19,7 @@
    "jobs_seen": 24,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Adobe": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
@@ -33,25 +33,25 @@
    "jobs_seen": 218,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Airbnb": {
    "board": "greenhouse:airbnb",
-   "jobs_seen": 176,
+   "jobs_seen": 177,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
   },
   "Amazon": {
    "board": "amazon:",
-   "jobs_seen": 966,
+   "jobs_seen": 961,
    "matches": 0,
    "ok": true,
-   "seconds": 17.1
+   "seconds": 22.8
   },
   "Anthropic": {
    "board": "greenhouse:anthropic",
-   "jobs_seen": 719,
+   "jobs_seen": 720,
    "matches": 0,
    "ok": true,
    "seconds": 0.6
@@ -61,21 +61,21 @@
    "jobs_seen": 36,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Apple": {
    "board": "apple:",
-   "jobs_seen": 155,
+   "jobs_seen": 153,
    "matches": 0,
    "ok": true,
-   "seconds": 17.7
+   "seconds": 18.8
   },
   "Atlassian": {
    "board": "atlassian:",
-   "jobs_seen": 201,
+   "jobs_seen": 202,
    "matches": 4,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Block": {
    "board": "greenhouse:block",
@@ -103,14 +103,14 @@
    "jobs_seen": 96,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Chime": {
    "board": "greenhouse:chime",
    "jobs_seen": 77,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Chipotle": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-15T21:32Z; read in turn)",
@@ -124,26 +124,26 @@
    "jobs_seen": 5,
    "matches": 0,
    "ok": true,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "Cloudflare": {
    "board": "greenhouse:cloudflare",
-   "jobs_seen": 553,
+   "jobs_seen": 555,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "Coinbase": {
    "board": "greenhouse:coinbase",
    "jobs_seen": 225,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Cosm": {
    "error": "dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes",
    "ok": false,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "trial": true
   },
   "Coursera": {
@@ -155,24 +155,24 @@
   },
   "Coursera (main board)": {
    "board": "greenhouse:coursera",
-   "jobs_seen": 13,
+   "jobs_seen": 10,
    "matches": 0,
    "ok": true,
    "seconds": 0.1
   },
   "Crunchyroll": {
    "board": "greenhouse:crunchyroll",
-   "jobs_seen": 90,
+   "jobs_seen": 91,
    "matches": 4,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Databricks": {
    "board": "greenhouse:databricks",
-   "jobs_seen": 771,
+   "jobs_seen": 778,
    "matches": 1,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 1.8
   },
   "Discord": {
    "board": "greenhouse:discord",
@@ -183,38 +183,38 @@
   },
   "Disney (Disney Careers site)": {
    "board": "phenom:join.disneycareers.com",
-   "jobs_seen": 429,
+   "jobs_seen": 427,
    "matches": 2,
    "ok": true,
-   "seconds": 13.9
+   "seconds": 14.0
   },
   "DoorDash": {
    "board": "greenhouse:doordashusa",
-   "jobs_seen": 397,
+   "jobs_seen": 401,
    "matches": 9,
    "ok": true,
    "seconds": 0.4
   },
   "Dropbox": {
    "board": "greenhouse:dropbox",
-   "jobs_seen": 81,
-   "matches": 0,
+   "jobs_seen": 83,
+   "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Duolingo": {
    "board": "greenhouse:duolingo",
-   "jobs_seen": 60,
+   "jobs_seen": 59,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
   },
   "Electronic Arts": {
    "board": "avature:https://jobs.ea.com/en_US/careers",
-   "jobs_seen": 299,
+   "jobs_seen": 295,
    "matches": 0,
    "ok": true,
-   "seconds": 32.4
+   "seconds": 42.2
   },
   "ElevenLabs": {
    "board": "ashby:elevenlabs",
@@ -228,28 +228,28 @@
    "jobs_seen": 79,
    "matches": 4,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Entertainment Partners": {
    "board": "oracle:eoko.fa.us2.oraclecloud.com",
    "jobs_seen": 12,
    "matches": 0,
    "ok": true,
-   "seconds": 6.9
+   "seconds": 6.0
   },
   "Epic Games": {
    "board": "greenhouse:epicgames",
    "jobs_seen": 103,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Ethos": {
    "board": "greenhouse:ethoslife",
-   "jobs_seen": 74,
+   "jobs_seen": 75,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Expedia Group": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-15T21:32Z; read in turn)",
@@ -261,37 +261,38 @@
   },
   "Fanatics Collectibles": {
    "board": "greenhouse:fanaticscollectibles",
-   "jobs_seen": 194,
+   "jobs_seen": 195,
    "matches": 0,
    "ok": true,
    "seconds": 0.3
   },
   "Figma": {
    "board": "greenhouse:figma",
-   "jobs_seen": 155,
+   "jobs_seen": 157,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
   },
   "Fox": {
-   "error": "HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs",
-   "ok": false,
-   "retry_next_run": true,
-   "seconds": 16.1
+   "board": "workday:fox/Domestic",
+   "jobs_seen": 198,
+   "matches": 0,
+   "ok": true,
+   "seconds": 201.1
   },
   "GitLab": {
    "board": "greenhouse:gitlab",
-   "jobs_seen": 239,
+   "jobs_seen": 240,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "GoDaddy": {
    "board": "greenhouse:godaddy",
-   "jobs_seen": 24,
+   "jobs_seen": 21,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "GoodRx": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -305,7 +306,7 @@
    "jobs_seen": 18,
    "matches": 0,
    "ok": true,
-   "seconds": 5.9
+   "seconds": 6.4
   },
   "Grafana Labs": {
    "board": "greenhouse:grafanalabs",
@@ -319,28 +320,28 @@
    "jobs_seen": 89,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Hasbro": {
    "board": "greenhouse:hasbro",
    "jobs_seen": 88,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Headway": {
    "board": "ashby:headway",
    "jobs_seen": 71,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Hims & Hers": {
    "board": "ashby:hims-and-hers",
    "jobs_seen": 143,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "IMAX": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -367,7 +368,7 @@
    "jobs_seen": 7,
    "matches": 0,
    "ok": true,
-   "seconds": 0.6
+   "seconds": 2.0
   },
   "LA28": {
    "board": "greenhouse:la28careers",
@@ -384,7 +385,7 @@
    "ok": true,
    "sample_matches": [],
    "sample_raw": [],
-   "seconds": 0.2,
+   "seconds": 0.1,
    "trial": true
   },
   "Lionsgate": {
@@ -392,7 +393,7 @@
    "jobs_seen": 30,
    "matches": 0,
    "ok": true,
-   "seconds": 11.7
+   "seconds": 10.7
   },
   "Live Nation": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -406,28 +407,28 @@
    "jobs_seen": 10,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Lyft": {
    "board": "greenhouse:lyft",
-   "jobs_seen": 144,
+   "jobs_seen": 145,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Match Group": {
    "board": "lever:matchgroup",
    "jobs_seen": 73,
    "matches": 0,
    "ok": true,
-   "seconds": 0.9
+   "seconds": 0.7
   },
   "Mattel": {
    "board": "smartrecruiters:MattelInc",
    "jobs_seen": 149,
    "matches": 0,
    "ok": true,
-   "seconds": 5.5
+   "seconds": 5.0
   },
   "Mesh": {
    "board": "greenhouse:mesh",
@@ -441,7 +442,7 @@
    "jobs_seen": 82,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Microsoft": {
    "budget_hit": true,
@@ -449,26 +450,26 @@
    "ok": false,
    "rate_limited": true,
    "read": "full",
-   "seconds": 718.2
+   "seconds": 693.6
   },
   "Moonvalley (Asteria)": {
    "error": "HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai",
    "ok": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Motive": {
    "board": "greenhouse:gomotive",
-   "jobs_seen": 180,
+   "jobs_seen": 177,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "NBCUniversal": {
    "board": "smartrecruiters:NBCUniversal3",
-   "jobs_seen": 256,
+   "jobs_seen": 253,
    "matches": 5,
    "ok": true,
-   "seconds": 5.2
+   "seconds": 5.3
   },
   "Nametag": {
    "board": "greenhouse:nametag",
@@ -479,12 +480,11 @@
   },
   "Netflix": {
    "board": "netflix:",
-   "jobs_seen": 63,
+   "jobs_seen": 65,
    "matches": 2,
    "ok": true,
-   "rate_limited": true,
    "read": "quick",
-   "seconds": 60.9
+   "seconds": 14.1
   },
   "Niantic": {
    "board": "ashby:niantic-spatial",
@@ -498,7 +498,7 @@
    "jobs_seen": 6,
    "matches": 1,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Notion": {
    "board": "ashby:notion",
@@ -509,14 +509,14 @@
   },
   "Okta": {
    "board": "greenhouse:okta",
-   "jobs_seen": 337,
+   "jobs_seen": 333,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 1.5
   },
   "OpenAI": {
    "board": "ashby:openai",
-   "jobs_seen": 898,
+   "jobs_seen": 893,
    "matches": 13,
    "ok": true,
    "seconds": 0.2
@@ -526,14 +526,14 @@
    "jobs_seen": 86,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Paramount Skydance": {
    "board": "successfactors:careers.paramount.com",
    "jobs_seen": 65,
    "matches": 1,
    "ok": true,
-   "seconds": 10.1
+   "seconds": 12.9
   },
   "Perplexity": {
    "board": "ashby:perplexity",
@@ -547,63 +547,63 @@
    "jobs_seen": 132,
    "matches": 2,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "PlayStation (Sony Interactive)": {
    "board": "greenhouse:sonyinteractiveentertainmentglobal",
-   "jobs_seen": 181,
+   "jobs_seen": 180,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "Promise Studios": {
    "board": "ashby:promise-studios",
    "jobs_seen": 3,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Ramp": {
    "board": "ashby:ramp",
-   "jobs_seen": 185,
+   "jobs_seen": 184,
    "matches": 2,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Reddit": {
    "board": "greenhouse:reddit",
-   "jobs_seen": 180,
+   "jobs_seen": 181,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Riot Games": {
    "board": "greenhouse:riotgames",
    "jobs_seen": 187,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Robinhood": {
    "board": "greenhouse:robinhood",
-   "jobs_seen": 212,
+   "jobs_seen": 213,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Roblox": {
    "board": "greenhouse:roblox",
    "jobs_seen": 255,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Rula": {
    "board": "ashby:rula",
    "jobs_seen": 32,
    "matches": 2,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Runway": {
    "board": "ashby:runway-ml",
@@ -621,24 +621,24 @@
   },
   "Samsara": {
    "board": "greenhouse:samsara",
-   "jobs_seen": 301,
+   "jobs_seen": 304,
    "matches": 0,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "Scopely": {
    "board": "greenhouse:scopely",
-   "jobs_seen": 151,
+   "jobs_seen": 152,
    "matches": 1,
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "ServiceNow": {
    "board": "smartrecruiters:ServiceNow",
    "jobs_seen": 1,
    "matches": 0,
    "ok": true,
-   "seconds": 4.7
+   "seconds": 4.8
   },
   "ServiceTitan": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
@@ -655,25 +655,21 @@
    "seconds": 0.3
   },
   "Snap": {
-   "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-13T21:58Z; read in turn)",
+   "error": "HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs",
    "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 27.8
   },
   "Sony Corporation of America": {
-   "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-13T21:58Z; read in turn)",
+   "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs",
    "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 16.2
   },
   "Sony Music": {
    "board": "greenhouse:sonymusicentertainment",
    "jobs_seen": 99,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Sony Pictures": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-15T12:06Z; read in turn)",
@@ -687,18 +683,18 @@
    "jobs_seen": 34,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Spotify": {
    "board": "lever:spotify",
    "jobs_seen": 0,
    "matches": 0,
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "Stripe": {
    "board": "greenhouse:stripe",
-   "jobs_seen": 738,
+   "jobs_seen": 737,
    "matches": 7,
    "ok": true,
    "seconds": 0.4
@@ -708,11 +704,11 @@
    "jobs_seen": 56,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Toast": {
    "board": "greenhouse:toast",
-   "jobs_seen": 303,
+   "jobs_seen": 304,
    "matches": 0,
    "ok": true,
    "seconds": 0.3
@@ -736,7 +732,7 @@
    "jobs_seen": 105,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "UTA": {
    "board": "ashby:united-talent-agency",
@@ -747,15 +743,15 @@
   },
   "Uber": {
    "board": "oracle:iaziqy.fa.ocs.oraclecloud.com",
-   "jobs_seen": 418,
+   "jobs_seen": 414,
    "matches": 0,
    "ok": true,
-   "seconds": 44.1
+   "seconds": 42.4
   },
   "Udemy (Coursera)": {
    "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true",
    "ok": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Universal Music Group": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -773,10 +769,10 @@
   },
   "Upfront Ventures portfolio jobs": {
    "board": "getro:",
-   "jobs_seen": 67,
+   "jobs_seen": 69,
    "matches": 6,
    "ok": true,
-   "seconds": 8.7
+   "seconds": 9.1
   },
   "VideoAmp": {
    "board": "greenhouse:videoamp",
@@ -818,27 +814,28 @@
    "jobs_seen": 323,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Webflow": {
    "board": "ashby:webflow",
    "jobs_seen": 20,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Workiva": {
-   "error": "HTTP 429 for https://workiva.wd503.myworkdayjobs.com/wday/cxs/workiva/careers/jobs",
-   "ok": false,
-   "retry_next_run": true,
-   "seconds": 27.0
+   "board": "workday:workiva/careers",
+   "jobs_seen": 80,
+   "matches": 1,
+   "ok": true,
+   "seconds": 109.9
   },
   "Wrapbook": {
    "board": "ashby:wrapbook",
    "jobs_seen": 17,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Yahoo": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
@@ -849,10 +846,10 @@
   },
   "Yum! Brands / Taco Bell": {
    "board": "oracle:eczd.fa.us2.oraclecloud.com",
-   "jobs_seen": 143,
+   "jobs_seen": 144,
    "matches": 1,
    "ok": true,
-   "seconds": 22.3
+   "seconds": 22.0
   },
   "Zillow": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-15T12:06Z; read in turn)",
@@ -868,5 +865,5 @@
    "trial": true
   }
  },
- "run": "2026-12-17T08:24Z"
+ "run": "2026-12-17T15:47Z"
 }
