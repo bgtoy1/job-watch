@@ -1,32 +1,29 @@
-# Job check 2026-12-17T15:47Z
+# Job check 2026-12-17T20:33Z
 
-## New since last run (1)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
-
-## Closed since last run (1)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-30 | OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5) | San Francisco; New York City; Remote | $333–445K |
+| 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |
+| 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
 
-## Companies that failed (5)
+## Closed since last run (0)
 
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+
+## Companies that failed (2)
+
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
-- Sony Corporation of America: HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 2 sites read, 2 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Yahoo, Zillow
+Workday refused this run's machine (HTTP 429); first in line next run: Sony Pictures, WME / Endeavor
 
-Quick read, newest postings only (finds new roles; closes none): Netflix
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Full read due: Microsoft (not complete, tried again next run)
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
@@ -36,11 +33,12 @@ Full read due: Microsoft (not complete, tried again next run)
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (125)
+## All open matches (127)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
+| 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |
 | 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
 | 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
 | 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
@@ -79,6 +77,7 @@ Full read due: Microsoft (not complete, tried again next run)
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
 | 2026-11-20 | Ethos | [Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8922155002) | Remote US | $162–287K |
 | 2026-11-20 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
+| 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
 | 2026-11-19 | DoorDash | [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chica | $170–250K |
 | 2026-11-18 | Riot Games | [Director, Insights - Central Product Insights](https://www.riotgames.com/en/work-with-us/job/8394524?gh_jid=8394524) | Los Angeles, USA | — |
 | 2026-11-18 | Netflix | [Manager, Operations Optimization - Experiences](https://explore.jobs.netflix.net/careers/job/790319579328) | Los Angeles,California,United States of America | — |
