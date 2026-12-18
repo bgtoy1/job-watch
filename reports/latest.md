@@ -1,41 +1,46 @@
-# Job check 2026-12-18T13:50Z
+# Job check 2026-12-18T18:52Z
 
-## New since last run (0)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-18 | LA28 | [Senior Vice President, Games Logistics and Services Operations](https://job-boards.greenhouse.io/la28careers/jobs/8238714003) | Los Angeles, California, United States | $227–341K |
+| 2026-12-18 | Stripe | [Head of AMER Deal Strategy](https://stripe.com/jobs/search?gh_jid=8498667) | US | — |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (3)
+## Companies that failed (2)
 
-- Chipotle: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 5 sites read, 0 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
+Workday refused this run's machine (HTTP 429); first in line next run: Adobe, Yahoo
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Workday sites waiting their turn (read oldest first while Workday accepts the run): CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
+
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: OK via workday:expedia/search, 95 postings read, 0 match
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (125)
+## All open matches (127)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-18 | Headway | [Manager/Senior Manager, Corporate Finance & Strategy](https://jobs.ashbyhq.com/headway/a6071a97-4a7d-4094-93ea-7b2f86a6a067) | Remote | $152–225K |
 | 2026-12-18 | Headway | [Manager/Senior Manager, Product Finance](https://jobs.ashbyhq.com/headway/ac192a12-8362-4a0b-bdc0-d4001476b7b0) | Remote | $152–225K |
+| 2026-12-18 | LA28 | [Senior Vice President, Games Logistics and Services Operations](https://job-boards.greenhouse.io/la28careers/jobs/8238714003) | Los Angeles, California, United States | $227–341K |
+| 2026-12-18 | Stripe | [Head of AMER Deal Strategy](https://stripe.com/jobs/search?gh_jid=8498667) | US | — |
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
 | 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |

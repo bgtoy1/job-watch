@@ -121,3 +121,5 @@
 {"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:00:52Z", "company": "Chipotle", "dc": "wd5", "result": "failed", "seconds": 299.2, "ip": "20.168.119.247", "error": "time budget used up (stopped reading to keep the run within its time limit)"}
 {"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:05:52Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 91.3, "ip": "20.168.119.247", "jobs_seen": 95}
 {"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:07:24Z", "company": "Warner Music Group", "dc": "wd1", "result": "ok", "seconds": 90.4, "ip": "20.168.119.247", "jobs_seen": 56}
+{"ts": "2026-12-18T18:52Z", "at": "2026-12-18T18:57:28Z", "company": "Yahoo", "dc": "wd5", "result": "refused", "seconds": 21.9, "ip": "3.42.157.143", "error": "HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs"}
+{"ts": "2026-12-18T18:52Z", "at": "2026-12-18T18:57:51Z", "company": "Adobe", "dc": "wd5", "result": "refused", "seconds": 16.1, "ip": "3.42.157.143", "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"}
