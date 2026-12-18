@@ -115,3 +115,9 @@
 {"ts": "2026-12-18T00:31Z", "at": "2026-12-18T00:37:26Z", "company": "WME / Endeavor", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.184.150.164", "error": "HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs"}
 {"ts": "2026-12-18T06:32Z", "at": "2026-12-18T06:38:23Z", "company": "Sony Pictures", "dc": "wd1", "result": "refused", "seconds": 68.7, "ip": "4.154.51.84", "error": "HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"}
 {"ts": "2026-12-18T06:32Z", "at": "2026-12-18T06:39:32Z", "company": "WME / Endeavor", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "4.154.51.84", "error": "HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs"}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T13:55:45Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 108.3, "ip": "20.168.119.247", "jobs_seen": 61}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T13:57:33Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 37.7, "ip": "20.168.119.247", "jobs_seen": 33}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T13:58:12Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 159.7, "ip": "20.168.119.247", "jobs_seen": 180}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:00:52Z", "company": "Chipotle", "dc": "wd5", "result": "failed", "seconds": 299.2, "ip": "20.168.119.247", "error": "time budget used up (stopped reading to keep the run within its time limit)"}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:05:52Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 91.3, "ip": "20.168.119.247", "jobs_seen": 95}
+{"ts": "2026-12-18T13:50Z", "at": "2026-12-18T14:07:24Z", "company": "Warner Music Group", "dc": "wd1", "result": "ok", "seconds": 90.4, "ip": "20.168.119.247", "jobs_seen": 56}
