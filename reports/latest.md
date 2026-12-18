@@ -1,11 +1,10 @@
-# Job check 2026-12-17T20:33Z
+# Job check 2026-12-18T00:31Z
 
-## New since last run (2)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |
-| 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
+| 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 
 ## Closed since last run (0)
 
@@ -23,7 +22,7 @@ Workday refused this run's machine (HTTP 429); first in line next run: Sony Pict
 
 Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Full read due: Microsoft (complete), Netflix (complete)
+Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
@@ -38,6 +37,7 @@ Full read due: Microsoft (complete), Netflix (complete)
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
+| 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |
 | 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
 | 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
@@ -76,8 +76,8 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
 | 2026-11-20 | Ethos | [Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8922155002) | Remote US | $162–287K |
-| 2026-11-20 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
 | 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
+| 2026-11-20 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
 | 2026-11-19 | DoorDash | [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chica | $170–250K |
 | 2026-11-18 | Riot Games | [Director, Insights - Central Product Insights](https://www.riotgames.com/en/work-with-us/job/8394524?gh_jid=8394524) | Los Angeles, USA | — |
 | 2026-11-18 | Netflix | [Manager, Operations Optimization - Experiences](https://explore.jobs.netflix.net/careers/job/790319579328) | Los Angeles,California,United States of America | — |
@@ -147,7 +147,6 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-09-23 | Nirvana Insurance | [Head of Finance](https://jobs.ashbyhq.com/nirvana/8b4a0a29-4cc9-4fac-a78f-41d974fb82b8) | Remote | $200–280K |
 | 2026-09-23 | DoorDash | [Director, New Growth Bets - Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8209572) | New York City, NY; San Francisco, CA; San Jose, CA; Austin,  | $197–290K |
 | 2026-09-17 | Netflix | [Product Manager, Ads (Billing and Finance)](https://explore.jobs.netflix.net/careers/job/790318527356) | Los Angeles,California,United States of America; Seattle,Was | — |
-| 2026-09-14 | DoorDash | [Senior Manager, New Verticals - Search Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8201605) | New York, NY;  San Francisco, CA; Seattle, WA; Los Angeles,  | $170–250K |
 | 2026-09-14 | Stripe | [Strategy & Operations, Infrastructure](https://stripe.com/jobs/search?gh_jid=8171095) | Remote US | — |
 | 2026-09-01 | Perplexity | [Strategic Finance Lead - Compute](https://jobs.ashbyhq.com/Perplexity/39250c5d-1670-4a63-8a66-bfd495c85e6f) | San Francisco; Remote | $190–240K |
 | 2026-08-31 | Notion | [GTM Compensation Lead, Commercial Operations](https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f) | San Francisco, California; New York, New York; Remote | $230–257K |
