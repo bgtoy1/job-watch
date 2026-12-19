@@ -1,27 +1,25 @@
-# Job check 2026-12-19T07:51Z
+# Job check 2026-12-19T14:07Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (1)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-10 | OpenAI | [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) | San Francisco; Remote | $200–260K |
 
-## Companies that failed (5)
+## Companies that failed (2)
 
-- Adobe: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- CAA: HTTP 429 for https://caa.wd1.myworkdayjobs.com/wday/cxs/caa/Careers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
 
-Workday this run: 1 sites read, 2 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
+Workday refused this run's machine (HTTP 429); first in line next run: Live Nation, Universal Music Group
+
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
 Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
