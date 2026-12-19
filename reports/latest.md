@@ -1,28 +1,27 @@
-# Job check 2026-12-19T18:22Z
+# Job check 2026-12-19T22:05Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (1)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-07 | Upfront Ventures portfolio jobs | [Managed Services Lead, Community & Player Operations (Pragma)](https://ats.rippling.com/pragma/jobs/1c0c5aec-2651-4ca0-83eb-8d7bdab651e4) | Canada; Remote; Europe; North America; Remote | — |
 
-## Companies that failed (4)
+## Companies that failed (2)
 
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
-- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 
-Workday this run: 1 sites read, 2 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
+Workday refused this run's machine (HTTP 429); first in line next run: ServiceTitan, Snap
 
-Full read due: Microsoft (complete), Netflix (complete)
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+
+Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
