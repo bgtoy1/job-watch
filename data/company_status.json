@@ -5,7 +5,7 @@
    "jobs_seen": 70,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "AEG": {
    "board": "greenhouse:aegworldwide",
@@ -22,10 +22,9 @@
    "seconds": 0.1
   },
   "Adobe": {
-   "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
    "ok": false,
-   "retry_next_run": true,
-   "seconds": 16.1
+   "seconds": 16.3
   },
   "Affirm": {
    "board": "greenhouse:affirm",
@@ -39,21 +38,21 @@
    "jobs_seen": 189,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Amazon": {
    "board": "amazon:",
    "jobs_seen": 957,
    "matches": 0,
    "ok": true,
-   "seconds": 16.2
+   "seconds": 21.7
   },
   "Anthropic": {
    "board": "greenhouse:anthropic",
-   "jobs_seen": 727,
+   "jobs_seen": 726,
    "matches": 0,
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "AppLovin": {
    "board": "greenhouse:applovin",
@@ -64,10 +63,10 @@
   },
   "Apple": {
    "board": "apple:",
-   "jobs_seen": 118,
+   "jobs_seen": 119,
    "matches": 0,
    "ok": true,
-   "seconds": 18.1
+   "seconds": 16.9
   },
   "Atlassian": {
    "board": "atlassian:",
@@ -81,14 +80,12 @@
    "jobs_seen": 178,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "CAA": {
-   "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
+   "error": "HTTP 429 for https://caa.wd1.myworkdayjobs.com/wday/cxs/caa/Careers/jobs",
    "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "seconds": 12.7
   },
   "Cast & Crew": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -102,14 +99,14 @@
    "jobs_seen": 95,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Chime": {
    "board": "greenhouse:chime",
    "jobs_seen": 76,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Chipotle": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)",
@@ -123,14 +120,14 @@
    "jobs_seen": 5,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Cloudflare": {
    "board": "greenhouse:cloudflare",
-   "jobs_seen": 563,
+   "jobs_seen": 561,
    "matches": 0,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "Coinbase": {
    "board": "greenhouse:coinbase",
@@ -142,7 +139,7 @@
   "Cosm": {
    "error": "dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes",
    "ok": false,
-   "seconds": 0.7,
+   "seconds": 0.5,
    "trial": true
   },
   "Coursera": {
@@ -161,14 +158,14 @@
   },
   "Crunchyroll": {
    "board": "greenhouse:crunchyroll",
-   "jobs_seen": 86,
+   "jobs_seen": 85,
    "matches": 3,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Databricks": {
    "board": "greenhouse:databricks",
-   "jobs_seen": 746,
+   "jobs_seen": 745,
    "matches": 1,
    "ok": true,
    "seconds": 0.5
@@ -182,14 +179,14 @@
   },
   "Disney (Disney Careers site)": {
    "board": "phenom:join.disneycareers.com",
-   "jobs_seen": 440,
+   "jobs_seen": 438,
    "matches": 3,
    "ok": true,
-   "seconds": 15.2
+   "seconds": 15.5
   },
   "DoorDash": {
    "board": "greenhouse:doordashusa",
-   "jobs_seen": 388,
+   "jobs_seen": 389,
    "matches": 8,
    "ok": true,
    "seconds": 0.4
@@ -199,35 +196,35 @@
    "jobs_seen": 78,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Duolingo": {
    "board": "greenhouse:duolingo",
    "jobs_seen": 61,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Electronic Arts": {
    "board": "avature:https://jobs.ea.com/en_US/careers",
    "jobs_seen": 292,
    "matches": 0,
    "ok": true,
-   "seconds": 38.9
+   "seconds": 39.1
   },
   "ElevenLabs": {
    "board": "ashby:elevenlabs",
-   "jobs_seen": 89,
+   "jobs_seen": 87,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Engine": {
    "board": "greenhouse:engine",
    "jobs_seen": 82,
    "matches": 4,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Entertainment Partners": {
    "board": "oracle:eoko.fa.us2.oraclecloud.com",
@@ -241,7 +238,7 @@
    "jobs_seen": 105,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Ethos": {
    "board": "greenhouse:ethoslife",
@@ -284,14 +281,14 @@
    "jobs_seen": 227,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "GoDaddy": {
    "board": "greenhouse:godaddy",
    "jobs_seen": 19,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "GoodRx": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -305,7 +302,7 @@
    "jobs_seen": 18,
    "matches": 0,
    "ok": true,
-   "seconds": 6.7
+   "seconds": 6.6
   },
   "Grafana Labs": {
    "board": "greenhouse:grafanalabs",
@@ -316,7 +313,7 @@
   },
   "Gusto": {
    "board": "greenhouse:gusto",
-   "jobs_seen": 83,
+   "jobs_seen": 82,
    "matches": 0,
    "ok": true,
    "seconds": 0.1
@@ -326,21 +323,21 @@
    "jobs_seen": 87,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Headway": {
    "board": "ashby:headway",
    "jobs_seen": 74,
    "matches": 2,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Hims & Hers": {
    "board": "ashby:hims-and-hers",
    "jobs_seen": 147,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "IMAX": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -359,7 +356,7 @@
   "Intuit": {
    "error": "HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1",
    "ok": false,
-   "seconds": 0.9,
+   "seconds": 1.0,
    "trial": true
   },
   "Jam City": {
@@ -367,14 +364,14 @@
    "jobs_seen": 8,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "LA28": {
    "board": "greenhouse:la28careers",
-   "jobs_seen": 72,
+   "jobs_seen": 74,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Legendary Entertainment": {
    "board": "paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a",
@@ -392,7 +389,7 @@
    "jobs_seen": 26,
    "matches": 0,
    "ok": true,
-   "seconds": 13.1
+   "seconds": 12.6
   },
   "Live Nation": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T19:54Z; read in turn)",
@@ -413,21 +410,21 @@
    "jobs_seen": 141,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Match Group": {
    "board": "lever:matchgroup",
    "jobs_seen": 69,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 3.0
   },
   "Mattel": {
    "board": "smartrecruiters:MattelInc",
-   "jobs_seen": 148,
+   "jobs_seen": 147,
    "matches": 0,
    "ok": true,
-   "seconds": 6.0
+   "seconds": 5.4
   },
   "Mesh": {
    "board": "greenhouse:mesh",
@@ -438,24 +435,24 @@
   },
   "Metropolis": {
    "board": "greenhouse:metropolis",
-   "jobs_seen": 90,
+   "jobs_seen": 94,
    "matches": 1,
    "ok": true,
    "seconds": 0.1
   },
   "Microsoft": {
    "board": "eightfold_pcsx:apply.careers.microsoft.com",
-   "jobs_seen": 43,
+   "jobs_seen": 46,
    "matches": 0,
    "ok": true,
    "rate_limited": true,
    "read": "quick",
-   "seconds": 338.4
+   "seconds": 90.5
   },
   "Moonvalley (Asteria)": {
    "error": "HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai",
    "ok": false,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Motive": {
    "board": "greenhouse:gomotive",
@@ -469,7 +466,7 @@
    "jobs_seen": 262,
    "matches": 6,
    "ok": true,
-   "seconds": 5.8
+   "seconds": 5.7
   },
   "Nametag": {
    "board": "greenhouse:nametag",
@@ -483,8 +480,9 @@
    "jobs_seen": 67,
    "matches": 2,
    "ok": true,
+   "rate_limited": true,
    "read": "quick",
-   "seconds": 13.0
+   "seconds": 111.1
   },
   "Niantic": {
    "board": "ashby:niantic-spatial",
@@ -526,14 +524,14 @@
    "jobs_seen": 76,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Paramount Skydance": {
    "board": "successfactors:careers.paramount.com",
    "jobs_seen": 61,
-   "matches": 0,
+   "matches": 1,
    "ok": true,
-   "seconds": 17.2
+   "seconds": 15.6
   },
   "Perplexity": {
    "board": "ashby:perplexity",
@@ -554,25 +552,25 @@
    "jobs_seen": 174,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Promise Studios": {
    "board": "ashby:promise-studios",
    "jobs_seen": 3,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.0
   },
   "Ramp": {
    "board": "ashby:ramp",
-   "jobs_seen": 179,
+   "jobs_seen": 183,
    "matches": 2,
    "ok": true,
    "seconds": 0.1
   },
   "Reddit": {
    "board": "greenhouse:reddit",
-   "jobs_seen": 176,
+   "jobs_seen": 175,
    "matches": 1,
    "ok": true,
    "seconds": 0.2
@@ -593,17 +591,17 @@
   },
   "Roblox": {
    "board": "greenhouse:roblox",
-   "jobs_seen": 260,
+   "jobs_seen": 258,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Rula": {
    "board": "ashby:rula",
    "jobs_seen": 29,
    "matches": 2,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.0
   },
   "Runway": {
    "board": "ashby:runway-ml",
@@ -613,11 +611,11 @@
    "seconds": 0.1
   },
   "Salesforce": {
-   "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
-   "ok": false,
-   "rotation": true,
-   "seconds": 0.0,
-   "skipped": true
+   "board": "workday:salesforce/External_Career_Site",
+   "jobs_seen": 285,
+   "matches": 2,
+   "ok": true,
+   "seconds": 183.6
   },
   "Samsara": {
    "board": "greenhouse:samsara",
@@ -631,14 +629,14 @@
    "jobs_seen": 152,
    "matches": 1,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "ServiceNow": {
    "board": "smartrecruiters:ServiceNow",
    "jobs_seen": 1,
    "matches": 0,
    "ok": true,
-   "seconds": 5.8
+   "seconds": 5.0
   },
   "ServiceTitan": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-16T09:49Z; read in turn)",
@@ -652,7 +650,7 @@
    "jobs_seen": 1,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.7
   },
   "Snap": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-17T15:47Z; read in turn)",
@@ -694,28 +692,28 @@
    "jobs_seen": 0,
    "matches": 0,
    "ok": true,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Stripe": {
    "board": "greenhouse:stripe",
    "jobs_seen": 742,
    "matches": 8,
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "StubHub": {
    "board": "greenhouse:stubhubinc",
    "jobs_seen": 58,
    "matches": 0,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Toast": {
    "board": "greenhouse:toast",
    "jobs_seen": 306,
    "matches": 0,
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "True Anomaly": {
    "board": "greenhouse:trueanomalyinc",
@@ -750,7 +748,7 @@
    "jobs_seen": 418,
    "matches": 0,
    "ok": true,
-   "seconds": 40.3
+   "seconds": 40.1
   },
   "Udemy (Coursera)": {
    "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true",
@@ -769,14 +767,14 @@
    "jobs_seen": 4,
    "matches": 1,
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Upfront Ventures portfolio jobs": {
    "board": "getro:",
-   "jobs_seen": 72,
+   "jobs_seen": 73,
    "matches": 6,
    "ok": true,
-   "seconds": 9.6
+   "seconds": 9.4
   },
   "VideoAmp": {
    "board": "greenhouse:videoamp",
@@ -815,7 +813,7 @@
   },
   "Waymo": {
    "board": "greenhouse:waymo",
-   "jobs_seen": 315,
+   "jobs_seen": 314,
    "matches": 0,
    "ok": true,
    "seconds": 0.2
@@ -844,15 +842,14 @@
   "Yahoo": {
    "error": "HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs",
    "ok": false,
-   "retry_next_run": true,
-   "seconds": 37.5
+   "seconds": 16.1
   },
   "Yum! Brands / Taco Bell": {
    "board": "oracle:eczd.fa.us2.oraclecloud.com",
    "jobs_seen": 144,
    "matches": 1,
    "ok": true,
-   "seconds": 20.7
+   "seconds": 20.2
   },
   "Zillow": {
    "error": "not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)",
@@ -864,9 +861,9 @@
   "a16z portfolio jobs": {
    "error": "consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__",
    "ok": false,
-   "seconds": 6.4,
+   "seconds": 8.5,
    "trial": true
   }
  },
- "run": "2026-12-19T02:06Z"
+ "run": "2026-12-19T07:51Z"
 }
