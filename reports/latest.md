@@ -1,19 +1,17 @@
-# Job check 2026-12-20T17:43Z
+# Job check 2026-12-20T21:33Z
 
 ## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Closed since last run (1)
+## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 
-## Companies that failed (3)
+## Companies that failed (2)
 
-- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
@@ -23,7 +21,9 @@ Workday refused this run's machine (HTTP 429); first in line next run: ServiceTi
 
 Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Full read due: Microsoft (not complete, tried again next run), Netflix (complete)
+Quick read, newest postings only (finds new roles; closes none): Netflix
+
+Full read due: Microsoft (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
