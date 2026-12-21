@@ -1,34 +1,32 @@
-# Job check 2026-12-21T16:54Z
+# Job check 2026-12-21T23:34Z
 
-## New since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-21+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (3)
+## Companies that failed (4)
 
+- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Netflix: time budget used up (stopped reading to keep the run within its time limit)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday this run: 8 sites read, 0 refused (HTTP 429).
+Workday this run: 1 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Chipotle, Expedia Group, Live Nation, Salesforce, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft
-
-Full read due: Netflix (not complete, tried again next run)
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-18T13:50Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__

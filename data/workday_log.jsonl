@@ -160,3 +160,6 @@
 {"ts": "2026-12-21T16:54Z", "at": "2026-12-21T17:08:44Z", "company": "IMAX", "dc": "wd10", "result": "ok", "seconds": 36.6, "ip": "51.8.146.211", "jobs_seen": 13}
 {"ts": "2026-12-21T16:54Z", "at": "2026-12-21T17:09:21Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 31.7, "ip": "51.8.146.211", "jobs_seen": 3}
 {"ts": "2026-12-21T16:54Z", "at": "2026-12-21T17:09:53Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 122.2, "ip": "51.8.146.211", "jobs_seen": 64}
+{"ts": "2026-12-21T23:34Z", "at": "2026-12-21T23:39:24Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 53.7, "ip": "57.154.6.34", "jobs_seen": 70}
+{"ts": "2026-12-21T23:34Z", "at": "2026-12-21T23:40:18Z", "company": "Zillow", "dc": "wd5", "result": "refused", "seconds": 39.3, "ip": "57.154.6.34", "error": "HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"}
+{"ts": "2026-12-21T23:34Z", "at": "2026-12-21T23:40:58Z", "company": "Chipotle", "dc": "wd5", "result": "refused", "seconds": 16.2, "ip": "57.154.6.34", "error": "HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs"}
