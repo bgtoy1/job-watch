@@ -1,10 +1,9 @@
-# Job check 2026-12-21T01:14Z
+# Job check 2026-12-21T07:16Z
 
-## New since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 
 ## Closed since last run (0)
 
