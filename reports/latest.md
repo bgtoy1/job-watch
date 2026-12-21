@@ -1,37 +1,39 @@
-# Job check 2026-12-21T07:16Z
+# Job check 2026-12-21T16:54Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-21+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (2)
+## Companies that failed (3)
 
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- Netflix: time budget used up (stopped reading to keep the run within its time limit)
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 0 sites read, 2 refused (HTTP 429).
+Workday this run: 8 sites read, 0 refused (HTTP 429).
 
-Workday refused this run's machine (HTTP 429); first in line next run: ServiceTitan, Snap
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Chipotle, Expedia Group, Live Nation, Salesforce, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Quick read, newest postings only (finds new roles; closes none): Microsoft
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Full read due: Netflix (not complete, tried again next run)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-18T13:50Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (124)
+## All open matches (125)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -43,6 +45,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
 | 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-17 | NBCUniversal | [Sr. Director, Content Finance Delivery](https://jobs.smartrecruiters.com/NBCUniversal3/744000167747759) | Universal City, CALIFORNIA, United States | — |
+| 2026-12-17 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
 | 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
 | 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
 | 2026-12-14 | Hasbro | [Sr Manager, Business Strategy](https://job-boards.greenhouse.io/hasbro/jobs/4547708009) | United States | $127–230K |
@@ -53,7 +56,6 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-12-11 | Stripe | [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) | Chicago, Remote | — |
 | 2026-12-10 | Motive | [Senior Director, GTM Strategy & Operations](https://job-boards.greenhouse.io/gomotive/jobs/8981880002) | United States - Remote | $322–403K |
 | 2026-12-10 | Salesforce | [Business Strategy Director (Financial Services, Healthcare & Life Sciences)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Remote/Business-Strategy-Director--Financial-Services--Healthcare---Life-Sciences-_JR365063) | 8 Locations; Indiana - Remote; Massachusetts - Remote; Calif | $238–345K |
-| 2026-12-09 | Disney (Disney Careers site) | [General Manager, Disney Accelerator](https://join.disneycareers.com/global/en/job/10165278/general-manager-disney-accelerator) | Glendale, CA, USA | — |
 | 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-08 | Notion | [Central Sales Strategy & Operations Lead](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) | San Francisco, California; New York, New York; Remote | $190–235K |
 | 2026-12-08 | Affirm | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Remote US | $165–225K |
@@ -75,9 +77,9 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
+| 2026-11-21+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 | 2026-11-20 | Ethos | [Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8922155002) | Remote US | $162–287K |
 | 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
-| 2026-11-20 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
 | 2026-11-19 | DoorDash | [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chica | $170–250K |
 | 2026-11-18+ | Zillow | [Director, Workforce Planning](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Workforce-Planning_P751529-1) | Remote-USA | — |
 | 2026-11-18 | Riot Games | [Director, Insights - Central Product Insights](https://www.riotgames.com/en/work-with-us/job/8394524?gh_jid=8394524) | Los Angeles, USA | — |
@@ -86,6 +88,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-11-17 | OpenAI | [Strategy & Operations Lead, France](https://jobs.ashbyhq.com/openai/5899e8d5-132f-40b3-9ff6-37830644743f) | Paris, France; Remote | — |
 | 2026-11-17 | Upfront Ventures portfolio jobs | [VP, Strategic Finance & Planning (Reveleer)](https://reveleer.breezy.hr/p/0a14e4270d31-vp-strategic-finance-planning) | glendale, ca, usa | — |
 | 2026-11-17 | Motive | [Director, Product Finance](https://job-boards.greenhouse.io/gomotive/jobs/8941487002) | United States - Remote | $175–241K |
+| 2026-11-17 | Disney (Disney Careers site) | [General Manager, Disney Accelerator](https://join.disneycareers.com/global/en/job/10165278/general-manager-disney-accelerator) | Glendale, CA, USA | — |
 | 2026-11-16 | Coinbase | [Chief of Staff, CTO](https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768) | Remote - USA | $212–250K |
 | 2026-11-16 | DoorDash | [Senior Manager, Audience Insights](https://job-boards.greenhouse.io/doordashusa/jobs/8392708) | Seattle, WA; Los Angeles, CA, Chicago, IL; Austin, TX; Denve | $160–235K |
 | 2026-11-13 | Perplexity | [Head of Pipeline Operations](https://jobs.ashbyhq.com/Perplexity/0ddf1b9a-9875-445c-a78f-f033d023a34a) | San Francisco; Austin; New York City; Remote | $225–275K |
