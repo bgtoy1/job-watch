@@ -1,32 +1,34 @@
-# Job check 2026-12-21T23:34Z
+# Job check 2026-12-22T06:40Z
 
-## New since last run (0)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-
-## Closed since last run (0)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-01 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | $122–255K |
+| 2026-09-25 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | — |
 
-## Companies that failed (4)
+## Closed since last run (2)
 
-- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-11-01 | ElevenLabs | [Finance Systems Lead](https://jobs.ashbyhq.com/ElevenLabs/a435a526-e2b3-4fcf-a732-0e70864178bb) | United Kingdom; Belgium; Poland; France; Remote | — |
+| 2026-12-08 | GitLab | [Director, Ecosystem Operations](https://job-boards.greenhouse.io/gitlab/jobs/8976546002) | Remote, United States | $168–286K |
+
+## Companies that failed (2)
+
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday this run: 1 sites read, 2 refused (HTTP 429).
+Workday this run: 6 sites read, 0 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
+Workday sites waiting their turn (read oldest first while Workday accepts the run): CAA, Cast & Crew, Chipotle, Fox, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Zillow
 
-Full read due: Microsoft (complete), Netflix (complete)
+Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-18T13:50Z; read in turn)
+- Expedia Group: OK via workday:expedia/search, 72 postings read, 0 match
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
@@ -57,7 +59,6 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-08 | Notion | [Central Sales Strategy & Operations Lead](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) | San Francisco, California; New York, New York; Remote | $190–235K |
 | 2026-12-08 | Affirm | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Remote US | $165–225K |
-| 2026-12-08 | GitLab | [Director, Ecosystem Operations](https://job-boards.greenhouse.io/gitlab/jobs/8976546002) | Remote, United States | $168–286K |
 | 2026-12-08 | Tubi | [Director, Creator Operations](https://job-boards.greenhouse.io/tubitv/jobs/8460804) | Los Angeles, CA; New York, NY (Hybrid) | $180–257K |
 | 2026-12-08 | NBCUniversal | [Vice President, Cyber Defense Operations](https://jobs.smartrecruiters.com/NBCUniversal3/744000166025859) | Orlando, Florida, United States; Remote | — |
 | 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
@@ -65,9 +66,10 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-12-04 | OpenAI | [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) | San Francisco; Remote | $216–240K |
 | 2026-12-03 | Hims & Hers | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | US - Remote | $200–250K |
 | 2026-12-03 | DoorDash | [Director, Marketplace Pricing & Affordability Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402907) | San Francisco, CA; New York, NY; Los Angeles, CA; Chicago, I | $197–290K |
+| 2026-12-02 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | — |
 | 2026-12-01 | Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f) | New York, New York; Remote | $230–270K |
 | 2026-12-01 | DoorDash | [Senior Manager, New Verticals - Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8434445) | New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, C | $170–250K |
-| 2026-12-01 | Yahoo | [Sr. Director, Business & Product Operations](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697) | United States of America | $150–326K |
+| 2026-12-01 | Yahoo | [Senior Manager, Partner Enablement – DSP Business Development](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1) | United States of America | $122–255K |
 | 2026-11-30 | OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178) | San Francisco; Remote | $234–260K |
 | 2026-11-30 | Netflix | [Senior Manager, Post Services  - UCAN Operations](https://explore.jobs.netflix.net/careers/job/790319717521) | Los Angeles,California,United States of America | — |
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
@@ -100,7 +102,6 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-11-04 | Rula | [Head of Provider Growth Strategy & Operations](https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c) | Remote - United States | $259–307K |
 | 2026-11-03 | Ramp | [Senior Manager, Customer Experience Strategy & Operations](https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803) | New York, NY (HQ); San Francisco, CA; Remote (US) | $175–250K |
 | 2026-11-03 | Netflix | [Product Operations Lead: Core Discovery](https://explore.jobs.netflix.net/careers/job/790319295260) | Remote, United States | — |
-| 2026-11-01 | ElevenLabs | [Finance Systems Lead](https://jobs.ashbyhq.com/ElevenLabs/a435a526-e2b3-4fcf-a732-0e70864178bb) | United Kingdom; Belgium; Poland; France; Remote | — |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Insights & Analytics](https://stripe.com/jobs/search?gh_jid=8234710) | Remote US | — |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Product Strategy](https://stripe.com/jobs/search?gh_jid=8248415) | US-Remote | — |
 | 2026-10-29 | NBCUniversal | [Director, Sales Planning & Administration](https://jobs.smartrecruiters.com/NBCUniversal3/744000158606017) | Universal City, CALIFORNIA, United States | — |
@@ -141,6 +142,7 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-10-02 | Coinbase | [Corporate Development Senior Manager](https://www.coinbase.com/careers/positions/8238602?gh_jid=8238602) | Remote - USA | $230–271K |
 | 2026-10-02 | Reddit | [Strategic Finance Senior Manager](https://job-boards.greenhouse.io/reddit/jobs/8244067) | Remote - United States | $180–252K |
 | 2026-09-25 | Engine | [Senior Director, Workforce Transformation](https://job-boards.greenhouse.io/engine/jobs/7990038003) | Remote - US | $225–270K |
+| 2026-09-25 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | — |
 | 2026-09-23 | Nirvana Insurance | [Head of Finance](https://jobs.ashbyhq.com/nirvana/8b4a0a29-4cc9-4fac-a78f-41d974fb82b8) | Remote | $200–280K |
 | 2026-09-23 | DoorDash | [Director, New Growth Bets - Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8209572) | New York City, NY; San Francisco, CA; San Jose, CA; Austin,  | $197–290K |
 | 2026-09-17 | Netflix | [Product Manager, Ads (Billing and Finance)](https://explore.jobs.netflix.net/careers/job/790318527356) | Los Angeles,California,United States of America; Seattle,Was | — |
