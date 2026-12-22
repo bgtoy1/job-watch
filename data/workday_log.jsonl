@@ -175,3 +175,6 @@
 {"ts": "2026-12-22T14:58Z", "at": "2026-12-22T15:11:13Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 117.1, "ip": "52.165.63.51", "jobs_seen": 129}
 {"ts": "2026-12-22T14:58Z", "at": "2026-12-22T15:13:10Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 124.0, "ip": "52.165.63.51", "jobs_seen": 128}
 {"ts": "2026-12-22T14:58Z", "at": "2026-12-22T15:15:15Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 118.0, "ip": "52.165.63.51", "jobs_seen": 64}
+{"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:55:56Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 195.2, "ip": "13.83.107.147", "jobs_seen": 205}
+{"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:59:11Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "refused", "seconds": 27.4, "ip": "13.83.107.147", "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"}
+{"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:59:39Z", "company": "WME / Endeavor", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "13.83.107.147", "error": "HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs"}
