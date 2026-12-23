@@ -1,47 +1,50 @@
-# Job check 2026-12-23T08:45Z
+# Job check 2026-12-23T16:35Z
 
-## New since last run (1)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-23 | OpenAI | [Head of AI Transformation, APAC](https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3) | Singapore; Remote | — |
-
-## Closed since last run (1)
+## New since last run (3)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-11-27 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
+| 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
+| 2026-12-18 | CAA | [Director/VP Business Development](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/Director-VP-Business-Development_JR9657) | 2 Locations; New York, NY; Los Angeles, CA | — |
+| 2026-11-23+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
+
+## Closed since last run (0)
+
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
 
 ## Companies that failed (2)
 
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 6 sites read, 0 refused (HTTP 429).
+Workday this run: 9 sites read, 0 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Fox, GoodRx, IMAX, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Workiva, Yahoo, Zillow
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, Chipotle, Expedia Group, Live Nation, Salesforce, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
 Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: OK via workday:expedia/search, 74 postings read, 0 match
+- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-23T08:45Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (117)
+## All open matches (120)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-23 | OpenAI | [Head of AI Transformation, APAC](https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3) | Singapore; Remote | — |
+| 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
 | 2026-12-22 | AEG | [VP Technology Operations](https://job-boards.greenhouse.io/aegworldwide/jobs/8984564002) | Los Angeles, CA | $260–290K |
 | 2026-12-18 | Headway | [Manager/Senior Manager, Corporate Finance & Strategy](https://jobs.ashbyhq.com/headway/a6071a97-4a7d-4094-93ea-7b2f86a6a067) | Remote | $152–225K |
 | 2026-12-18 | Headway | [Manager/Senior Manager, Product Finance](https://jobs.ashbyhq.com/headway/ac192a12-8362-4a0b-bdc0-d4001476b7b0) | Remote | $152–225K |
 | 2026-12-18 | OpenAI | [Head of Vendor Operations and Workforce Management](https://jobs.ashbyhq.com/openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e) | San Francisco; Remote | $279–310K |
 | 2026-12-18 | LA28 | [Senior Vice President, Games Logistics and Services Operations](https://job-boards.greenhouse.io/la28careers/jobs/8238714003) | Los Angeles, California, United States | $227–341K |
 | 2026-12-18 | Stripe | [Head of AMER Deal Strategy](https://stripe.com/jobs/search?gh_jid=8498667) | US | — |
+| 2026-12-18 | CAA | [Director/VP Business Development](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/Director-VP-Business-Development_JR9657) | 2 Locations; New York, NY; Los Angeles, CA | — |
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
 | 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
 | 2026-12-17 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
@@ -72,6 +75,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
+| 2026-11-23+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 | 2026-11-23+ | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | — |
 | 2026-11-23+ | Zillow | [Director, Workforce Planning](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Workforce-Planning_P751529-1) | Remote-USA | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |

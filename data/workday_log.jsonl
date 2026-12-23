@@ -188,3 +188,12 @@
 {"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:57:00Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 134.4, "ip": "128.24.161.18", "jobs_seen": 67}
 {"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:59:15Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 163.8, "ip": "128.24.161.18", "jobs_seen": 308}
 {"ts": "2026-12-23T08:45Z", "at": "2026-12-23T09:02:00Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 116.9, "ip": "128.24.161.18", "jobs_seen": 128}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:40:30Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 144.2, "ip": "172.172.203.97", "jobs_seen": 133}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:42:54Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 121.8, "ip": "172.172.203.97", "jobs_seen": 64}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:44:57Z", "company": "CAA", "dc": "wd1", "result": "ok", "seconds": 146.4, "ip": "172.172.203.97", "jobs_seen": 104}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:47:24Z", "company": "ServiceTitan", "dc": "wd1", "result": "ok", "seconds": 33.2, "ip": "172.172.203.97", "jobs_seen": 0}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:47:58Z", "company": "GoodRx", "dc": "wd1", "result": "ok", "seconds": 32.6, "ip": "172.172.203.97", "jobs_seen": 0}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:48:31Z", "company": "IMAX", "dc": "wd10", "result": "ok", "seconds": 36.5, "ip": "172.172.203.97", "jobs_seen": 13}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:49:08Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 31.5, "ip": "172.172.203.97", "jobs_seen": 5}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:49:40Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 53.1, "ip": "172.172.203.97", "jobs_seen": 70}
+{"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:50:34Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 228.3, "ip": "172.172.203.97", "jobs_seen": 203}
