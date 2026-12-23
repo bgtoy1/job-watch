@@ -182,3 +182,9 @@
 {"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:29:33Z", "company": "Chipotle", "dc": "wd5", "result": "ok", "seconds": 300.1, "ip": "48.214.53.84", "jobs_seen": 165, "cut_short": true}
 {"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:34:34Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 151.2, "ip": "48.214.53.84", "jobs_seen": 66}
 {"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:37:06Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 207.6, "ip": "48.214.53.84", "jobs_seen": 206}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:50:54Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 183.2, "ip": "128.24.161.18", "jobs_seen": 279}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:53:58Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 81.9, "ip": "128.24.161.18", "jobs_seen": 74}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:55:20Z", "company": "Warner Music Group", "dc": "wd1", "result": "ok", "seconds": 99.7, "ip": "128.24.161.18", "jobs_seen": 59}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:57:00Z", "company": "Universal Music Group", "dc": "wd5", "result": "ok", "seconds": 134.4, "ip": "128.24.161.18", "jobs_seen": 67}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T08:59:15Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 163.8, "ip": "128.24.161.18", "jobs_seen": 308}
+{"ts": "2026-12-23T08:45Z", "at": "2026-12-23T09:02:00Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "ok", "seconds": 116.9, "ip": "128.24.161.18", "jobs_seen": 128}
