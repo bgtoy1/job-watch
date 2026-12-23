@@ -197,3 +197,5 @@
 {"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:49:08Z", "company": "Cast & Crew", "dc": "wd503", "result": "ok", "seconds": 31.5, "ip": "172.172.203.97", "jobs_seen": 5}
 {"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:49:40Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 53.1, "ip": "172.172.203.97", "jobs_seen": 70}
 {"ts": "2026-12-23T16:35Z", "at": "2026-12-23T16:50:34Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 228.3, "ip": "172.172.203.97", "jobs_seen": 203}
+{"ts": "2026-12-23T21:55Z", "at": "2026-12-23T22:00:27Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "refused", "seconds": 43.3, "ip": "20.51.198.212", "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"}
+{"ts": "2026-12-23T21:55Z", "at": "2026-12-23T22:01:11Z", "company": "Yahoo", "dc": "wd5", "result": "refused", "seconds": 16.1, "ip": "20.51.198.212", "error": "HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs"}

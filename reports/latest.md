@@ -1,38 +1,41 @@
-# Job check 2026-12-23T16:35Z
+# Job check 2026-12-23T21:55Z
 
-## New since last run (3)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
-| 2026-12-18 | CAA | [Director/VP Business Development](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/Director-VP-Business-Development_JR9657) | 2 Locations; New York, NY; Los Angeles, CA | — |
-| 2026-11-23+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
+| 2026-12-08 | GitLab | [Director, Ecosystem Operations](https://job-boards.greenhouse.io/gitlab/jobs/8976546002) | Remote, United States | $168–286K |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (2)
+## Companies that failed (5)
 
+- Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
+- Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
+- Microsoft: time budget used up (stopped reading to keep the run within its time limit)
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 9 sites read, 0 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, Chipotle, Expedia Group, Live Nation, Salesforce, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday refused this run's machine (HTTP 429); first in line next run: Sony Corporation of America, Yahoo
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Zillow
+
+Full read due: Microsoft (not complete, tried again next run), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-23T08:45Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-23T08:45Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (120)
+## All open matches (121)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -60,6 +63,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-12-09 | NBCUniversal | [Director, Peacock Multiplatform Strategy & Planning](https://jobs.smartrecruiters.com/NBCUniversal3/744000166289789) | Universal City, CA, United States | — |
 | 2026-12-08 | Notion | [Central Sales Strategy & Operations Lead](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) | San Francisco, California; New York, New York; Remote | $190–235K |
 | 2026-12-08 | Affirm | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Remote US | $165–225K |
+| 2026-12-08 | GitLab | [Director, Ecosystem Operations](https://job-boards.greenhouse.io/gitlab/jobs/8976546002) | Remote, United States | $168–286K |
 | 2026-12-08 | Tubi | [Director, Creator Operations](https://job-boards.greenhouse.io/tubitv/jobs/8460804) | Los Angeles, CA; New York, NY (Hybrid) | $180–257K |
 | 2026-12-08 | NBCUniversal | [Vice President, Cyber Defense Operations](https://jobs.smartrecruiters.com/NBCUniversal3/744000166025859) | Orlando, Florida, United States; Remote | — |
 | 2026-12-07 | OpenAI | [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) | San Francisco; Seattle; Remote | $347–385K |
