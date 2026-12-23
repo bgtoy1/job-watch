@@ -178,3 +178,7 @@
 {"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:55:56Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 195.2, "ip": "13.83.107.147", "jobs_seen": 205}
 {"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:59:11Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "refused", "seconds": 27.4, "ip": "13.83.107.147", "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"}
 {"ts": "2026-12-22T20:50Z", "at": "2026-12-22T20:59:39Z", "company": "WME / Endeavor", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "13.83.107.147", "error": "HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs"}
+{"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:27:04Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 148.8, "ip": "48.214.53.84", "jobs_seen": 201}
+{"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:29:33Z", "company": "Chipotle", "dc": "wd5", "result": "ok", "seconds": 300.1, "ip": "48.214.53.84", "jobs_seen": 165, "cut_short": true}
+{"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:34:34Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 151.2, "ip": "48.214.53.84", "jobs_seen": 66}
+{"ts": "2026-12-23T01:22Z", "at": "2026-12-23T01:37:06Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 207.6, "ip": "48.214.53.84", "jobs_seen": 206}
