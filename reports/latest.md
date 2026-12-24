@@ -1,43 +1,40 @@
-# Job check 2026-12-24T02:35Z
+# Job check 2026-12-24T10:16Z
 
-## New since last run (3)
-
-| Posted | Company | Role | Location | Base |
-|---|---|---|---|---|
-| 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco; Remote | $347–405K |
-| 2026-11-24 | OpenAI | [Head of AI Transformation, US East](https://jobs.ashbyhq.com/openai/69da58b8-4d52-4e67-b1a7-d12326910c68) | New York City; Remote | $347–405K |
-| 2026-11-03 | OpenAI | [Head of AI Transformation, US West](https://jobs.ashbyhq.com/openai/8d332d03-1f38-40e3-85be-b4c99231a896) | San Francisco; Remote | $347–405K |
-
-## Closed since last run (0)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (5)
+## Closed since last run (1)
 
-- Chipotle: time budget used up (stopped reading to keep the run within its time limit)
+| Posted | Company | Role | Location | Base |
+|---|---|---|---|---|
+| 2026-08-31 | OpenAI | [Cyber Operations Lead, Critical Harm Operations](https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3) | San Francisco; Remote | $252–335K |
+
+## Companies that failed (4)
+
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 4 sites read, 0 refused (HTTP 429).
+Workday this run: 0 sites read, 2 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva
+Workday refused this run's machine (HTTP 429); first in line next run: Universal Music Group, Workiva
 
-Quick read, newest postings only (finds new roles; closes none): Netflix
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Yahoo, Zillow
 
-Full read due: Microsoft (complete)
+Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-23T08:45Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-23T08:45Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (122)
+## All open matches (121)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -82,8 +79,8 @@ Full read due: Microsoft (complete)
 | 2026-11-30 | Salesforce | [Senior Manager, GTM Growth Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Manager--GTM-Growth-Strategy_JR362015) | 9 Locations; California - San Francisco; Illinois - Chicago; | $180–248K |
 | 2026-11-25 | Ramp | [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ); Remote | $200–275K |
 | 2026-11-24+ | Zillow | [Director, Workforce Planning](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Workforce-Planning_P751529-1) | Remote-USA | — |
-| 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-24 | OpenAI | [Head of AI Transformation, US East](https://jobs.ashbyhq.com/openai/69da58b8-4d52-4e67-b1a7-d12326910c68) | New York City; Remote | $347–405K |
+| 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
 | 2026-11-23+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 | 2026-11-23+ | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
@@ -106,9 +103,9 @@ Full read due: Microsoft (complete)
 | 2026-11-09 | IMAX | [VP, Strategic Planning & Business Development](https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116) | Playa Vista, California | $256–313K |
 | 2026-11-05 | Upfront Ventures portfolio jobs | [Head of Provider Growth Strategy & Operations (Rula)](https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c) | United States; Remote; Remote | $248–294K |
 | 2026-11-04 | Rula | [Head of Provider Growth Strategy & Operations](https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c) | Remote - United States | $259–307K |
+| 2026-11-03 | OpenAI | [Head of AI Transformation, US West](https://jobs.ashbyhq.com/openai/8d332d03-1f38-40e3-85be-b4c99231a896) | San Francisco; Remote | $347–405K |
 | 2026-11-03 | Ramp | [Senior Manager, Customer Experience Strategy & Operations](https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803) | New York, NY (HQ); San Francisco, CA; Remote (US) | $175–250K |
 | 2026-11-03 | Netflix | [Product Operations Lead: Core Discovery](https://explore.jobs.netflix.net/careers/job/790319295260) | Remote, United States | — |
-| 2026-11-03 | OpenAI | [Head of AI Transformation, US West](https://jobs.ashbyhq.com/openai/8d332d03-1f38-40e3-85be-b4c99231a896) | San Francisco; Remote | $347–405K |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Insights & Analytics](https://stripe.com/jobs/search?gh_jid=8234710) | Remote US | — |
 | 2026-10-30 | Stripe | [Startup Products Strategy & Operations, Product Strategy](https://stripe.com/jobs/search?gh_jid=8248415) | US-Remote | — |
 | 2026-10-29 | NBCUniversal | [Director, Sales Planning & Administration](https://jobs.smartrecruiters.com/NBCUniversal3/744000158606017) | Universal City, CALIFORNIA, United States | — |
@@ -151,7 +148,6 @@ Full read due: Microsoft (complete)
 | 2026-09-14 | Stripe | [Strategy & Operations, Infrastructure](https://stripe.com/jobs/search?gh_jid=8171095) | Remote US | — |
 | 2026-09-01 | Perplexity | [Strategic Finance Lead - Compute](https://jobs.ashbyhq.com/Perplexity/39250c5d-1670-4a63-8a66-bfd495c85e6f) | San Francisco; Remote | $190–240K |
 | 2026-08-31 | Notion | [GTM Compensation Lead, Commercial Operations](https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f) | San Francisco, California; New York, New York; Remote | $230–257K |
-| 2026-08-31 | OpenAI | [Cyber Operations Lead, Critical Harm Operations](https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3) | San Francisco; Remote | $252–335K |
 | 2026-08-28 | OpenAI | [Safety Response Operations Lead](https://jobs.ashbyhq.com/openai/91653d95-27fc-44bd-bbb3-7078fd6a5718) | San Francisco; Remote | $252–280K |
 | 2026-08-27 | Engine | [Senior Director, Client Operations](https://job-boards.greenhouse.io/engine/jobs/7931252003) | Remote - US | $192–266K |
 | 2026-08-27 | Stripe | [Strategic Business Performance, Central Strategy & Operations](https://stripe.com/jobs/search?gh_jid=8155580) | US-Chicago, US-Remote, US-Seattle, US-San Francisco | — |

@@ -204,3 +204,5 @@
 {"ts": "2026-12-24T02:35Z", "at": "2026-12-24T02:46:10Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 174.5, "ip": "9.234.13.246", "jobs_seen": 200}
 {"ts": "2026-12-24T02:35Z", "at": "2026-12-24T02:49:05Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 215.3, "ip": "9.234.13.246", "jobs_seen": 209}
 {"ts": "2026-12-24T02:35Z", "at": "2026-12-24T02:52:41Z", "company": "Chipotle", "dc": "wd5", "result": "failed", "seconds": 298.5, "ip": "9.234.13.246", "error": "time budget used up (stopped reading to keep the run within its time limit)"}
+{"ts": "2026-12-24T10:16Z", "at": "2026-12-24T10:21:00Z", "company": "Workiva", "dc": "wd503", "result": "refused", "seconds": 71.0, "ip": "52.159.244.164", "error": "HTTP 429 for https://workiva.wd503.myworkdayjobs.com/wday/cxs/workiva/careers/jobs"}
+{"ts": "2026-12-24T10:16Z", "at": "2026-12-24T10:22:12Z", "company": "Universal Music Group", "dc": "wd5", "result": "refused", "seconds": 16.1, "ip": "52.159.244.164", "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs"}
