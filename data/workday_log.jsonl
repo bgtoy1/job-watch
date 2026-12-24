@@ -210,3 +210,9 @@
 {"ts": "2026-12-24T17:17Z", "at": "2026-12-24T17:24:21Z", "company": "Universal Music Group", "dc": "wd5", "result": "refused", "seconds": 16.3, "ip": "172.203.181.65", "error": "HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs"}
 {"ts": "2026-12-24T17:17Z", "at": "2026-12-24T17:24:38Z", "company": "Live Nation", "dc": "wd503", "result": "ok", "seconds": 192.1, "ip": "172.203.181.65", "jobs_seen": 308}
 {"ts": "2026-12-24T17:17Z", "at": "2026-12-24T17:27:50Z", "company": "Warner Bros. Discovery", "dc": "wd5", "result": "refused", "seconds": 82.0, "ip": "172.203.181.65", "error": "HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T22:55:18Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 182.9, "ip": "4.150.182.94", "jobs_seen": 280}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T22:58:22Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 73.8, "ip": "4.150.182.94", "jobs_seen": 68}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T22:59:36Z", "company": "Warner Music Group", "dc": "wd1", "result": "ok", "seconds": 109.0, "ip": "4.150.182.94", "jobs_seen": 59}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:01:26Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 139.4, "ip": "4.150.182.94", "jobs_seen": 133}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:03:46Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 112.0, "ip": "4.150.182.94", "jobs_seen": 64}
+{"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:05:38Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 53.0, "ip": "4.150.182.94", "jobs_seen": 70}
