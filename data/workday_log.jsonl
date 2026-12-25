@@ -221,3 +221,5 @@
 {"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:14:14Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 150.7, "ip": "20.115.78.60", "jobs_seen": 66}
 {"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:16:45Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 169.0, "ip": "20.115.78.60", "jobs_seen": 197}
 {"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:19:35Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 226.6, "ip": "20.115.78.60", "jobs_seen": 211}
+{"ts": "2026-12-25T10:25Z", "at": "2026-12-25T10:30:38Z", "company": "Sony Corporation of America", "dc": "wd1", "result": "refused", "seconds": 16.3, "ip": "134.33.79.79", "error": "HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"}
+{"ts": "2026-12-25T10:25Z", "at": "2026-12-25T10:30:55Z", "company": "Chipotle", "dc": "wd5", "result": "refused", "seconds": 77.9, "ip": "134.33.79.79", "error": "HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs"}
