@@ -216,3 +216,8 @@
 {"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:01:26Z", "company": "Snap", "dc": "wd1", "result": "ok", "seconds": 139.4, "ip": "4.150.182.94", "jobs_seen": 133}
 {"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:03:46Z", "company": "Sony Pictures", "dc": "wd1", "result": "ok", "seconds": 112.0, "ip": "4.150.182.94", "jobs_seen": 64}
 {"ts": "2026-12-24T22:50Z", "at": "2026-12-24T23:05:38Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 53.0, "ip": "4.150.182.94", "jobs_seen": 70}
+{"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:08:10Z", "company": "Fox", "dc": "wd1", "result": "ok", "seconds": 224.6, "ip": "20.115.78.60", "jobs_seen": 202}
+{"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:11:56Z", "company": "CAA", "dc": "wd1", "result": "ok", "seconds": 137.6, "ip": "20.115.78.60", "jobs_seen": 104}
+{"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:14:14Z", "company": "Yahoo", "dc": "wd5", "result": "ok", "seconds": 150.7, "ip": "20.115.78.60", "jobs_seen": 66}
+{"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:16:45Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 169.0, "ip": "20.115.78.60", "jobs_seen": 197}
+{"ts": "2026-12-25T03:03Z", "at": "2026-12-25T03:19:35Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 226.6, "ip": "20.115.78.60", "jobs_seen": 211}
