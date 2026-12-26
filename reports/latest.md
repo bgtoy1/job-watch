@@ -1,9 +1,10 @@
-# Job check 2026-12-26T02:57Z
+# Job check 2026-12-26T09:52Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 
 ## Closed since last run (0)
 
@@ -33,10 +34,11 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (120)
+## All open matches (121)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco; Remote | $347–405K |
 | 2026-12-23 | OpenAI | [Head of AI Transformation, APAC](https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3) | Singapore; Remote | — |
 | 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
