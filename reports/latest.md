@@ -1,4 +1,4 @@
-# Job check 2026-12-26T16:20Z
+# Job check 2026-12-26T20:50Z
 
 ## New since last run (0)
 
@@ -23,7 +23,7 @@ Workday refused this run's machine (HTTP 429); first in line next run: Chipotle,
 
 Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
