@@ -1,43 +1,39 @@
-# Job check 2026-12-27T14:30Z
+# Job check 2026-12-27T19:42Z
 
-## New since last run (0)
+## New since last run (2)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-11-23 | Snap | [Senior Manager, Corporate Development](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Francisco-California/Senior-Manager--Corporate-Development_R0047576-1) | 3 Locations; San Francisco, California; New York, New York;  | $229–343K |
+| 2026-10-21 | Warner Bros. Discovery | [Senior Director, Enterprise Technology Finance Solutions](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/CA-Burbank-Bldg-700-Second-Century-Tower-1/Senior-Director--Enterprise-Technology-Finance-Solutions--SAP-Financial-Solutions-_R000101446) | 2 Locations; CA Burbank Bldg. 700, Second Century, Tower 1;  | $177–329K |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (8)
+## Companies that failed (4)
 
-- Adobe: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- CAA: HTTP 429 for https://caa.wd1.myworkdayjobs.com/wday/cxs/caa/Careers/jobs
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
-- Fox: HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday this run: 1 sites read, 4 refused (HTTP 429).
+Workday this run: 5 sites read, 0 refused (HTTP 429).
 
-Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: Salesforce
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Yahoo, Zillow
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo
-
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Full read due: Microsoft (complete), Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-27T07:09Z; read in turn)
+- Expedia Group: FAILED: not read this run (Workday time for this run used; last tried 2026-12-27T07:09Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (122)
+## All open matches (124)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
@@ -85,8 +81,8 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-11-24+ | Sony Pictures | [Director, Financial Planning & Analysis – Youtube & Social Platforms](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Financial-Planning---Analysis---Youtube---Social-Platforms_JR114718-1) | Culver City, California | — |
 | 2026-11-24 | OpenAI | [Head of AI Transformation, US East](https://jobs.ashbyhq.com/openai/69da58b8-4d52-4e67-b1a7-d12326910c68) | New York City; Remote | $347–405K |
 | 2026-11-24 | NBCUniversal | [Director, Comms Strategy & Performance](https://jobs.smartrecruiters.com/NBCUniversal3/744000163375769) | Universal City, CALIFORNIA, United States | — |
-| 2026-11-23+ | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | — |
 | 2026-11-23 | OpenAI | [Sr Structured Finance Execution Lead](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) | San Francisco; Remote | $325–405K |
+| 2026-11-23 | Snap | [Senior Manager, Corporate Development](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Francisco-California/Senior-Manager--Corporate-Development_R0047576-1) | 3 Locations; San Francisco, California; New York, New York;  | $229–343K |
 | 2026-11-20 | Ethos | [Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8922155002) | Remote US | $162–287K |
 | 2026-11-20 | Netflix | [Program Manager, Operations (Human Data Operations)](https://explore.jobs.netflix.net/careers/job/790319608444) | Remote, United States | — |
 | 2026-11-19 | DoorDash | [Senior Manager, Dasher & Logistics Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8402171) | New York City, NY; San Francisco, CA; Los Angeles, CA; Chica | $170–250K |
@@ -116,6 +112,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-10-27 | Crunchyroll | [Senior Director, Membership Strategy](https://boards.greenhouse.io/crunchyroll/jobs/8328077?gh_jid=8328077) | Los Angeles, California, United States | $228–285K |
 | 2026-10-27 | NBCUniversal | [VP, Production Finance - DreamWorks](https://jobs.smartrecruiters.com/NBCUniversal3/744000158135959) | Glendale, CALIFORNIA, United States | — |
 | 2026-10-26 | Chainguard | [Strategy & Operations Senior Manager, Security and Technology](https://job-boards.greenhouse.io/chainguard/jobs/4708770006) | United States - Remote | $200–235K |
+| 2026-10-26 | Universal Music Group | [Senior Director, Finance Insights and Reporting](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Senior-Director--Global-Insights-and-Reporting_UMG-27895) | Santa Monica, California | $202–265K |
 | 2026-10-25 | Grafana Labs | [Senior Director, Corporate FP&A | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004) | United States (Remote) | $268–322K |
 | 2026-10-23 | True Anomaly | [VP, FP&A and Program Finance](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5265137007) | Denver, CO; Long Beach, CA | $300–360K |
 | 2026-10-23 | Netflix | [Director, FP&A, Content](https://explore.jobs.netflix.net/careers/job/790319098004) | Los Angeles,California,United States of America | — |
@@ -123,6 +120,7 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 | 2026-10-21 | AEG | [Sr. Director, Business Development - AXS](https://job-boards.greenhouse.io/aegworldwide/jobs/8906432002) | Los Angeles, CA | — |
 | 2026-10-21 | AXS | [Sr. Director, Business Development](https://job-boards.greenhouse.io/axs/jobs/8861853002) | Los Angeles, CA | — |
 | 2026-10-21 | Mesh | [Director, Strategic Finance & Operations](https://job-boards.greenhouse.io/mesh/jobs/5460501008) | United States - Remote | $220–250K |
+| 2026-10-21 | Warner Bros. Discovery | [Senior Director, Enterprise Technology Finance Solutions](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/CA-Burbank-Bldg-700-Second-Century-Tower-1/Senior-Director--Enterprise-Technology-Finance-Solutions--SAP-Financial-Solutions-_R000101446) | 2 Locations; CA Burbank Bldg. 700, Second Century, Tower 1;  | $177–329K |
 | 2026-10-20 | OpenAI | [Head of Business Development, LATAM](https://jobs.ashbyhq.com/openai/3a24a9a2-47e1-427c-ac76-81b5c59b638b) | São Paulo; Remote | — |
 | 2026-10-20 | GitLab | [Corporate Development Director](https://job-boards.greenhouse.io/gitlab/jobs/8872259002) | Remote, United States | $168–286K |
 | 2026-10-20 | Metropolis | [Director, Engineering Operations & Strategy](https://job-boards.greenhouse.io/metropolis/jobs/8036057003) | Los Angeles, California, United States | $220–260K |
