@@ -99,12 +99,82 @@ WORKDAY_MINUTES = 12
 LOW_PRIORITY_DELAY_HOURS = 24
 
 
-def rotation_key(c, rotation):
+# Unsticking the Workday queue (2026-12-26). From Dec 25 03:03 to Dec 26 20:50 UTC, 7 runs in a row tried only
+# Sony Corporation of America and Chipotle: both refused, so each run stopped after 2 refusals, both kept their
+# place at the front, and the other 19 sites went unread for about 2 days. Three rules fix this:
+# - WORKDAY_HOLD_RUNS: a site refused in a run where nothing read keeps its front place only until it has been
+#   refused that many times in a row; after that it goes to the back like any other site.
+# - Check site: when a run reaches WORKDAY_429_LIMIT refusals, it tries one more site with a good recent record
+#   (pick_control) before giving up. If that site reads, the machine is fine and the refusals were the sites'
+#   own, so the refused sites go to the back and the run keeps reading. If it is refused too, the run stops.
+# - Chronic refusers: a site refused at least CHRONIC_REFUSALS times in its last CHRONIC_WINDOW attempts
+#   (Chipotle: 15 of 16) queues as if tried CHRONIC_DELAY_HOURS later, so it gets a turn about every 2 days and
+#   never takes a front place from sites that usually read.
+WORKDAY_HOLD_RUNS = 2
+CONTROL_WINDOW = 6  # recent attempts looked at when choosing a check site
+CONTROL_MIN_OK = 2  # a check site needs at least this many reads in those attempts...
+CONTROL_MAX_REFUSED = 1  # ...and at most this many refusals
+CHRONIC_WINDOW = 10
+CHRONIC_REFUSALS = 8
+CHRONIC_DELAY_HOURS = 48
+
+
+def workday_history(path):
+    """{company: [result, ...]} from the Workday attempt log, oldest first; manual runs left out."""
+    hist = {}
+    try:
+        with open(path) as f:
+            for line in f:
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("company") and not e.get("manual"):
+                    hist.setdefault(e["company"], []).append(e.get("result"))
+    except FileNotFoundError:
+        pass
+    return hist
+
+
+def chronic_refusers(hist):
+    """Sites refused at least CHRONIC_REFUSALS times in their last CHRONIC_WINDOW attempts."""
+    return {n for n, r in hist.items() if r[-CHRONIC_WINDOW:].count("refused") >= CHRONIC_REFUSALS}
+
+
+def refused_streak(results):
+    """Refusals in a row at the end of a site's results."""
+    n = 0
+    for r in reversed(results):
+        if r != "refused":
+            break
+        n += 1
+    return n
+
+
+def pick_control(candidates, hist):
+    """The best check site among candidates (in queue order): most reads and fewest refusals in its last
+    CONTROL_WINDOW attempts, with at least CONTROL_MIN_OK reads and at most CONTROL_MAX_REFUSED refusals.
+    None if no site has that record (a new watchlist, or every site refused lately)."""
+    best, best_score = None, None
+    for c in candidates:
+        recent = hist.get(c["name"], [])[-CONTROL_WINDOW:]
+        ok, ref = recent.count("ok"), recent.count("refused")
+        if ok < CONTROL_MIN_OK or ref > CONTROL_MAX_REFUSED:
+            continue
+        score = (ref, -ok)
+        if best_score is None or score < best_score:
+            best, best_score = c, score
+    return best
+
+
+def rotation_key(c, rotation, chronic=()):
     last = rotation.get(c["name"], "")
-    if not last or c.get("priority") != "low":
+    delay = (LOW_PRIORITY_DELAY_HOURS if c.get("priority") == "low" else 0) + \
+        (CHRONIC_DELAY_HOURS if c["name"] in chronic else 0)
+    if not last or not delay:
         return last
     try:
-        t = dt.datetime.strptime(last, "%Y-%m-%dT%H:%MZ") + dt.timedelta(hours=LOW_PRIORITY_DELAY_HOURS)
+        t = dt.datetime.strptime(last, "%Y-%m-%dT%H:%MZ") + dt.timedelta(hours=delay)
     except ValueError:
         return last
     return t.strftime("%Y-%m-%dT%H:%MZ")
@@ -1799,6 +1869,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     # Netflix, anything with its own budget or slow last run), so the slow sites can't eat the Workday time.
     # Low-priority companies ("priority": "low": smaller companies, 2026-12-08) run after the others in their group.
     rotation = load(os.path.join(DATA, ROTATION_FILE), {})
+    wd_hist = workday_history(os.path.join(DATA, WORKDAY_LOG))
+    chronic = chronic_refusers(wd_hist)
 
     def slow(c):
         return bool(c.get("budget_seconds")) or bool(c.get("quick_read")) or \
@@ -1809,7 +1881,7 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
 
     companies = sorted(wl["companies"], key=lambda c: (group(c), c.get("priority") == "low"))
     companies = [c for c in companies if group(c) == 0] + \
-        sorted((c for c in companies if group(c) == 1), key=lambda c: rotation_key(c, rotation)) + \
+        sorted((c for c in companies if group(c) == 1), key=lambda c: rotation_key(c, rotation, chronic)) + \
         [c for c in companies if group(c) == 2]
 
     # Quick or full read for "quick_read" companies (Netflix, Microsoft).
@@ -1846,9 +1918,23 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
         if c.get("trial"):
             status[c["name"]]["trial"] = True
 
-    for c in companies:
+    control_tried, control_name = False, None  # the check site tried after WORKDAY_429_LIMIT refusals
+    queue, qi = list(companies), 0
+    while qi < len(queue):
+        c = queue[qi]
+        qi += 1
         if only and c["name"] not in only:
             continue
+        if c.get("ats") == "workday" and workday_429 >= WORKDAY_429_LIMIT and not control_tried and not only:
+            # Before giving up on Workday this run, try one site that usually reads (see pick_control).
+            control_tried = True
+            ctl = pick_control([x for x in queue[qi - 1:] if x.get("ats") == "workday"], wd_hist)
+            if ctl is not None:
+                queue.remove(ctl)
+                queue.insert(qi - 1, ctl)
+                c, control_name = ctl, ctl["name"]
+                workday_429 = WORKDAY_429_LIMIT - 1  # one more refusal stops the run
+                print(f"Workday: {workday_429 + 1} refusals; trying check site {control_name}", flush=True)
         started = time.time()  # per-company timing, saved in company_status.json ("seconds")
         if started >= run_deadline:
             status[c["name"]] = {"ok": False, "skipped": True, "seconds": 0.0,
@@ -1956,6 +2042,10 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                     st["partial"] = True
         if c.get("ats") == "workday" and not st["ok"] and "HTTP 429" in st.get("error", ""):
             workday_429 += 1
+        if c["name"] == control_name and st["ok"]:
+            # The check site read: this machine is fine, so the earlier refusals were the sites' own.
+            workday_429 = 0
+            st["check_site"] = True
         if c.get("ats") == "workday" and st["ok"]:
             wd_read += 1
         if c.get("ats") == "workday":
@@ -1972,6 +2062,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                     entry["cut_short"] = True
             else:
                 entry["error"] = st.get("error", "")[:200]
+            if c["name"] == control_name:
+                entry["check_site"] = True
             if only:
                 entry["manual"] = True  # run by hand for named companies, not the scheduled rotation
             wd_log.append(entry)
@@ -1985,8 +2077,14 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     # Refused Workday sites: if no Workday site read this run, the machine was refused, so they keep their
     # place and go first next run. If another site read fine, the refused site is blocked on its own and
     # goes to the back (its rotation time stays "now"), so it can't hold up the rest.
+    # Since 2026-12-26 a site keeps its front place only until it has been refused WORKDAY_HOLD_RUNS times in a
+    # row (this run included); then it goes to the back too, so two refused sites can't stall the queue.
     if wd_read == 0:
         for name, prev_time in wd_refused.items():
+            streak = refused_streak(wd_hist.get(name, [])) + 1
+            if streak >= WORKDAY_HOLD_RUNS:
+                status[name]["refused_streak"] = streak
+                continue  # rotation time stays "now": back of the queue
             if prev_time:
                 rotation[name] = prev_time
             else:
@@ -2081,7 +2179,8 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
     # Workday sites refused because the whole run was refused (retry_next_run) are a machine problem, not a
     # site problem: they are listed on their own line below, not as failures.
     failed = {n: s for n, s in status.items()
-              if not s.get("ok") and not s.get("trial") and not s.get("rotation") and not s.get("retry_next_run")}
+              if not s.get("ok") and not s.get("trial") and not s.get("rotation") and not s.get("retry_next_run")
+              and not s.get("refused_streak")}
     lines += [f"## Companies that failed ({len(failed)})", ""]
     lines += [f"- {n}: {s['error']}" for n, s in sorted(failed.items())] or ["- none"]
     wd = {n: s for n, s in status.items() if s.get("board", "").startswith("workday:") or "myworkdayjobs" in s.get("error", "")
@@ -2090,6 +2189,13 @@ def write_report(ts, new, closed, open_now, status, uncovered, first_run):
         n_read = sum(1 for s in wd.values() if s.get("ok"))
         n_ref = sum(1 for s in wd.values() if not s.get("rotation") and "HTTP 429" in s.get("error", ""))
         lines += ["", f"Workday this run: {n_read} sites read, {n_ref} refused (HTTP 429)."]
+    checked = sorted(n for n, s in status.items() if s.get("check_site"))
+    if checked:
+        lines += ["", "Workday check site read fine after 2 refusals, so the refused sites are blocked on their own "
+                  "and the run kept reading: " + ", ".join(checked)]
+    sent_back = sorted(f"{n} ({s['refused_streak']} in a row)" for n, s in status.items() if s.get("refused_streak"))
+    if sent_back:
+        lines += ["", "Workday sites refused too many times in a row, sent to the back of the queue: " + ", ".join(sent_back)]
     retry = sorted(n for n, s in status.items() if s.get("retry_next_run"))
     if retry:
         lines += ["", "Workday refused this run's machine (HTTP 429); first in line next run: " + ", ".join(retry)]

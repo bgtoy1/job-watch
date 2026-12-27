@@ -206,4 +206,79 @@ assert order == ["Fresh", "Big1", "Big2", "Small"], order  # never tried goes fi
 rot["Small"] = "2026-12-06T09:00Z"  # more than a day staler than the others: its turn comes
 order = [c["name"] for c in sorted(cs, key=lambda c: fj.rotation_key(c, rot))]
 assert order[:2] == ["Fresh", "Small"], order
+# Run 11 (unsticking the Workday queue, 2026-12-26). Sites A and B were refused on the last run (streak 1);
+# C, D and E read fine on their recent attempts.
+tmp11 = tempfile.mkdtemp()
+fj.DATA, fj.REPORTS = os.path.join(tmp11, "data"), os.path.join(tmp11, "reports")
+os.makedirs(fj.DATA)
+names = ["A", "B", "C", "D", "E"]
+wds11 = [{"name": n, "ats": "workday", "host": f"{n.lower()}.wd1.myworkdayjobs.com", "tenant": "t", "site": "s"} for n in names]
+comps11 = wds11 + [{"name": "GH Co", "ats": "greenhouse", "id": "x"}]
+def seed(log_rows, rot):
+    with open(os.path.join(fj.DATA, fj.WORKDAY_LOG), "w") as f:
+        for company, result in log_rows:
+            f.write(json.dumps({"ts": "2026-12-20T00:00Z", "company": company, "result": result}) + "\n")
+    json.dump(rot, open(os.path.join(fj.DATA, fj.ROTATION_FILE), "w"))
+history = [(n, "ok") for n in ("C", "D", "E") for _ in range(3)] + [("A", "refused"), ("B", "refused")]
+rot11 = {"A": "2026-12-20T01:00Z", "B": "2026-12-20T02:00Z", "C": "2026-12-20T03:00Z",
+         "D": "2026-12-20T04:00Z", "E": "2026-12-20T05:00Z"}
+refuse = {"hosts": set()}
+def wd11(req, timeout=None):
+    url = req.full_url
+    if url == fj.IP_URL:
+        return FakeResp(b"203.0.113.7")
+    if "myworkdayjobs.com" in url and any(h in url for h in refuse["hosts"]):
+        raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+    return wd_ok(req, timeout)
+fj.urllib.request.urlopen = wd11
+fj.time.sleep = lambda s: None
+fj.NOW = real_now
+# 11a: A and B are blocked on their own; the machine is fine. After 2 refusals the run tries check site C,
+# which reads, so the run carries on and reads D and E as well; A and B go to the back.
+refuse["hosts"] = {"a.wd1", "b.wd1"}
+seed(history, rot11)
+new, closed, status = run(companies=comps11)
+assert all(status[n]["ok"] for n in ("C", "D", "E")), status
+assert status["C"].get("check_site") and not status["A"].get("retry_next_run"), status
+rot = json.load(open(os.path.join(fj.DATA, fj.ROTATION_FILE)))
+now = fj.NOW.strftime("%Y-%m-%dT%H:%MZ")
+assert rot["A"] == now and rot["B"] == now, rot
+log = [json.loads(l) for l in open(os.path.join(fj.DATA, fj.WORKDAY_LOG))][len(history):]
+assert [(e["company"], e["result"]) for e in log] == [("A", "refused"), ("B", "refused"), ("C", "ok"), ("D", "ok"), ("E", "ok")], log
+assert log[2].get("check_site") and not log[3].get("check_site"), log
+assert "check site read fine" in open(os.path.join(fj.REPORTS, "latest.md")).read()
+# 11b: the whole machine is refused. A and B (second refusal in a row) go to the back instead of holding the
+# front; check site C is refused too, so the run stops; C (first refusal) keeps its place; D and E wait.
+refuse["hosts"] = {".wd1."}
+seed(history, rot11)
+new, closed, status = run(companies=comps11)
+assert [n for n in names if "HTTP 429" in status[n].get("error", "") and not status[n].get("rotation")] == ["A", "B", "C"], status
+assert status["D"].get("rotation") and status["E"].get("rotation"), status
+assert status["A"].get("refused_streak") == 2 and not status["A"].get("retry_next_run"), status["A"]
+assert status["C"].get("retry_next_run"), status["C"]
+rot = json.load(open(os.path.join(fj.DATA, fj.ROTATION_FILE)))
+assert rot["A"] == now and rot["B"] == now and rot["C"] == rot11["C"], rot
+order = [c["name"] for c in sorted(wds11, key=lambda c: fj.rotation_key(c, rot))]
+assert order[:3] == ["C", "D", "E"], order  # next run starts with C, D, E, not A and B again
+report = open(os.path.join(fj.REPORTS, "latest.md")).read()
+failed_part = report.split("## Companies that failed")[1].split("##")[0]
+assert "- A:" not in failed_part and "sent to the back of the queue: A (2 in a row), B (2 in a row)" in report, report
+assert not closed
+# 11c: with no site that has a good record (empty log), no check site is tried: the run stops after 2.
+seed([], {})
+new, closed, status = run(companies=comps11)
+assert [n for n in names if "HTTP 429" in status[n].get("error", "") and not status[n].get("rotation")] == ["A", "B"], status
+fj.NOW = real_now
+fj.time.sleep = real_sleep
+fj.urllib.request.urlopen = real_urlopen
+# 11d: chronic refusers (8 of their last 10 attempts refused) queue as if tried 48 hours later.
+hist = {"Chip": ["refused"] * 8 + ["ok", "refused"], "Ok": ["ok"] * 10, "Few": ["refused"] * 3}
+assert fj.chronic_refusers(hist) == {"Chip"}, fj.chronic_refusers(hist)
+rot = {"Chip": "2026-12-20T00:00Z", "Ok": "2026-12-21T00:00Z"}
+cs = [{"name": "Chip"}, {"name": "Ok"}]
+assert [c["name"] for c in sorted(cs, key=lambda c: fj.rotation_key(c, rot, {"Chip"}))] == ["Ok", "Chip"]
+rot["Chip"] = "2026-12-18T23:00Z"  # more than 2 days staler: its turn comes
+assert [c["name"] for c in sorted(cs, key=lambda c: fj.rotation_key(c, rot, {"Chip"}))] == ["Chip", "Ok"]
+assert fj.pick_control([{"name": "Few"}, {"name": "Ok"}], hist)["name"] == "Ok"
+assert fj.refused_streak(["ok", "refused", "refused"]) == 2 and fj.refused_streak(["refused", "ok"]) == 0
 print("ALL BUDGET TESTS PASSED")

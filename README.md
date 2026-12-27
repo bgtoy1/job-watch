@@ -31,6 +31,14 @@ Netflix, Microsoft and Workday fixes (2026-12-15):
 - **Outside scheduler setup.** Create a fine-grained GitHub token (Settings → Developer settings → Fine-grained tokens) for this repository only, with the permission Actions: Read and write and nothing else. At cron-job.org, create a job every 2 hours: method POST, URL `https://api.github.com/repos/bgtoy1/job-watch/actions/workflows/check-jobs.yml/dispatches`, headers `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2022-11-28`, body `{"ref":"main","inputs":{"scheduled":"yes"}}`. A good call answers 204. Renew the token before it expires.
 - Test: `python3 test_quick.py`; `test_budget.py` updated (run 9).
 
+Unsticking the Workday queue (2026-12-26): from Dec 25 03:03 to Dec 26 20:50 UTC, 7 runs in a row tried only Sony Corporation of America and Chipotle. Both were refused, each run stopped after 2 refusals, both kept their front place, and the other 19 Workday sites went about 2 days unread. Three rules fix this:
+
+- **Front place limit.** A site refused in a run where no Workday site read keeps its front place only until it has been refused `WORKDAY_HOLD_RUNS` (2) times in a row; then it goes to the back. The report lists these sites on their own line ("sent to the back of the queue"), not as failures.
+- **Check site.** When a run reaches 2 refusals, it tries one more site with a good recent record (at least 2 reads and at most 1 refusal in its last 6 attempts; today that is Salesforce) before giving up. If it reads, the machine is fine and the refusals were the sites' own: they go to the back and the run keeps reading. If it is refused too, the run stops. The attempt is marked `"check_site": true` in `data/workday_log.jsonl` and named in the report.
+- **Chronic refusers.** A site refused in at least 8 of its last 10 attempts queues as if tried 48 hours later (`CHRONIC_DELAY_HOURS`), on top of the low-priority delay, so it still gets a turn about every 2 days but can't take a front place from sites that usually read. On today's log that is Chipotle, ServiceTitan and Sony Corporation of America; a site leaves the list once its recent attempts read again.
+
+Test: `python3 test_budget.py` (run 11).
+
 Results after each run:
 
 - `reports/latest.md`: new and closed roles since the last run, companies that failed, all open matches
