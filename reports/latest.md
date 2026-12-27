@@ -1,28 +1,31 @@
-# Job check 2026-12-27T00:42Z
+# Job check 2026-12-27T05:38Z
 
-## New since last run (1)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-26 | Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco; New York City; Remote | $250–350K |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (6)
+## Companies that failed (8)
 
-- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
+- GoodRx: HTTP 429 for https://goodrx.wd1.myworkdayjobs.com/wday/cxs/goodrx/careers/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
+- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
+- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
+- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 
-Workday this run: 1 sites read, 2 refused (HTTP 429).
+Workday this run: 4 sites read, 4 refused (HTTP 429).
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
+Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: Salesforce
+
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Chipotle, Expedia Group, Fox, ServiceTitan, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
 
 Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
@@ -38,8 +41,8 @@ Quick read, newest postings only (finds new roles; closes none): Microsoft, Netf
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-12-26 | Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco; New York City; Remote | $250–350K |
+| 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
 | 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco; Remote | $347–405K |
 | 2026-12-23 | OpenAI | [Head of AI Transformation, APAC](https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3) | Singapore; Remote | — |
 | 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
