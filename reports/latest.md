@@ -1,29 +1,30 @@
-# Job check 2026-12-26T20:50Z
+# Job check 2026-12-27T00:42Z
 
-## New since last run (0)
+## New since last run (1)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
+| 2026-12-26 | Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco; New York City; Remote | $250–350K |
 
 ## Closed since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 
-## Companies that failed (4)
+## Companies that failed (6)
 
+- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 
-Workday this run: 0 sites read, 2 refused (HTTP 429).
+Workday this run: 1 sites read, 2 refused (HTTP 429).
 
-Workday refused this run's machine (HTTP 429); first in line next run: Chipotle, Sony Corporation of America
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Expedia Group, Fox, GoodRx, IMAX, Live Nation, Salesforce, ServiceTitan, Snap, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva, Yahoo, Zillow
-
-Full read due: Microsoft (complete), Netflix (complete)
+Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
 
 ## Trial readers (5; roles not logged until confirmed)
 
@@ -33,11 +34,12 @@ Full read due: Microsoft (complete), Netflix (complete)
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
 
-## All open matches (121)
+## All open matches (122)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
 | 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
+| 2026-12-26 | Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco; New York City; Remote | $250–350K |
 | 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco; Remote | $347–405K |
 | 2026-12-23 | OpenAI | [Head of AI Transformation, APAC](https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3) | Singapore; Remote | — |
 | 2026-12-23 | Upfront Ventures portfolio jobs | [Director, Ground Station Operations (AnySignal)](https://jobs.ashbyhq.com/anysignal/195cfbec-f8d5-4929-b8c7-7e7d4c89a6a6) | Los Angeles, CA, USA | $200–275K |
@@ -47,9 +49,9 @@ Full read due: Microsoft (complete), Netflix (complete)
 | 2026-12-18 | OpenAI | [Head of Vendor Operations and Workforce Management](https://jobs.ashbyhq.com/openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e) | San Francisco; Remote | $279–310K |
 | 2026-12-18 | LA28 | [Senior Vice President, Games Logistics and Services Operations](https://job-boards.greenhouse.io/la28careers/jobs/8238714003) | Los Angeles, California, United States | $227–341K |
 | 2026-12-18 | Stripe | [Head of AMER Deal Strategy](https://stripe.com/jobs/search?gh_jid=8498667) | US | — |
-| 2026-12-18 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | — |
 | 2026-12-17 | Dropbox | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Remote - US: Select locations | $173–234K |
 | 2026-12-17 | Disney (Disney Careers site) | [Director, Corporate Development (Mergers & Acquisitions)](https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions) | Burbank, CA, USA | — |
+| 2026-12-17 | Sony Corporation of America | [Director, Strategy, Planning & Analysis](https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Director--Strategy--Planning---Analysis_JR-119587) | Culver City | $185–220K |
 | 2026-12-16 | Stripe | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) | Chicago, Remote | — |
 | 2026-12-15 | GoDaddy | [Senior Manager  Corporate Strategy](https://careers.godaddy/jobs?gh_jid=8223665003) | United States | $151–226K |
 | 2026-12-15 | Yahoo | [Director, Corporate Business Development, New Products](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Corporate-Business-Development--New-Products_JR0027688) | United States of America | — |
