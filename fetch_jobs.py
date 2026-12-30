@@ -17,6 +17,9 @@ Outputs (committed by the GitHub workflow):
   data/state.json     every matching role ever seen, with first_seen, last_seen, status
   data/open.json      matching roles open now, newest first
   data/events.jsonl   one line per new or closed role, with a timestamp
+  data/details.json   for each open matching role: an excerpt of the listing (role summary,
+                      responsibilities, qualifications) and labels such as years required, reporting
+                      line, team size, quota, travel and days in office (added 2026-12-30)
   data/company_status.json  per-company result of this run (ok / error)
   reports/latest.md   human-readable summary of this run
 
@@ -1722,6 +1725,238 @@ FETCHERS = {
 }
 
 
+# ---------------------------------------------------------------- listing details (2026-12-30)
+# The readers download each posting's description; until now it was used only to find pay and then dropped.
+# For matching roles the checker now keeps a trimmed copy of the parts that decide fit (role summary,
+# responsibilities, qualifications) plus a few labels (years of experience, reporting line, team size,
+# quota, travel, days in office) in data/details.json, keyed like state.json. The daily review reads it
+# to rate fit on the listing itself instead of the title. Readers whose job list carries no description
+# (SmartRecruiters, Netflix, Eightfold) get one extra request per NEW matching role, at most
+# DETAIL_FETCH_LIMIT a run; a failed lookup is recorded and never affects reading or closing roles.
+
+DETAILS_FILE = "details.json"
+DETAIL_MAX_CHARS = 4000          # excerpt size per role
+DETAIL_KEEP_CLOSED_DAYS = 14     # keep a closed role's entry this long after it was last seen
+DETAIL_FETCH_LIMIT = 25          # extra description requests per run (new roles only)
+DETAIL_MIN_SECONDS_LEFT = 15     # skip a description request when the company has less time than this left
+
+_APOS = r"(?:'|’)?"
+_SECTION_HEADS = [
+    ("role", r"about the (?:role|team|position|job|opportunity)|the (?:role|opportunity|position)\s*:|role overview|"
+             r"position (?:summary|overview)|job (?:summary|overview)|overview of the role"),
+    ("responsibilities", rf"what you{_APOS}ll do|what you will do|what you{_APOS}ll be doing|key responsibilities|"
+                         r"responsibilities|in this role,? you(?: will|'ll)|your impact|the impact you|"
+                         r"day[- ]to[- ]day|job duties|essential (?:duties|functions)|you will\s*:"),
+    ("qualifications", rf"what you{_APOS}ll (?:bring|need)|what you bring|who you are|about you|"
+                       r"basic qualifications|minimum qualifications|required qualifications|qualifications|"
+                       rf"requirements|what we{_APOS}re looking for|we{_APOS}re looking for|you (?:have|bring)\s*:|"
+                       r"skills (?:and|&) experience|must[- ]haves?"),
+    ("preferred", r"preferred qualifications|nice[- ]to[- ]haves?|bonus points|preferred skills|pluses"),
+]
+_SECTION_CAPS = {"intro": 600, "role": 700, "responsibilities": 1500, "qualifications": 1200, "preferred": 500}
+_SECTION_LABELS = {"intro": "Opening", "role": "Role", "responsibilities": "Responsibilities",
+                   "qualifications": "Qualifications", "preferred": "Preferred"}
+# Where the useful part of a listing usually ends: benefits, pay-transparency and equal-opportunity text.
+_STOP_RE = re.compile(
+    r"equal (?:employment )?opportunity|we are an equal|\bEEO\b|reasonable accommodation|"
+    rf"what we offer|benefits (?:include|we offer)|our benefits|perks (?:and|&) benefits|"
+    r"compensation (?:and|&) benefits|pay transparency|the (?:base )?(?:salary|pay|compensation) range|"
+    r"(?:base )?salary range for this|#LI-", re.I)
+_NUM_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5"}
+
+
+def _cut(s, cap):
+    s = s.strip(" -:•·|")
+    if len(s) <= cap:
+        return s
+    cut = s[:cap]
+    stop = max(cut.rfind(". "), cut.rfind("; "))
+    return (cut[:stop + 1] if stop > cap * 0.6 else cut.rsplit(" ", 1)[0]) + " …"
+
+
+def listing_sections(text):
+    """Split flat listing text into labelled parts: [(label, text)], most useful first."""
+    text = text or ""
+    found = []
+    for kind, pat in _SECTION_HEADS:
+        # "Preferred qualifications" is its own section, not the start of the required ones.
+        m = re.search(rf"(?<![\w-])(?<!preferred )(?<!desired )(?:{pat})", text, re.I)
+        if m:
+            found.append((m.start(), m.end(), kind))
+    found.sort()
+    parts = []
+    for i, (start, end, kind) in enumerate(found):
+        nxt = found[i + 1][0] if i + 1 < len(found) else len(text)
+        stop = _STOP_RE.search(text, end)
+        if stop and stop.start() < nxt:
+            nxt = stop.start()
+        body = text[end:nxt]
+        if len(body.strip()) >= 15:
+            parts.append((kind, body))
+    if not any(k in ("responsibilities", "qualifications") for k, _ in parts):
+        stop = _STOP_RE.search(text, 200)
+        body = text[:stop.start()] if stop else text
+        return [("intro", body)]
+    first = found[0][0] if found else 0
+    if not any(k == "role" for k, _ in parts) and first > 80:
+        parts.insert(0, ("intro", text[:first]))
+    order = ["intro", "role", "responsibilities", "qualifications", "preferred"]
+    return sorted(parts, key=lambda p: order.index(p[0]))
+
+
+def listing_excerpt(text, limit=DETAIL_MAX_CHARS):
+    parts = listing_sections(text)
+    only_intro = all(k == "intro" for k, _ in parts)  # no headings found: the opening part is all we have
+    out, used = [], 0
+    for kind, body in parts:
+        cap = limit - used if only_intro else min(_SECTION_CAPS[kind], limit - used)
+        if cap < 80:
+            break
+        line = f"[{_SECTION_LABELS[kind]}] {_cut(body, cap)}"
+        out.append(line)
+        used += len(line) + 1
+    return "\n".join(out)[:limit]
+
+
+def listing_flags(text):
+    """Short labels for the facts that most often decide fit."""
+    t = text or ""
+    flags = []
+    yrs = []
+    for m in re.finditer(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*\+?\s*)?(?:or more\s+)?years?(?:['’]s?)?\b(.{0,60})", t, re.I):
+        after = m.group(2)
+        if re.search(r"experience|background", after, re.I) or \
+                re.match(r"\W*(?:of|in|across|within|leading|managing|working|professional|progressive|relevant|related|post)\b", after, re.I):
+            n = int(m.group(1))
+            if 2 <= n <= 30 and n not in yrs:
+                yrs.append(n)
+    if yrs:
+        flags.append("years: " + ", ".join(f"{n}+" for n in sorted(yrs, reverse=True)[:3]))
+    m = re.search(r"report(?:s|ing)?\s+(?:directly\s+)?(?:in)?to\s+(?:the\s+|our\s+|a\s+|an\s+)?"
+                  r"((?:[A-Z][\w&/\.\-]*|of|and|&|,)(?:\s+(?:[A-Z][\w&/\.\-]*|of|and|&|the|,)){0,8})", t)
+    if m:
+        who = re.sub(r"[\s,]*(?:and|of|&|the)?$", "", m.group(1).strip(" ,"))
+        if len(who) >= 3:
+            flags.append("reports to: " + who[:80])
+    m = re.search(r"team of\s+(\d{1,3})|(?:manage|lead|managing|leading)\s+(?:a\s+)?(?:team of\s+)?(\d{1,3})\s+(?:people|direct|analysts|managers|employees|professionals)|(\d{1,3})\s+direct reports", t, re.I)
+    if m:
+        flags.append("team: " + next(g for g in m.groups() if g))
+    elif re.search(r"people manager|direct reports|manage (?:a|the) team|lead (?:a|the) team of|build and lead (?:a|the) team", t, re.I):
+        flags.append("manages people")
+    if re.search(r"individual contributor", t, re.I):
+        flags.append("individual contributor")
+    if re.search(r"\bquota\b|commission|on[- ]target earnings|\bOTE\b|bookings target|carr(?:y|ying) a (?:number|target)", t, re.I):
+        flags.append("quota or commission")
+    m = re.search(r"(\d{1,2})\s?%\s+(?:of (?:the )?time\s+)?travel|travel\s+(?:requirements?\s*:?\s*)?(?:up to\s+|approximately\s+|about\s+|of\s+)?(\d{1,2})\s?%", t, re.I)
+    if m:
+        flags.append("travel: " + (m.group(1) or m.group(2)) + "%")
+    m = re.search(r"\b(\d|one|two|three|four|five)\s+days?\s+(?:a|per|each)\s+week\s+(?:in|at|from)\s+(?:the\s+|our\s+|an\s+)?(?:office|hq|headquarters)|"
+                  r"in[- ]office\s+(\d|one|two|three|four|five)\s+days", t, re.I)
+    if m:
+        n = (m.group(1) or m.group(2)).lower()
+        flags.append(f"office: {_NUM_WORDS.get(n, n)} days/week")
+    elif re.search(r"\b(?:fully|100%)\s+remote\b", t, re.I):
+        flags.append("fully remote")
+    elif re.search(r"\bon-?site\b|in[- ]office (?:role|position)", t, re.I):
+        flags.append("on-site")
+    if re.search(r"\bMBA\b", t):
+        flags.append("MBA mentioned")
+    if re.search(r"\bCPA\b", t):
+        flags.append("CPA mentioned")
+    return flags
+
+
+def listing_pay_text(text):
+    m = PAY_RE.search(text or "")
+    if not m:
+        return ""
+    return _cut(text[max(0, m.start() - 120):m.end() + 60], 240)
+
+
+def make_detail(j, text, ts):
+    text = re.sub(r"\s+", " ", text or "").strip()
+    d = {"company": j.get("company", ""), "title": j.get("title", ""), "url": j.get("url", ""),
+         "fetched": ts, "source": j.get("ats", ""), "chars": len(text)}
+    if not text:
+        d["note"] = "listing text not available from this reader; open the posting"
+        return d
+    d["excerpt"] = listing_excerpt(text)
+    d["flags"] = listing_flags(text)
+    pt = listing_pay_text(text)
+    if pt:
+        d["pay_text"] = pt
+    d["hash"] = f"{len(text)}:{sum(text.encode()) % 1000003}"
+    return d
+
+
+def detail_smartrecruiters(c, j):
+    cid = c.get("id") or j["url"].rstrip("/").split("/")[-2]
+    d = http(f"https://api.smartrecruiters.com/v1/companies/{cid}/postings/{j['id']}")
+    secs = ((d.get("jobAd") or {}).get("sections") or {})
+    order = ("jobDescription", "qualifications", "additionalInformation", "companyDescription")
+    return " ".join(strip_html((secs.get(k) or {}).get("text", "")) for k in order)
+
+
+def detail_eightfold(c, j):
+    host = c.get("host") or "explore.jobs.netflix.net"
+    domain = c.get("domain") or "netflix.com"
+    d = http(f"https://{host}/api/apply/v2/jobs/{j['id']}?domain={urllib.parse.quote(domain)}")
+    p = d.get("positions", [d])[0] if isinstance(d.get("positions"), list) and d.get("positions") else d
+    return strip_html(p.get("job_description") or p.get("description") or "")
+
+
+DETAIL_FETCHERS = {"smartrecruiters": detail_smartrecruiters, "netflix": detail_eightfold,
+                   "eightfold": detail_eightfold}
+
+
+def fetch_missing_text(c, kept, have, budget):
+    """One description request per new matching role whose job list carried no text. Returns requests made.
+    Never marks the company's read as cut short and never raises."""
+    fetch = DETAIL_FETCHERS.get(c.get("ats"))
+    if not fetch:
+        return 0
+    made, hit_before = 0, _BUDGET["hit"]
+    for j in kept:
+        if made >= budget or j.get("_text") or j["key"] in have:
+            continue  # only roles with no saved entry; update_details keeps earlier entries
+        d = _BUDGET["deadline"]
+        if d is not None and d - time.time() < DETAIL_MIN_SECONDS_LEFT:
+            break
+        made += 1
+        try:
+            j["_text"] = fetch(c, j)
+        except Exception as e:  # includes BudgetExceeded
+            j["_detail_error"] = str(e)[:120]
+        pause()
+    _BUDGET["hit"] = hit_before
+    return made
+
+
+def update_details(details, texts, state, ts, errors=None):
+    """Add or refresh entries for this run's matches; keep entries for roles not read this run;
+    drop roles closed (or no longer tracked) more than DETAIL_KEEP_CLOSED_DAYS ago."""
+    errors = errors or {}
+    for key, (j, text) in texts.items():
+        new = make_detail(j, text, ts)
+        old = details.get(key)
+        if old and not text:
+            continue  # nothing new to say; keep what an earlier run saved
+        if old and old.get("hash") and old.get("hash") == new.get("hash"):
+            old.update({"title": new["title"], "url": new["url"]})
+            continue
+        if not text and key in errors:
+            new["note"] += f" (lookup failed: {errors[key]})"
+        details[key] = new
+    cutoff = (NOW - dt.timedelta(days=DETAIL_KEEP_CLOSED_DAYS)).strftime("%Y-%m-%dT%H:%MZ")
+    for key in list(details):
+        st = state.get(key) or {}
+        if st.get("status") == "open":
+            continue
+        if (st.get("last_seen") or "") < cutoff:
+            details.pop(key)
+    return details
+
+
 # ---------------------------------------------------------------- filters
 
 DEFAULT_DIRECTOR_LEVEL = r"director|head of|head,|\bhead\b|\bvp\b|vice president|general manager|\bgm\b|chief of staff"
@@ -1860,6 +2095,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
     terms = wl.get("search_terms", ["strategy"])
     state = load(os.path.join(DATA, "state.json"), {})
     first_run = not state
+    details = load(os.path.join(DATA, DETAILS_FILE), {})
+    texts, detail_errors, detail_budget = {}, {}, DETAIL_FETCH_LIMIT
     status, matches, raw_keys = {}, {}, set()
     prev_status = load(os.path.join(DATA, "company_status.json"), {}).get("companies", {})
     run_started = time.time()
@@ -2001,8 +2238,13 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
             for j in kept:
                 j["pay_tag"] = flt.tag(j)
             if not c.get("trial"):
+                if detail_budget > 0:
+                    detail_budget -= fetch_missing_text(c, kept, details, detail_budget)
                 for j in kept:
                     matches[j["key"]] = {k: v for k, v in j.items() if not k.startswith("_")}
+                    texts[j["key"]] = (matches[j["key"]], j.get("_text") or "")
+                    if j.get("_detail_error"):
+                        detail_errors[j["key"]] = j["_detail_error"]
             board = used.get("id") or used.get("host") or used.get("base") or ""
             if used.get("tenant"):
                 board = used["tenant"] + "/" + used.get("site", "")
@@ -2139,6 +2381,8 @@ def run(watchlist_path=os.path.join(ROOT, "watchlist.json"), only=None):
                       key=lambda v: (v.get("posted") or v.get("first_seen", "")), reverse=True)
     save(os.path.join(DATA, "state.json"), state)
     save(os.path.join(DATA, "open.json"), open_now)
+    # Texts are keyed as read; migrate_keys may have moved a role to a new key, which update_details follows.
+    save(os.path.join(DATA, DETAILS_FILE), update_details(details, texts, state, ts, detail_errors))
     save(os.path.join(DATA, "company_status.json"), {"run": ts, "companies": status})
     if not only:
         save(os.path.join(DATA, ROTATION_FILE), rotation)

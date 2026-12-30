@@ -45,8 +45,11 @@ Results after each run:
 - `data/open.json`: open matches, newest first
 - `data/events.jsonl`: history of new and closed roles
 - `data/company_status.json`: whether each company was checked successfully
+- `data/details.json`: for each open matching role, an excerpt of the listing and short labels (see below)
+
+Listing details (2026-12-30): the readers already download each posting's description, but it was used only to find pay. For matching roles the checker now saves, in `data/details.json` (keyed like `data/state.json`), up to 4,000 characters of the parts that decide fit, labelled `[Role]`, `[Responsibilities]`, `[Qualifications]` and `[Preferred]` (or `[Opening]` when the listing has no headings), with benefits, pay-transparency and equal-opportunity text cut off. It also saves labels found in the full text (years of experience, reporting line, team size or "manages people", individual contributor, quota or commission, travel %, days in office, fully remote or on-site, MBA or CPA mentioned) and the sentence with the pay range. The daily review uses these to rate fit on the listing instead of the title. SmartRecruiters (NBCUniversal, ServiceNow, Mattel), Netflix and Eightfold job lists carry no description, so each new matching role there gets one extra request (at most 25 a run, skipped when the company has less than 15 seconds of its budget left; a failed lookup is noted in the entry and never cuts a read short or closes a role). Readers that only get a teaser (Oracle, the Disney careers site on Phenom) save what they have; readers that get no description (Microsoft, Apple, Google, Meta, Electronic Arts, Fox, GoDaddy on Clinch, and the venture portfolio boards) save a note to open the posting. Entries are kept while the role is open and for 14 days after it was last seen; an entry is rewritten only when the listing text changes. Trial companies get no entries. Test: `python3 test_details.py`.
 
 Phone alerts: add a repository secret `NTFY_TOPIC` with your ntfy topic name.
 
 Run it locally: `python3 fetch_jobs.py` (or `python3 fetch_jobs.py "Netflix" "Yahoo"` for specific companies).
-Test without network: `python3 test_offline.py` and `python3 test_readers.py`.
+Test without network: `python3 test_offline.py`, `python3 test_readers.py`, `python3 test_budget.py`, `python3 test_quick.py` and `python3 test_details.py`.
