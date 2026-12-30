@@ -1,4 +1,4 @@
-# Job check 2026-12-30T21:19Z
+# Job check 2026-12-30T21:36Z
 
 ## New since last run (0)
 
@@ -14,18 +14,18 @@
 
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
-- Live Nation: HTTP 429 for https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
+- ServiceTitan: HTTP 429 for https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/servicetitan/ServiceTitan/jobs
 - Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
 - Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
 - Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
 
-Workday this run: 1 sites read, 4 refused (HTTP 429).
+Workday this run: 2 sites read, 4 refused (HTTP 429).
 
 Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: IMAX
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, Salesforce, ServiceTitan, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, Salesforce, Sony Corporation of America, Sony Pictures, WME / Endeavor, Warner Music Group, Workiva, Yahoo, Zillow
 
 Quick read, newest postings only (finds new roles; closes none): Microsoft
 
