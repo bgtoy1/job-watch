@@ -1,11 +1,9 @@
-# Job check 2026-12-29T23:33Z
+# Job check 2026-12-30T06:14Z
 
-## New since last run (2)
+## New since last run (0)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-29 | Affirm | [Senior Manager, Operations Enablement](https://job-boards.greenhouse.io/affirm/jobs/8241577003) | Remote US | $195–255K |
-| 2026-12-29 | Ethos | [Senior Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8987334002) | Remote US | $185–328K |
 
 ## Closed since last run (0)
 
@@ -14,29 +12,29 @@
 
 ## Companies that failed (8)
 
-- Chipotle: HTTP 429 for https://chipotle.wd5.myworkdayjobs.com/wday/cxs/chipotle/ChipotleCareers/jobs
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
-- Snap: HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs
-- Sony Corporation of America: HTTP 429 for https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs
+- Sony Pictures: HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
+- WME / Endeavor: HTTP 429 for https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WMEGRP/jobs
+- Warner Music Group: HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs
+- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
 
-Workday this run: 3 sites read, 4 refused (HTTP 429).
+Workday this run: 1 sites read, 4 refused (HTTP 429).
 
-Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: Expedia Group
+Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: Salesforce
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Fox, GoodRx, IMAX, Salesforce, ServiceTitan, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Music Group, Yahoo, Zillow
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, CAA, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Universal Music Group, Warner Bros. Discovery, Workiva, Yahoo
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft
+Quick read, newest postings only (finds new roles; closes none): Netflix
 
-Full read due: Netflix (complete)
+Full read due: Microsoft (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
 - Cosm: FAILED: dayforce api/geo search: HTTP 403 | api search: HTTP 403 | board page: no postings in 553930 bytes
-- Expedia Group: OK via workday:expedia/search, 55 postings read, 0 match
+- Expedia Group: FAILED: not read this run (Workday refused this run's machine: HTTP 429 on 2 sites; last tried 2026-12-29T23:33Z; read in turn)
 - Intuit: FAILED: HTTP 404 for https://intuit.avature.net/externalCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=0&listFilterMode=1
 - Legendary Entertainment: OK via paylocity:07c8d9de-9e8b-43d7-a4ac-acfdf615588a, 0 postings read, 0 match
 - a16z portfolio jobs: FAILED: consider board page: no board id | HTTP 404 for https://jobs.a16z.com/api-boards/search-jobs | getro board page: no __NEXT_DATA__
@@ -45,8 +43,8 @@ Full read due: Netflix (complete)
 
 | Posted | Company | Role | Location | Base |
 |---|---|---|---|---|
-| 2026-12-29 | Engine | [Sr Director, Corporate Development](https://job-boards.greenhouse.io/engine/jobs/8244228003) | Remote - US | $262–300K |
 | 2026-12-29 | Affirm | [Senior Manager, Operations Enablement](https://job-boards.greenhouse.io/affirm/jobs/8241577003) | Remote US | $195–255K |
+| 2026-12-29 | Engine | [Sr Director, Corporate Development](https://job-boards.greenhouse.io/engine/jobs/8244228003) | Remote - US | $262–300K |
 | 2026-12-29 | Ethos | [Senior Director, Sales Strategy & Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8987334002) | Remote US | $185–328K |
 | 2026-12-26 | Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco; New York City; Remote | $250–350K |
 | 2026-12-26 | Paramount Skydance | [Director, Finance Leadership Development Program](https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/) | Los Angeles, CA, US, 90038 | $157–235K |
