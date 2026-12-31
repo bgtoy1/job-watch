@@ -1487,12 +1487,12 @@
   "url": "https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions"
  },
  "phenom:Disney (Disney Careers site):10166665": {
-  "chars": 403,
+  "chars": 366,
   "company": "Disney (Disney Careers site)",
-  "excerpt": "[Opening] We are expanding our team: The Executive Director, Technical Operations for Advertising & Data Platforms leads global operational readiness and stability for Disney’s largest advertising platforms. Oversee launch planning, incident management, and operational communication. Ideal for an experienced leader in technology operations with a strong background in large-scale, mission-critical environments.",
-  "fetched": "2026-12-30T21:36Z",
+  "excerpt": "[Opening] Seeking an Executive Director, Technical Operations for Advertising & Data Platforms to lead global operational readiness and stability for Disney’s largest advertising platforms. Oversee launch planning, incident management, and operational communication. Ideal for an experienced leader with a strong background in technology operations and global team management.",
+  "fetched": "2026-12-31T02:38Z",
   "flags": [],
-  "hash": "403:38846",
+  "hash": "366:35292",
   "source": "phenom",
   "title": "Executive Director, Technical Operations for Advertising & Data Platforms",
   "url": "https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms"
@@ -1584,5 +1584,20 @@
   "source": "workday",
   "title": "VP, Strategic Planning & Business Development",
   "url": "https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Playa-Vista-California/VP--Strategic-Planning---Business-Development_JR101116"
+ },
+ "workday:Salesforce:JR365063": {
+  "chars": 11539,
+  "company": "Salesforce",
+  "excerpt": "[Opening] To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Customer Success Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and\n[Responsibilities] & Why It Matters The Experience Services Competency within Salesforce Professional Services is seeking a Business Strategy Director. The Business Strategy Director is responsible for ensuring overall delivery excellence and quality across Salesforce Professional Services customers. Partnering with C-level customers, Business Strategists craft innovative, industry-specific strategies that clearly define the vision, metrics, and roadmap to achieve desired business outcomes. They work with our key enterprise customers, partners, and technical delivery leaders to drive scale, speed to value, and a sustained landscape for future success. They bring deep expertise in enterprise business strategy, operating model design, and value realization — translating customer ambitions into actionable, multi-year programs. They have strong Financial Services and/or Healthcare & Life Sciences consulting experience and a deep understanding of Business Strategy services deliverables. They strive to better understand and improve processes to help our Experience Services team thrive. The Business Strategy Director also partners with other roles on customer engagements to ensure customer and Salesforce Professional Services success. We believe the best Business Strategists are those who obsess over the creation of customer and business value. …\n[Qualifications] Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\n[Preferred] Salesforce Administrator Certification Salesforce Strategy Designer Certification Salesforce Agentforce Specialist Certification Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life.",
+  "fetched": "2026-12-31T02:38Z",
+  "flags": [
+   "years: 15+",
+   "on-site"
+  ],
+  "hash": "11539:97542",
+  "pay_text": "reflect the dynamic nature of labor markets across various regions. The typical base salary range for this position is $197,300 - $313,700 annually. Your recruiter can share more about the specific",
+  "source": "workday",
+  "title": "Business Strategy Director (Financial Services, Healthcare & Life Sciences)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Remote/Business-Strategy-Director--Financial-Services--Healthcare---Life-Sciences-_JR365063"
  }
 }
