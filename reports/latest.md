@@ -1,4 +1,4 @@
-# Job check 2027-01-01T08:13Z
+# Job check 2027-01-01T16:41Z
 
 ## New since last run (0)
 
@@ -12,22 +12,24 @@
 
 ## Companies that failed (8)
 
-- Adobe: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+- CAA: HTTP 429 for https://caa.wd1.myworkdayjobs.com/wday/cxs/caa/Careers/jobs
 - Coursera: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs?content=true
 - Coursera (main board): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true
-- Fox: HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs
 - Moonvalley (Asteria): HTTP 404 for https://jobs.ashbyhq.com/moonvalley-ai
 - Udemy (Coursera): HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true
-- Yahoo: HTTP 429 for https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs
-- Zillow: HTTP 429 for https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs
+- Universal Music Group: HTTP 429 for https://umusic.wd5.myworkdayjobs.com/wday/cxs/umusic/UMGUS/jobs
+- Warner Bros. Discovery: HTTP 429 for https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs
+- Warner Music Group: HTTP 429 for https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs
 
-Workday this run: 1 sites read, 4 refused (HTTP 429).
+Workday this run: 2 sites read, 4 refused (HTTP 429).
 
-Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: Salesforce
+Workday check site read fine after 2 refusals, so the refused sites are blocked on their own and the run kept reading: IMAX
 
-Workday sites waiting their turn (read oldest first while Workday accepts the run): CAA, Cast & Crew, Chipotle, Expedia Group, GoodRx, IMAX, Live Nation, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, Universal Music Group, WME / Endeavor, Warner Bros. Discovery, Warner Music Group, Workiva
+Workday sites waiting their turn (read oldest first while Workday accepts the run): Adobe, Cast & Crew, Chipotle, Expedia Group, Fox, GoodRx, Salesforce, ServiceTitan, Snap, Sony Corporation of America, Sony Pictures, WME / Endeavor, Workiva, Yahoo, Zillow
 
-Quick read, newest postings only (finds new roles; closes none): Microsoft, Netflix
+Quick read, newest postings only (finds new roles; closes none): Microsoft
+
+Full read due: Netflix (complete)
 
 ## Trial readers (5; roles not logged until confirmed)
 
