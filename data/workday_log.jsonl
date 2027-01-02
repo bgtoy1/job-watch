@@ -351,3 +351,9 @@
 {"ts": "2027-01-01T22:43Z", "at": "2027-01-01T22:49:06Z", "company": "Expedia Group", "dc": "wd108", "result": "ok", "seconds": 52.5, "ip": "20.102.216.195", "jobs_seen": 44, "check_site": true}
 {"ts": "2027-01-01T22:43Z", "at": "2027-01-01T22:49:59Z", "company": "Snap", "dc": "wd1", "result": "refused", "seconds": 31.9, "ip": "20.102.216.195", "error": "HTTP 429 for https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"}
 {"ts": "2027-01-01T22:43Z", "at": "2027-01-01T22:50:31Z", "company": "Sony Pictures", "dc": "wd1", "result": "refused", "seconds": 16.2, "ip": "20.102.216.195", "error": "HTTP 429 for https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:31:53Z", "company": "WME / Endeavor", "dc": "wd1", "result": "ok", "seconds": 52.7, "ip": "134.138.41.56", "jobs_seen": 70}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:32:46Z", "company": "GoodRx", "dc": "wd1", "result": "ok", "seconds": 33.1, "ip": "134.138.41.56", "jobs_seen": 0}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:33:20Z", "company": "Zillow", "dc": "wd5", "result": "ok", "seconds": 163.2, "ip": "134.138.41.56", "jobs_seen": 184}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:36:04Z", "company": "Adobe", "dc": "wd5", "result": "ok", "seconds": 229.9, "ip": "134.138.41.56", "jobs_seen": 214}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:39:54Z", "company": "Salesforce", "dc": "wd12", "result": "ok", "seconds": 189.3, "ip": "134.138.41.56", "jobs_seen": 279}
+{"ts": "2027-01-02T03:26Z", "at": "2027-01-02T03:43:04Z", "company": "Fox", "dc": "wd1", "result": "refused", "seconds": 61.7, "ip": "134.138.41.56", "error": "HTTP 429 for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs"}

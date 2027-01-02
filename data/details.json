@@ -1487,12 +1487,12 @@
   "url": "https://join.disneycareers.com/global/en/job/10163535/director-corporate-development-mergers-acquisitions"
  },
  "phenom:Disney (Disney Careers site):10166665": {
-  "chars": 403,
+  "chars": 383,
   "company": "Disney (Disney Careers site)",
-  "excerpt": "[Opening] We are expanding our team: The Executive Director, Technical Operations for Advertising & Data Platforms leads global operational readiness and stability for Disney’s largest advertising platforms. Oversee launch planning, incident management, and operational communication. Ideal for an experienced leader in technology operations with a strong background in large-scale, mission-critical environments.",
-  "fetched": "2027-01-01T22:43Z",
+  "excerpt": "[Opening] Become part of our team as Executive Director, Technical Operations for Advertising & Data Platforms, leading global operational readiness and stability for Disney’s largest advertising platforms. Oversee launch planning, incident management, and operational communication. Ideal for an experienced leader with a strong background in technology operations and global team management.",
+  "fetched": "2027-01-02T03:26Z",
   "flags": [],
-  "hash": "403:38846",
+  "hash": "383:36822",
   "source": "phenom",
   "title": "Executive Director, Technical Operations for Advertising & Data Platforms",
   "url": "https://join.disneycareers.com/global/en/job/10166665/executive-director-technical-operations-for-advertising-data-platforms"
@@ -1599,5 +1599,34 @@
   "source": "workday",
   "title": "Business Strategy Director (Financial Services, Healthcare & Life Sciences)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Remote/Business-Strategy-Director--Financial-Services--Healthcare---Life-Sciences-_JR365063"
+ },
+ "workday:Zillow:P750773": {
+  "chars": 8237,
+  "company": "Zillow",
+  "excerpt": "[Role] The Corporate Development team at Zillow is a high-impact, entrepreneurial function advancing Zillow's Housing Super App vision through acquisitions and strategic investments, as well as financial and strategic analysis across the business. We have been active on the M&A front, including acquisitions such as Virtual Staging AI, Follow Up Boss, Spruce, Aryeo, and VRX Media in recent years, and partner closely with senior leadership on the company's most consequential strategic and financial decisions. …\n[Responsibilities] M&A and analytical work to drive efficiency and sharpen decision making Get to know us At Zillow, we’re reimagining how people move—through the real estate market and through their careers. As the most-visited real estate platform in the U.S., we help people navigate buying, selling, financing and renting with greater ease and confidence. Whether you're working in tech, sales, operations, or design, you’ll be part of a company reshaping an industry and helping more people make home a reality. How we work is a key part of that transformation. Through Cloud HQ, our strategic approach to distributed work, most employees have the flexibility to work from wherever they’re most productive—enabling us to move fast, stay connected and deliver on our people promise. Zillow is honored to be recognized among the best workplaces in the U.S. Zillow was named one of FORTUNE 100 Best Companies to Work For® in 2026, and included on TIME’s America’s Best Companies 2026 list , reflecting our commitment to creating an innovative, inclusive, and engaging culture where employees are empowered to grow. No matter where you sit in the organization, your work will help drive innovation, support our customers, and move the industry—and your career—forward, together. Zillow Group is an\n[Qualifications] Identify, research, and recommend acquisition opportunities, forming a point of view on where M&A can advance a business's strategy Develop investment theses and business cases that inform build, buy, and partner decisions, and present recommendations to senior leadership Support all transaction phases, including sourcing, due diligence, structuring, negotiation, closing, and integration, with increasing ownership of transactions over time Provide financial and strategic analysis of acquisition targets, including valuation Build detailed, flexible long-term financial models for Zillow Group's overall business in connection with key opportunities and initiatives, including partnerships Serve as a thought partner to business leaders in developing strategies, evaluating business opportunities, and making recommendations based on detailed analysis Collaborate with business stakeholders, finance, and legal to enable an integrated perspective on M&A transactions Serve as partner to the Strategy & Partnerships team in connection with the evaluation and execution of new strategies and partnership opportunities Who You Are: Bachelor's degree or equivalent professional experience 6+ years …",
+  "fetched": "2027-01-02T03:26Z",
+  "flags": [
+   "years: 6+, 2+",
+   "individual contributor"
+  ],
+  "hash": "8237:782161",
+  "pay_text": ", Massachusetts, New Jersey, New York, Washington state, and Washington DC the standard base pay range for this role is $157,500.00 - $251,500.00 annually. This base pay range is specific to these location",
+  "source": "workday",
+  "title": "Corporate Development Senior Manager",
+  "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773"
+ },
+ "workday:Zillow:P751529": {
+  "chars": 8481,
+  "company": "Zillow",
+  "excerpt": "[Role] The Workforce Planning team sits at the center of Zillow’s customer-facing operations, helping ensure we have the right plans, tools, and insights in place to deliver a seamless experience for customers and sellers. We partner closely with leaders across operations, sales, finance, and technology to shape forecasting, capacity planning, scheduling, and real-time performance strategies that support both business outcomes and a strong colleague experience. The team is organized into Command Center, Resource Planning, and Capacity Planning, each led by a dedicated leader. …\n[Responsibilities] for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Zillow uses some AI tools to help our recruiting team review applications and interviews. For more information on how we use AI, click here .\n[Qualifications] Bachelor’s degree in Business, Operations Management, Mathematics, Statistics, Finance, Industrial Engineering, or a related field. 10+ years of experience in workforce management, contact center operations, or a closely related field, including 5+ years in a people leadership role leading multi-function teams. Demonstrated experience owning enterprise or large-scale workforce planning, forecasting, and scheduling for high-volume, multi-channel environments (e.g., service or support), including BPO vendor partners. Proven success using data and analytics to diagnose performance drivers, improve forecast accuracy, and optimize staffing, productivity, and customer or sales outcomes. Track record of influencing senior leaders and cross-functional partners with clear, data-driven recommendations in a fast-paced, high-growth environment. Working knowledge of WFM platforms such as Aspect, Genesys, or NICE, and related telephony or CRM tools. Get to know us At Zillow, we’re reimagining how people move—through the real estate market and through their careers. …",
+  "fetched": "2027-01-02T03:26Z",
+  "flags": [
+   "years: 10+, 5+"
+  ],
+  "hash": "8481:803263",
+  "pay_text": ", Massachusetts, New Jersey, New York, Washington state, and Washington DC the standard base pay range for this role is $142,500.00 - $227,600.00 annually. This base pay range is specific to these location",
+  "source": "workday",
+  "title": "Director, Workforce Planning",
+  "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Workforce-Planning_P751529-1"
  }
 }
